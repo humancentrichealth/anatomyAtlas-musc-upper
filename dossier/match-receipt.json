@@ -1,0 +1,2700 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3",
+  "handoff_bytes": 133424,
+  "handoff_sha256": "a200992ed455a32f1128c017b49cac63317935d0baaefc33208cd9e29d787373",
+  "checked_at": "2026-11-30T04:14:21.771142+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2.10d",
+      "bytes": 928448,
+      "sha256": "285767a9f02159f0f39aa56c810d51055fd64611b5e38cd74bceb1da330c31bd",
+      "claimed": "285767a9f02159f0f39aa56c810d51055fd64611b5e38cd74bceb1da330c31bd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2.sdfb",
+      "bytes": 290368,
+      "sha256": "acac65d5a00c02bdd9f5c0eb683902b8c6eb26b923f1e125b0636f3724d91335",
+      "claimed": "acac65d5a00c02bdd9f5c0eb683902b8c6eb26b923f1e125b0636f3724d91335"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2.hmc",
+      "bytes": 25840042,
+      "sha256": "4eb90fd13e3ae0b2de53b1284e43a02f511819be892f3fc03a2f09e670d37f04",
+      "claimed": "4eb90fd13e3ae0b2de53b1284e43a02f511819be892f3fc03a2f09e670d37f04"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2.q42",
+      "bytes": 51518,
+      "sha256": "f224eb8c5c6b44d565e31d11069742e5bfdf42336042633e5c9457c98aa534ed",
+      "claimed": "f224eb8c5c6b44d565e31d11069742e5bfdf42336042633e5c9457c98aa534ed"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\element.q42",
+      "bytes": 51518,
+      "sha256": "1b117b279c72d02b8f7ef4b186709a78aa2a3ea8f8799f371026be4c61765fc1",
+      "claimed": "1b117b279c72d02b8f7ef4b186709a78aa2a3ea8f8799f371026be4c61765fc1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\preview\\front-view-assumed.png",
+      "bytes": 386770,
+      "sha256": "23d8caec4a80cd4231ac915013b20da8a400eb66a56f8a9dd21333c6373f44b5",
+      "claimed": "23d8caec4a80cd4231ac915013b20da8a400eb66a56f8a9dd21333c6373f44b5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\preview\\side-view-assumed.png",
+      "bytes": 218268,
+      "sha256": "6cdffed8340957acbde910be82446962384e33b588a4aaedbd13c6c24c8775a2",
+      "claimed": "6cdffed8340957acbde910be82446962384e33b588a4aaedbd13c6c24c8775a2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\preview\\three-quarter-view-assumed.png",
+      "bytes": 395980,
+      "sha256": "383078a3fab40f21245ff37f878f4ff8f26313a8a861299ed7e05d3672c1daba",
+      "claimed": "383078a3fab40f21245ff37f878f4ff8f26313a8a861299ed7e05d3672c1daba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\geometry-qualification.json",
+      "bytes": 53174,
+      "sha256": "e4ac27771e90e5174b28c739960984d2914c5ff12a401ddb51427f9eaa4232fc",
+      "claimed": "e4ac27771e90e5174b28c739960984d2914c5ff12a401ddb51427f9eaa4232fc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\target-and-plane-qualification.json",
+      "bytes": 70802,
+      "sha256": "b98b2d71ad39492da801e5b43c6b61569340ce6bb6fbc78288bd0b77c21859cf",
+      "claimed": "b98b2d71ad39492da801e5b43c6b61569340ce6bb6fbc78288bd0b77c21859cf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\model-validation.json",
+      "bytes": 7785,
+      "sha256": "caf55f94f5ac138b7efa237603d0cbdb8b5a880cca518f012799268e05ecb646",
+      "claimed": "caf55f94f5ac138b7efa237603d0cbdb8b5a880cca518f012799268e05ecb646"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\parameter-ledger.json",
+      "bytes": 4462,
+      "sha256": "8cd890a1a6594ce71537d40254c1c3b9af7032fe56ffa4289371d6ecd1537470",
+      "claimed": "8cd890a1a6594ce71537d40254c1c3b9af7032fe56ffa4289371d6ecd1537470"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\semantic-parity.json",
+      "bytes": 11572,
+      "sha256": "d6ef5e7f34111bd50cf4518533c4021383b5141f4490182fc03d13388480a20c",
+      "claimed": "d6ef5e7f34111bd50cf4518533c4021383b5141f4490182fc03d13388480a20c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\source-register.json",
+      "bytes": 3762,
+      "sha256": "157e0ac577b7772420ef262408aa88a3568fdc47af1fb178a28dba16c5b2b2c5",
+      "claimed": "157e0ac577b7772420ef262408aa88a3568fdc47af1fb178a28dba16c5b2b2c5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\hmc-member-evidence.json",
+      "bytes": 15084,
+      "sha256": "f017a87ccfd04d20aba6a3f1f88aa53d5ab39382a4f75481d8f959dea4fe0b2d",
+      "claimed": "f017a87ccfd04d20aba6a3f1f88aa53d5ab39382a4f75481d8f959dea4fe0b2d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\verify-native.json",
+      "bytes": 17961,
+      "sha256": "fe39c717a5d3875062a4e8c9ecc55baf0661500a5ab4bf2650a6ea2b60faa4a7",
+      "claimed": "fe39c717a5d3875062a4e8c9ecc55baf0661500a5ab4bf2650a6ea2b60faa4a7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\preview\\review-receipt.json",
+      "bytes": 4105,
+      "sha256": "eccea2042eb10c7acce7b175a718d621a890af0d2f7ef526ded59284abe8f625",
+      "claimed": "eccea2042eb10c7acce7b175a718d621a890af0d2f7ef526ded59284abe8f625"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\review\\left-bicipital-registered-occupied-interface-measured.json",
+      "bytes": 8673,
+      "sha256": "fb581198ce0606e334ecac1aa3f13b5be438f49492bd234cc5ec15732bb9861c",
+      "claimed": "fb581198ce0606e334ecac1aa3f13b5be438f49492bd234cc5ec15732bb9861c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\review\\left-carpal-registered-occupied-interface-measured.json",
+      "bytes": 12585,
+      "sha256": "99ce5822f01796db3c64475c0293b5e3798117c1e5b9f9095bafa8135dc18852",
+      "claimed": "99ce5822f01796db3c64475c0293b5e3798117c1e5b9f9095bafa8135dc18852"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\review\\left-digital-registered-occupied-interface-measured.json",
+      "bytes": 9278,
+      "sha256": "0567d67cacd771502b07c391ff5027934b34c2cdc8cfd17d12bda24c321f4773",
+      "claimed": "0567d67cacd771502b07c391ff5027934b34c2cdc8cfd17d12bda24c321f4773"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\review\\right-bicipital-registered-occupied-interface-measured.json",
+      "bytes": 8731,
+      "sha256": "53882e527d6f8f847ca4e12932f9166dd4872c37522289d277491600078a4f9e",
+      "claimed": "53882e527d6f8f847ca4e12932f9166dd4872c37522289d277491600078a4f9e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\review\\right-carpal-registered-occupied-interface-measured.json",
+      "bytes": 12635,
+      "sha256": "e71edae2b30f9e478c119f1ea8b7c2963cd69f1b9f9e095a2ccb04312632ad53",
+      "claimed": "e71edae2b30f9e478c119f1ea8b7c2963cd69f1b9f9e095a2ccb04312632ad53"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\review\\right-digital-registered-occupied-interface-measured.json",
+      "bytes": 9330,
+      "sha256": "3e65c3c0b14b74230f8acc6ae99ee31b4c8396b5a8af01cfd3428cd218e69d1f",
+      "claimed": "3e65c3c0b14b74230f8acc6ae99ee31b4c8396b5a8af01cfd3428cd218e69d1f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\supervisor\\paired-upper-occupied-cap-replay-h.json",
+      "bytes": 13467,
+      "sha256": "75efda04844b97a137f52b896b33623a4536eb09a9d751759f73dfb33081bab2",
+      "claimed": "75efda04844b97a137f52b896b33623a4536eb09a9d751759f73dfb33081bab2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2.hmc",
+      "bytes": 25840042,
+      "sha256": "4eb90fd13e3ae0b2de53b1284e43a02f511819be892f3fc03a2f09e670d37f04",
+      "claimed": "4eb90fd13e3ae0b2de53b1284e43a02f511819be892f3fc03a2f09e670d37f04"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\selection.json",
+      "bytes": 8964,
+      "sha256": "abaf61c3d6b43115a36ae9a8b1ea42a5b4eca10fa5d68cf64772f12a838c96f6",
+      "claimed": "abaf61c3d6b43115a36ae9a8b1ea42a5b4eca10fa5d68cf64772f12a838c96f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-bicipital-interface\\export\\left-bicipital-interface-registered.10d",
+      "bytes": 224640,
+      "sha256": "990c05d41f4f33286f7d265699990b3544febabe8fa92d373964338484937dc2",
+      "claimed": "990c05d41f4f33286f7d265699990b3544febabe8fa92d373964338484937dc2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-bicipital-interface\\export\\left-bicipital-interface-registered.sdfb",
+      "bytes": 215488,
+      "sha256": "3cd8d308876012fa6ad088c2c70bd7806d0f533ce974a916d14d7873447b2562",
+      "claimed": "3cd8d308876012fa6ad088c2c70bd7806d0f533ce974a916d14d7873447b2562"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-bicipital-interface\\export\\sections\\left-bicipital-interface.json",
+      "bytes": 1499,
+      "sha256": "8ec24ae6763f335c27a1f1e7c1af8b9305d6982c8beaab9f613973bf2e10f9f9",
+      "claimed": "8ec24ae6763f335c27a1f1e7c1af8b9305d6982c8beaab9f613973bf2e10f9f9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-bicipital-contents\\export\\left-bicipital-contents-registered.10d",
+      "bytes": 203136,
+      "sha256": "e6099a3eae58cb0627a4c2f61a41f1b5037453fe3db40f3c916eca2cd07fe6bd",
+      "claimed": "e6099a3eae58cb0627a4c2f61a41f1b5037453fe3db40f3c916eca2cd07fe6bd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-bicipital-contents\\export\\left-bicipital-contents-registered.sdfb",
+      "bytes": 197056,
+      "sha256": "fe70b49d6413de46272ba020387aa959213c18c148029fc3bfaaab89da374465",
+      "claimed": "fe70b49d6413de46272ba020387aa959213c18c148029fc3bfaaab89da374465"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-bicipital-contents\\export\\sections\\left-bicipital-contents.json",
+      "bytes": 1103,
+      "sha256": "6be61b7f80735d237a8a65a796346c4b0d24d0aca1212e6d18b3d713d61bf13f",
+      "claimed": "6be61b7f80735d237a8a65a796346c4b0d24d0aca1212e6d18b3d713d61bf13f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-bicipital-populated\\export\\left-bicipital-populated-registered.10d",
+      "bytes": 226176,
+      "sha256": "d78db1e95fcc79b3e54636c1c717f3dc6478842674b641251e39a1da6a068cd6",
+      "claimed": "d78db1e95fcc79b3e54636c1c717f3dc6478842674b641251e39a1da6a068cd6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-bicipital-populated\\export\\left-bicipital-populated-registered.sdfb",
+      "bytes": 215488,
+      "sha256": "ffa7d1f559c3e847b23b1b9624780336c3b8d5f46cb9d22adb0d58d2248e43c1",
+      "claimed": "ffa7d1f559c3e847b23b1b9624780336c3b8d5f46cb9d22adb0d58d2248e43c1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-bicipital-populated\\export\\sections\\left-bicipital-populated.json",
+      "bytes": 1488,
+      "sha256": "ec07fe4f9ddd013635db61008c5a92bf1de266e4e50c299a59489be6d78b25f4",
+      "claimed": "ec07fe4f9ddd013635db61008c5a92bf1de266e4e50c299a59489be6d78b25f4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-bicipital-interface\\export\\right-bicipital-interface-registered.10d",
+      "bytes": 223488,
+      "sha256": "2061b2a1744b4de4d71a0484b38c5f6f2d047632d6f5313b0a1e1e62b307211b",
+      "claimed": "2061b2a1744b4de4d71a0484b38c5f6f2d047632d6f5313b0a1e1e62b307211b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-bicipital-interface\\export\\right-bicipital-interface-registered.sdfb",
+      "bytes": 214336,
+      "sha256": "cc13d758ad99c149ea8877724bd6eb3a7d1fedb1b30e1cd3441c620a8f66cf50",
+      "claimed": "cc13d758ad99c149ea8877724bd6eb3a7d1fedb1b30e1cd3441c620a8f66cf50"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-bicipital-interface\\export\\sections\\right-bicipital-interface.json",
+      "bytes": 1499,
+      "sha256": "21a0a667e8339301ac3eb87c03f563d86a2c83afd1393cd666de64fbaa940bb0",
+      "claimed": "21a0a667e8339301ac3eb87c03f563d86a2c83afd1393cd666de64fbaa940bb0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-bicipital-contents\\export\\right-bicipital-contents-registered.10d",
+      "bytes": 200832,
+      "sha256": "ae91136977425a5a16d364ea13dc6e819cf5b3799f1c4ce77342642416e82bdb",
+      "claimed": "ae91136977425a5a16d364ea13dc6e819cf5b3799f1c4ce77342642416e82bdb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-bicipital-contents\\export\\right-bicipital-contents-registered.sdfb",
+      "bytes": 194752,
+      "sha256": "386ccbc885cc06f432f0d873f6d421dcbbbcc3dff72359d2b40d1cf3729670e8",
+      "claimed": "386ccbc885cc06f432f0d873f6d421dcbbbcc3dff72359d2b40d1cf3729670e8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-bicipital-contents\\export\\sections\\right-bicipital-contents.json",
+      "bytes": 1103,
+      "sha256": "73b4a20632592d17350888d47fb6b0dd7fe107b6a5aa89e82ad626e310b0cf18",
+      "claimed": "73b4a20632592d17350888d47fb6b0dd7fe107b6a5aa89e82ad626e310b0cf18"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-bicipital-populated\\export\\right-bicipital-populated-registered.10d",
+      "bytes": 225024,
+      "sha256": "5577b8c27808407bca627ec579e7b1d1619d400a312210d27987beede47df6f1",
+      "claimed": "5577b8c27808407bca627ec579e7b1d1619d400a312210d27987beede47df6f1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-bicipital-populated\\export\\right-bicipital-populated-registered.sdfb",
+      "bytes": 214336,
+      "sha256": "dc7aee88fb84b34638bf3c265b7405bcdede91648cfc017ce1f2e7787eadc623",
+      "claimed": "dc7aee88fb84b34638bf3c265b7405bcdede91648cfc017ce1f2e7787eadc623"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-bicipital-populated\\export\\sections\\right-bicipital-populated.json",
+      "bytes": 1486,
+      "sha256": "0ea8a69d5816141984b119dcfa42267618ea49d894b734ce52e960350678d988",
+      "claimed": "0ea8a69d5816141984b119dcfa42267618ea49d894b734ce52e960350678d988"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-carpal-interface\\export\\left-carpal-interface-registered.10d",
+      "bytes": 239616,
+      "sha256": "b21b2bd3a8292a7da1de336a678f79b8b4d0b27ccd8cf9d94ba930336f83016e",
+      "claimed": "b21b2bd3a8292a7da1de336a678f79b8b4d0b27ccd8cf9d94ba930336f83016e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-carpal-interface\\export\\left-carpal-interface-registered.sdfb",
+      "bytes": 229312,
+      "sha256": "ad5732c37a6058495e91fed5b2347f3e0a0fa99d392224848ec3a1c296e33294",
+      "claimed": "ad5732c37a6058495e91fed5b2347f3e0a0fa99d392224848ec3a1c296e33294"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-carpal-interface\\export\\sections\\left-carpal-interface.json",
+      "bytes": 1504,
+      "sha256": "10cae9c048340d212e54442a7f0263880e7d54c036d3796b4d9caf6496eba64c",
+      "claimed": "10cae9c048340d212e54442a7f0263880e7d54c036d3796b4d9caf6496eba64c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-carpal-contents\\export\\left-carpal-contents-registered.10d",
+      "bytes": 260224,
+      "sha256": "67ebc986d1ce54f7a444d066b230b53f626987138269fab3eab58027954b4339",
+      "claimed": "67ebc986d1ce54f7a444d066b230b53f626987138269fab3eab58027954b4339"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-carpal-contents\\export\\left-carpal-contents-registered.sdfb",
+      "bytes": 248896,
+      "sha256": "3db9e27470d1235efac1fe8d39d45e434a0c16991cc54b1dd7296f3b20d7e4b3",
+      "claimed": "3db9e27470d1235efac1fe8d39d45e434a0c16991cc54b1dd7296f3b20d7e4b3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-carpal-contents\\export\\sections\\left-carpal-contents.json",
+      "bytes": 1123,
+      "sha256": "06922e0a623f1b85f50342cd6fd713fb5b4ff17fe81a5e30fb3119888fff1c27",
+      "claimed": "06922e0a623f1b85f50342cd6fd713fb5b4ff17fe81a5e30fb3119888fff1c27"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-carpal-populated\\export\\left-carpal-populated-registered.10d",
+      "bytes": 246400,
+      "sha256": "a0111bc6768f007a5244c5dd6b81a2073286f0803bf2cd12d61bcf0cfd83f2bd",
+      "claimed": "a0111bc6768f007a5244c5dd6b81a2073286f0803bf2cd12d61bcf0cfd83f2bd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-carpal-populated\\export\\left-carpal-populated-registered.sdfb",
+      "bytes": 229312,
+      "sha256": "9199b502b68839c318802da9169578c9d020e66be07b97f0f773ca559db43e14",
+      "claimed": "9199b502b68839c318802da9169578c9d020e66be07b97f0f773ca559db43e14"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-carpal-populated\\export\\sections\\left-carpal-populated.json",
+      "bytes": 1488,
+      "sha256": "af3094c349fb9c9e7c76a5f01275a81b702fd7d9eabc1721ac1361a894d9ef2d",
+      "claimed": "af3094c349fb9c9e7c76a5f01275a81b702fd7d9eabc1721ac1361a894d9ef2d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-carpal-interface\\export\\right-carpal-interface-registered.10d",
+      "bytes": 239616,
+      "sha256": "72a9a11db0b24e383db1d2f896ddc95ff35037d3a57379b82495466a4cdcbe4c",
+      "claimed": "72a9a11db0b24e383db1d2f896ddc95ff35037d3a57379b82495466a4cdcbe4c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-carpal-interface\\export\\right-carpal-interface-registered.sdfb",
+      "bytes": 229312,
+      "sha256": "ede53d1bea21fa83064d3decdf4e9b6685a8a18e1ce2dbded50c10af6a57b5f8",
+      "claimed": "ede53d1bea21fa83064d3decdf4e9b6685a8a18e1ce2dbded50c10af6a57b5f8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-carpal-interface\\export\\sections\\right-carpal-interface.json",
+      "bytes": 1504,
+      "sha256": "8daebfebe19254b5523303ada168d153cccaf9dedf2f11fef8062ea51c6d1c51",
+      "claimed": "8daebfebe19254b5523303ada168d153cccaf9dedf2f11fef8062ea51c6d1c51"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-carpal-contents\\export\\right-carpal-contents-registered.10d",
+      "bytes": 260224,
+      "sha256": "276b4681609957f443924befa3ae48fb44882258bfb242ed912d7920b2e262cc",
+      "claimed": "276b4681609957f443924befa3ae48fb44882258bfb242ed912d7920b2e262cc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-carpal-contents\\export\\right-carpal-contents-registered.sdfb",
+      "bytes": 248896,
+      "sha256": "b71ee23a3670aa17248fd067bd9d8ca50392150dc19802651b1017b68c7190eb",
+      "claimed": "b71ee23a3670aa17248fd067bd9d8ca50392150dc19802651b1017b68c7190eb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-carpal-contents\\export\\sections\\right-carpal-contents.json",
+      "bytes": 1123,
+      "sha256": "85d7ad4351c046150bf272ebdbde8421362c30a6b4cd0582750eac4468fff8af",
+      "claimed": "85d7ad4351c046150bf272ebdbde8421362c30a6b4cd0582750eac4468fff8af"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-carpal-populated\\export\\right-carpal-populated-registered.10d",
+      "bytes": 246400,
+      "sha256": "53ab318a2e20603fb191442cdfcc787079ded9561eb649374e389492cb122d8a",
+      "claimed": "53ab318a2e20603fb191442cdfcc787079ded9561eb649374e389492cb122d8a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-carpal-populated\\export\\right-carpal-populated-registered.sdfb",
+      "bytes": 229312,
+      "sha256": "dc292b88fbbe154728cb87248e1facd5788b8f524ef594533b8f2751a05d795e",
+      "claimed": "dc292b88fbbe154728cb87248e1facd5788b8f524ef594533b8f2751a05d795e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-carpal-populated\\export\\sections\\right-carpal-populated.json",
+      "bytes": 1488,
+      "sha256": "9127c07f5bdb21e412c2aa776f75ef417cdd285fb5e7c778eb42fab8f488877f",
+      "claimed": "9127c07f5bdb21e412c2aa776f75ef417cdd285fb5e7c778eb42fab8f488877f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-digital-interface\\export\\left-digital-interface-registered.10d",
+      "bytes": 179328,
+      "sha256": "489101a9b286402d7855592e84e61b121f646fdeeaf6f44bfb131a3d50b2ea9c",
+      "claimed": "489101a9b286402d7855592e84e61b121f646fdeeaf6f44bfb131a3d50b2ea9c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-digital-interface\\export\\left-digital-interface-registered.sdfb",
+      "bytes": 170560,
+      "sha256": "419a7532dc1c386cfbd217ad716b6cb92aa9121549b2209d436092f0a9fbe1f7",
+      "claimed": "419a7532dc1c386cfbd217ad716b6cb92aa9121549b2209d436092f0a9fbe1f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-digital-interface\\export\\sections\\left-digital-interface.json",
+      "bytes": 1498,
+      "sha256": "8ce5cd961dd978d1742ae283e0a5833f777b71c439e31849bfdd723a24c3782f",
+      "claimed": "8ce5cd961dd978d1742ae283e0a5833f777b71c439e31849bfdd723a24c3782f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-digital-contents\\export\\left-digital-contents-registered.10d",
+      "bytes": 135168,
+      "sha256": "ad33664b0b2985a80dd1e7a3910a4c5047518a264fe717053014d78dee870ec7",
+      "claimed": "ad33664b0b2985a80dd1e7a3910a4c5047518a264fe717053014d78dee870ec7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-digital-contents\\export\\left-digital-contents-registered.sdfb",
+      "bytes": 129088,
+      "sha256": "40f1fe67a36d0b2539df7aeea5dda731007defd93cc6bd513d690ebe641a3d4e",
+      "claimed": "40f1fe67a36d0b2539df7aeea5dda731007defd93cc6bd513d690ebe641a3d4e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-digital-contents\\export\\sections\\left-digital-contents.json",
+      "bytes": 1126,
+      "sha256": "22c95824270dc1a9267bfda5933e3d515f2cb6eb50a600cfead82e0b625b483f",
+      "claimed": "22c95824270dc1a9267bfda5933e3d515f2cb6eb50a600cfead82e0b625b483f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-digital-populated\\export\\left-digital-populated-registered.10d",
+      "bytes": 180928,
+      "sha256": "d7a73f2871b75d9f7a8f0a7787a22700829d0dfd78d4063cc1b8a96bb4508eb8",
+      "claimed": "d7a73f2871b75d9f7a8f0a7787a22700829d0dfd78d4063cc1b8a96bb4508eb8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-digital-populated\\export\\left-digital-populated-registered.sdfb",
+      "bytes": 170560,
+      "sha256": "794bff4fc8101422fd9f60d8ad1f2eaf8cbb2ecb8c2d6f02cc0b2c1ff31bdaa6",
+      "claimed": "794bff4fc8101422fd9f60d8ad1f2eaf8cbb2ecb8c2d6f02cc0b2c1ff31bdaa6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-digital-populated\\export\\sections\\left-digital-populated.json",
+      "bytes": 1484,
+      "sha256": "d99eb4845de6963a62c2e07ed5e403d02467b7929c5cdda12159ef07e3301078",
+      "claimed": "d99eb4845de6963a62c2e07ed5e403d02467b7929c5cdda12159ef07e3301078"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-digital-interface\\export\\right-digital-interface-registered.10d",
+      "bytes": 165504,
+      "sha256": "0030f4631afb382bf9b6bb97adb3a7908f9af755c14e0cc303530bd1bac1df2f",
+      "claimed": "0030f4631afb382bf9b6bb97adb3a7908f9af755c14e0cc303530bd1bac1df2f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-digital-interface\\export\\right-digital-interface-registered.sdfb",
+      "bytes": 156736,
+      "sha256": "b34131a1b360e74478f666be29ff3b050ef9cce163ebb64b8e16d73312406442",
+      "claimed": "b34131a1b360e74478f666be29ff3b050ef9cce163ebb64b8e16d73312406442"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-digital-interface\\export\\sections\\right-digital-interface.json",
+      "bytes": 1498,
+      "sha256": "0c399eef1825179cc0b332aeeb66fcb58c25497842522e79f5c566d24abcb654",
+      "claimed": "0c399eef1825179cc0b332aeeb66fcb58c25497842522e79f5c566d24abcb654"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-digital-contents\\export\\right-digital-contents-registered.10d",
+      "bytes": 131712,
+      "sha256": "8afe67473bbef0dead7a195832517ebf6ed6053a83d70f3325c69b403a9e13d6",
+      "claimed": "8afe67473bbef0dead7a195832517ebf6ed6053a83d70f3325c69b403a9e13d6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-digital-contents\\export\\right-digital-contents-registered.sdfb",
+      "bytes": 125632,
+      "sha256": "07aa2a91a2bdd9926831f2aa94f2cea7732d042b68531542bbde3f2bba5b12ac",
+      "claimed": "07aa2a91a2bdd9926831f2aa94f2cea7732d042b68531542bbde3f2bba5b12ac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-digital-contents\\export\\sections\\right-digital-contents.json",
+      "bytes": 1126,
+      "sha256": "d588c24f52b8b10874399ae35ecee72dbc91ca5e12e03699b5291feed2d11d44",
+      "claimed": "d588c24f52b8b10874399ae35ecee72dbc91ca5e12e03699b5291feed2d11d44"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-digital-populated\\export\\right-digital-populated-registered.10d",
+      "bytes": 167104,
+      "sha256": "9cc17a7dce434bd35040032bcd890710382b3488e02958793bcf8c29a817c072",
+      "claimed": "9cc17a7dce434bd35040032bcd890710382b3488e02958793bcf8c29a817c072"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-digital-populated\\export\\right-digital-populated-registered.sdfb",
+      "bytes": 156736,
+      "sha256": "91d38eb2a4826289b60d777f408d987d5c43092422e5f4094526817822f72490",
+      "claimed": "91d38eb2a4826289b60d777f408d987d5c43092422e5f4094526817822f72490"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-digital-populated\\export\\sections\\right-digital-populated.json",
+      "bytes": 1484,
+      "sha256": "799aacd9946c9b2c3578f1972b9bb23fe30bae24ea6681110141fd12f63b1634",
+      "claimed": "799aacd9946c9b2c3578f1972b9bb23fe30bae24ea6681110141fd12f63b1634"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\handoff.py",
+      "bytes": 13412,
+      "sha256": "5bd73b1b2e51457ecbbb430a1ee9f0275925e1069220c80491c72180384d8dfb",
+      "claimed": "5bd73b1b2e51457ecbbb430a1ee9f0275925e1069220c80491c72180384d8dfb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\source.vibe",
+      "bytes": 1251835,
+      "sha256": "5aaa19b43962f36cfd1d7a0b826aac8a460210981a5de52d286ece8a9b199af3",
+      "claimed": "5aaa19b43962f36cfd1d7a0b826aac8a460210981a5de52d286ece8a9b199af3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\repack.vibe",
+      "bytes": 9633,
+      "sha256": "97c4adfe79c7d9c31b16410d4fa4e25b3150887e20b92f24ecec80f24951ab4a",
+      "claimed": "97c4adfe79c7d9c31b16410d4fa4e25b3150887e20b92f24ecec80f24951ab4a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-i\\whole-geometric-screen.json",
+      "bytes": 567,
+      "sha256": "78ce92996138e763a3ad7380e883e7e111faef47ed4ce9257255285e0588dcf4",
+      "claimed": "78ce92996138e763a3ad7380e883e7e111faef47ed4ce9257255285e0588dcf4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-i\\geometry\\export\\whole.10d",
+      "bytes": 604736,
+      "sha256": "b8d5a6268dbf7e893a9328e7ac0f87a9283586787fba15866960c635701273be",
+      "claimed": "b8d5a6268dbf7e893a9328e7ac0f87a9283586787fba15866960c635701273be"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\element.n3",
+      "bytes": 194861,
+      "sha256": "c1729ea0fde67a41b394c3caf755f6411fa1c04086730fb66925a4b4a2687245",
+      "claimed": "c1729ea0fde67a41b394c3caf755f6411fa1c04086730fb66925a4b4a2687245"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\element.q42",
+      "bytes": 51518,
+      "sha256": "1b117b279c72d02b8f7ef4b186709a78aa2a3ea8f8799f371026be4c61765fc1",
+      "claimed": "1b117b279c72d02b8f7ef4b186709a78aa2a3ea8f8799f371026be4c61765fc1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\element.shacl.ttl",
+      "bytes": 948,
+      "sha256": "353ce9d84749fa362e9714a386e8f7849ee3f3a7cc83938f268318705bff7851",
+      "claimed": "353ce9d84749fa362e9714a386e8f7849ee3f3a7cc83938f268318705bff7851"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\element.shex",
+      "bytes": 258,
+      "sha256": "963cd3bad4cffadd0e08fc019823340be087ed270f0c3101cc3b84f40c17aec9",
+      "claimed": "963cd3bad4cffadd0e08fc019823340be087ed270f0c3101cc3b84f40c17aec9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2.q42",
+      "bytes": 51518,
+      "sha256": "f224eb8c5c6b44d565e31d11069742e5bfdf42336042633e5c9457c98aa534ed",
+      "claimed": "f224eb8c5c6b44d565e31d11069742e5bfdf42336042633e5c9457c98aa534ed"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\left-bicipital-contents-registered.10d",
+      "bytes": 203136,
+      "sha256": "e6099a3eae58cb0627a4c2f61a41f1b5037453fe3db40f3c916eca2cd07fe6bd",
+      "claimed": "e6099a3eae58cb0627a4c2f61a41f1b5037453fe3db40f3c916eca2cd07fe6bd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\left-bicipital-contents-registered.sdfb",
+      "bytes": 197056,
+      "sha256": "fe70b49d6413de46272ba020387aa959213c18c148029fc3bfaaab89da374465",
+      "claimed": "fe70b49d6413de46272ba020387aa959213c18c148029fc3bfaaab89da374465"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\left-bicipital-interface-registered.10d",
+      "bytes": 224640,
+      "sha256": "990c05d41f4f33286f7d265699990b3544febabe8fa92d373964338484937dc2",
+      "claimed": "990c05d41f4f33286f7d265699990b3544febabe8fa92d373964338484937dc2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\left-bicipital-interface-registered.sdfb",
+      "bytes": 215488,
+      "sha256": "3cd8d308876012fa6ad088c2c70bd7806d0f533ce974a916d14d7873447b2562",
+      "claimed": "3cd8d308876012fa6ad088c2c70bd7806d0f533ce974a916d14d7873447b2562"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\left-bicipital-populated-registered.10d",
+      "bytes": 226176,
+      "sha256": "d78db1e95fcc79b3e54636c1c717f3dc6478842674b641251e39a1da6a068cd6",
+      "claimed": "d78db1e95fcc79b3e54636c1c717f3dc6478842674b641251e39a1da6a068cd6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\left-bicipital-populated-registered.sdfb",
+      "bytes": 215488,
+      "sha256": "ffa7d1f559c3e847b23b1b9624780336c3b8d5f46cb9d22adb0d58d2248e43c1",
+      "claimed": "ffa7d1f559c3e847b23b1b9624780336c3b8d5f46cb9d22adb0d58d2248e43c1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\left-carpal-contents-registered.10d",
+      "bytes": 260224,
+      "sha256": "67ebc986d1ce54f7a444d066b230b53f626987138269fab3eab58027954b4339",
+      "claimed": "67ebc986d1ce54f7a444d066b230b53f626987138269fab3eab58027954b4339"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\left-carpal-contents-registered.sdfb",
+      "bytes": 248896,
+      "sha256": "3db9e27470d1235efac1fe8d39d45e434a0c16991cc54b1dd7296f3b20d7e4b3",
+      "claimed": "3db9e27470d1235efac1fe8d39d45e434a0c16991cc54b1dd7296f3b20d7e4b3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\left-carpal-interface-registered.10d",
+      "bytes": 239616,
+      "sha256": "b21b2bd3a8292a7da1de336a678f79b8b4d0b27ccd8cf9d94ba930336f83016e",
+      "claimed": "b21b2bd3a8292a7da1de336a678f79b8b4d0b27ccd8cf9d94ba930336f83016e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\left-carpal-interface-registered.sdfb",
+      "bytes": 229312,
+      "sha256": "ad5732c37a6058495e91fed5b2347f3e0a0fa99d392224848ec3a1c296e33294",
+      "claimed": "ad5732c37a6058495e91fed5b2347f3e0a0fa99d392224848ec3a1c296e33294"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\left-carpal-populated-registered.10d",
+      "bytes": 246400,
+      "sha256": "a0111bc6768f007a5244c5dd6b81a2073286f0803bf2cd12d61bcf0cfd83f2bd",
+      "claimed": "a0111bc6768f007a5244c5dd6b81a2073286f0803bf2cd12d61bcf0cfd83f2bd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\left-carpal-populated-registered.sdfb",
+      "bytes": 229312,
+      "sha256": "9199b502b68839c318802da9169578c9d020e66be07b97f0f773ca559db43e14",
+      "claimed": "9199b502b68839c318802da9169578c9d020e66be07b97f0f773ca559db43e14"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\left-digital-contents-registered.10d",
+      "bytes": 135168,
+      "sha256": "ad33664b0b2985a80dd1e7a3910a4c5047518a264fe717053014d78dee870ec7",
+      "claimed": "ad33664b0b2985a80dd1e7a3910a4c5047518a264fe717053014d78dee870ec7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\left-digital-contents-registered.sdfb",
+      "bytes": 129088,
+      "sha256": "40f1fe67a36d0b2539df7aeea5dda731007defd93cc6bd513d690ebe641a3d4e",
+      "claimed": "40f1fe67a36d0b2539df7aeea5dda731007defd93cc6bd513d690ebe641a3d4e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\left-digital-interface-registered.10d",
+      "bytes": 179328,
+      "sha256": "489101a9b286402d7855592e84e61b121f646fdeeaf6f44bfb131a3d50b2ea9c",
+      "claimed": "489101a9b286402d7855592e84e61b121f646fdeeaf6f44bfb131a3d50b2ea9c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\left-digital-interface-registered.sdfb",
+      "bytes": 170560,
+      "sha256": "419a7532dc1c386cfbd217ad716b6cb92aa9121549b2209d436092f0a9fbe1f7",
+      "claimed": "419a7532dc1c386cfbd217ad716b6cb92aa9121549b2209d436092f0a9fbe1f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\left-digital-populated-registered.10d",
+      "bytes": 180928,
+      "sha256": "d7a73f2871b75d9f7a8f0a7787a22700829d0dfd78d4063cc1b8a96bb4508eb8",
+      "claimed": "d7a73f2871b75d9f7a8f0a7787a22700829d0dfd78d4063cc1b8a96bb4508eb8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\left-digital-populated-registered.sdfb",
+      "bytes": 170560,
+      "sha256": "794bff4fc8101422fd9f60d8ad1f2eaf8cbb2ecb8c2d6f02cc0b2c1ff31bdaa6",
+      "claimed": "794bff4fc8101422fd9f60d8ad1f2eaf8cbb2ecb8c2d6f02cc0b2c1ff31bdaa6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\manifest.q42.yaml",
+      "bytes": 1251,
+      "sha256": "3e506da5c71a80a8131e60d9aa1fd37979ae35342505c21be96590dd035960b7",
+      "claimed": "3e506da5c71a80a8131e60d9aa1fd37979ae35342505c21be96590dd035960b7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\partonomy-rules.n3",
+      "bytes": 387,
+      "sha256": "a78dd24b3e8abb833aab586e84b502eb0aeb59ef6636b9a015d222a236e2d80e",
+      "claimed": "a78dd24b3e8abb833aab586e84b502eb0aeb59ef6636b9a015d222a236e2d80e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\right-bicipital-contents-registered.10d",
+      "bytes": 200832,
+      "sha256": "ae91136977425a5a16d364ea13dc6e819cf5b3799f1c4ce77342642416e82bdb",
+      "claimed": "ae91136977425a5a16d364ea13dc6e819cf5b3799f1c4ce77342642416e82bdb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\right-bicipital-contents-registered.sdfb",
+      "bytes": 194752,
+      "sha256": "386ccbc885cc06f432f0d873f6d421dcbbbcc3dff72359d2b40d1cf3729670e8",
+      "claimed": "386ccbc885cc06f432f0d873f6d421dcbbbcc3dff72359d2b40d1cf3729670e8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\right-bicipital-interface-registered.10d",
+      "bytes": 223488,
+      "sha256": "2061b2a1744b4de4d71a0484b38c5f6f2d047632d6f5313b0a1e1e62b307211b",
+      "claimed": "2061b2a1744b4de4d71a0484b38c5f6f2d047632d6f5313b0a1e1e62b307211b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\right-bicipital-interface-registered.sdfb",
+      "bytes": 214336,
+      "sha256": "cc13d758ad99c149ea8877724bd6eb3a7d1fedb1b30e1cd3441c620a8f66cf50",
+      "claimed": "cc13d758ad99c149ea8877724bd6eb3a7d1fedb1b30e1cd3441c620a8f66cf50"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\right-bicipital-populated-registered.10d",
+      "bytes": 225024,
+      "sha256": "5577b8c27808407bca627ec579e7b1d1619d400a312210d27987beede47df6f1",
+      "claimed": "5577b8c27808407bca627ec579e7b1d1619d400a312210d27987beede47df6f1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\right-bicipital-populated-registered.sdfb",
+      "bytes": 214336,
+      "sha256": "dc7aee88fb84b34638bf3c265b7405bcdede91648cfc017ce1f2e7787eadc623",
+      "claimed": "dc7aee88fb84b34638bf3c265b7405bcdede91648cfc017ce1f2e7787eadc623"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\right-carpal-contents-registered.10d",
+      "bytes": 260224,
+      "sha256": "276b4681609957f443924befa3ae48fb44882258bfb242ed912d7920b2e262cc",
+      "claimed": "276b4681609957f443924befa3ae48fb44882258bfb242ed912d7920b2e262cc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\right-carpal-contents-registered.sdfb",
+      "bytes": 248896,
+      "sha256": "b71ee23a3670aa17248fd067bd9d8ca50392150dc19802651b1017b68c7190eb",
+      "claimed": "b71ee23a3670aa17248fd067bd9d8ca50392150dc19802651b1017b68c7190eb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\right-carpal-interface-registered.10d",
+      "bytes": 239616,
+      "sha256": "72a9a11db0b24e383db1d2f896ddc95ff35037d3a57379b82495466a4cdcbe4c",
+      "claimed": "72a9a11db0b24e383db1d2f896ddc95ff35037d3a57379b82495466a4cdcbe4c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\right-carpal-interface-registered.sdfb",
+      "bytes": 229312,
+      "sha256": "ede53d1bea21fa83064d3decdf4e9b6685a8a18e1ce2dbded50c10af6a57b5f8",
+      "claimed": "ede53d1bea21fa83064d3decdf4e9b6685a8a18e1ce2dbded50c10af6a57b5f8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\right-carpal-populated-registered.10d",
+      "bytes": 246400,
+      "sha256": "53ab318a2e20603fb191442cdfcc787079ded9561eb649374e389492cb122d8a",
+      "claimed": "53ab318a2e20603fb191442cdfcc787079ded9561eb649374e389492cb122d8a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\right-carpal-populated-registered.sdfb",
+      "bytes": 229312,
+      "sha256": "dc292b88fbbe154728cb87248e1facd5788b8f524ef594533b8f2751a05d795e",
+      "claimed": "dc292b88fbbe154728cb87248e1facd5788b8f524ef594533b8f2751a05d795e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\right-digital-contents-registered.10d",
+      "bytes": 131712,
+      "sha256": "8afe67473bbef0dead7a195832517ebf6ed6053a83d70f3325c69b403a9e13d6",
+      "claimed": "8afe67473bbef0dead7a195832517ebf6ed6053a83d70f3325c69b403a9e13d6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\right-digital-contents-registered.sdfb",
+      "bytes": 125632,
+      "sha256": "07aa2a91a2bdd9926831f2aa94f2cea7732d042b68531542bbde3f2bba5b12ac",
+      "claimed": "07aa2a91a2bdd9926831f2aa94f2cea7732d042b68531542bbde3f2bba5b12ac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\right-digital-interface-registered.10d",
+      "bytes": 165504,
+      "sha256": "0030f4631afb382bf9b6bb97adb3a7908f9af755c14e0cc303530bd1bac1df2f",
+      "claimed": "0030f4631afb382bf9b6bb97adb3a7908f9af755c14e0cc303530bd1bac1df2f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\right-digital-interface-registered.sdfb",
+      "bytes": 156736,
+      "sha256": "b34131a1b360e74478f666be29ff3b050ef9cce163ebb64b8e16d73312406442",
+      "claimed": "b34131a1b360e74478f666be29ff3b050ef9cce163ebb64b8e16d73312406442"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\right-digital-populated-registered.10d",
+      "bytes": 167104,
+      "sha256": "9cc17a7dce434bd35040032bcd890710382b3488e02958793bcf8c29a817c072",
+      "claimed": "9cc17a7dce434bd35040032bcd890710382b3488e02958793bcf8c29a817c072"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\right-digital-populated-registered.sdfb",
+      "bytes": 156736,
+      "sha256": "91d38eb2a4826289b60d777f408d987d5c43092422e5f4094526817822f72490",
+      "claimed": "91d38eb2a4826289b60d777f408d987d5c43092422e5f4094526817822f72490"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\semantic-parity.json",
+      "bytes": 11572,
+      "sha256": "d6ef5e7f34111bd50cf4518533c4021383b5141f4490182fc03d13388480a20c",
+      "claimed": "d6ef5e7f34111bd50cf4518533c4021383b5141f4490182fc03d13388480a20c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\source-register.json",
+      "bytes": 3762,
+      "sha256": "157e0ac577b7772420ef262408aa88a3568fdc47af1fb178a28dba16c5b2b2c5",
+      "claimed": "157e0ac577b7772420ef262408aa88a3568fdc47af1fb178a28dba16c5b2b2c5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\species.md",
+      "bytes": 1078,
+      "sha256": "2e90449b6ac56c0cc3fd132f9b1bc2473fdba26cbebac5591b34ecbef13b0087",
+      "claimed": "2e90449b6ac56c0cc3fd132f9b1bc2473fdba26cbebac5591b34ecbef13b0087"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\actuator-witness\\left-common-flexor-glide.10d",
+      "bytes": 4736,
+      "sha256": "ad5f2c7cef33e2c814afd6fd2ca5f544572ed8189669bffc7ee90ca309ddf509",
+      "claimed": "ad5f2c7cef33e2c814afd6fd2ca5f544572ed8189669bffc7ee90ca309ddf509"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\actuator-witness\\left-common-flexor-recovered.10d",
+      "bytes": 4800,
+      "sha256": "0656c0d14ad2b6881f12cd528a7854c863072fdce974437daae58c283190ca97",
+      "claimed": "0656c0d14ad2b6881f12cd528a7854c863072fdce974437daae58c283190ca97"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\actuator-witness\\left-common-flexor-rest.10d",
+      "bytes": 4736,
+      "sha256": "d24a63c27b3f2d615277760e15fe6063474aa2dea502047fa693740cefb37c7a",
+      "claimed": "d24a63c27b3f2d615277760e15fe6063474aa2dea502047fa693740cefb37c7a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\actuator-witness\\left-index-A2-glide.10d",
+      "bytes": 4352,
+      "sha256": "d23c674640f4e4b643d6ff8c7155bccabaec229bef7b3588db3a8c152dae14da",
+      "claimed": "d23c674640f4e4b643d6ff8c7155bccabaec229bef7b3588db3a8c152dae14da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\actuator-witness\\left-index-A2-recovered.10d",
+      "bytes": 4352,
+      "sha256": "cec95bd6502b0fd16697903b1043bb34659b807c577d59d5d3e9d055bc581352",
+      "claimed": "cec95bd6502b0fd16697903b1043bb34659b807c577d59d5d3e9d055bc581352"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\actuator-witness\\left-index-A2-rest.10d",
+      "bytes": 4352,
+      "sha256": "3471bf718d7f8bf2ede52bb8179df0101a563e256dd0f19523eab8b19ed62ad3",
+      "claimed": "3471bf718d7f8bf2ede52bb8179df0101a563e256dd0f19523eab8b19ed62ad3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\actuator-witness\\left-proximal-glide.10d",
+      "bytes": 5056,
+      "sha256": "a4ecdfa84a00d5877dc083dfa9aa3a219651baad5703ec0e0a8498382931be1f",
+      "claimed": "a4ecdfa84a00d5877dc083dfa9aa3a219651baad5703ec0e0a8498382931be1f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\actuator-witness\\left-proximal-recovered.10d",
+      "bytes": 5056,
+      "sha256": "bf00b37ecd737d8d8bcb8b73d56c33f82942c02bda07599a3628b3f735724702",
+      "claimed": "bf00b37ecd737d8d8bcb8b73d56c33f82942c02bda07599a3628b3f735724702"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\actuator-witness\\left-proximal-rest.10d",
+      "bytes": 5056,
+      "sha256": "c3d34c6bd8f422c947544571c4435cdb4e09d66c34912d3ce9746c3330dd5266",
+      "claimed": "c3d34c6bd8f422c947544571c4435cdb4e09d66c34912d3ce9746c3330dd5266"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\actuator-witness\\right-common-flexor-glide.10d",
+      "bytes": 4736,
+      "sha256": "26dd9374b4bc758b02ab40ab276daeccc3d44ab402f0ea23286c347ca0f3ab6c",
+      "claimed": "26dd9374b4bc758b02ab40ab276daeccc3d44ab402f0ea23286c347ca0f3ab6c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\actuator-witness\\right-common-flexor-recovered.10d",
+      "bytes": 4800,
+      "sha256": "185d778bdd2d8de264cfe9786ecffc084cfba4fd68a0bc4f00cd15173cf51e2f",
+      "claimed": "185d778bdd2d8de264cfe9786ecffc084cfba4fd68a0bc4f00cd15173cf51e2f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\actuator-witness\\right-common-flexor-rest.10d",
+      "bytes": 4736,
+      "sha256": "aba29eaebab7378ff00ffa7caf8bdc672114a37bea007399bbf787a89c1c6ffd",
+      "claimed": "aba29eaebab7378ff00ffa7caf8bdc672114a37bea007399bbf787a89c1c6ffd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\actuator-witness\\right-index-A2-glide.10d",
+      "bytes": 4352,
+      "sha256": "90cc716b3d0367d5f322cb4f7f06c3263ea10163fe52599e1814488c55eb45fe",
+      "claimed": "90cc716b3d0367d5f322cb4f7f06c3263ea10163fe52599e1814488c55eb45fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\actuator-witness\\right-index-A2-recovered.10d",
+      "bytes": 4352,
+      "sha256": "85a706cc062cadcbb248db4ebde316405e759f183b5eb43e0c6efc0f45d28c69",
+      "claimed": "85a706cc062cadcbb248db4ebde316405e759f183b5eb43e0c6efc0f45d28c69"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\actuator-witness\\right-index-A2-rest.10d",
+      "bytes": 4352,
+      "sha256": "bb23c7b135a1495f04fa173564017b570cb35c62067d106991bb1b8b1eb5a7d7",
+      "claimed": "bb23c7b135a1495f04fa173564017b570cb35c62067d106991bb1b8b1eb5a7d7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\actuator-witness\\right-proximal-glide.10d",
+      "bytes": 5056,
+      "sha256": "afca559a0822b3b034fc750cba3a27ae2697a4953daf825889a3155a74626e6a",
+      "claimed": "afca559a0822b3b034fc750cba3a27ae2697a4953daf825889a3155a74626e6a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\actuator-witness\\right-proximal-recovered.10d",
+      "bytes": 5056,
+      "sha256": "afcc15f303da2b9df6fd3659bed8cc61be84c3b57c58f3d598c5c8404a8bd990",
+      "claimed": "afcc15f303da2b9df6fd3659bed8cc61be84c3b57c58f3d598c5c8404a8bd990"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\actuator-witness\\right-proximal-rest.10d",
+      "bytes": 5056,
+      "sha256": "a693e54917b300551e19fc4ca610e1c4c0507c858113149e5ff1816f274d3445",
+      "claimed": "a693e54917b300551e19fc4ca610e1c4c0507c858113149e5ff1816f274d3445"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\authoring\\author.py",
+      "bytes": 21511,
+      "sha256": "fc1c3bb3261883c09d46b231e26d592cbfcdb0463eb705518fc7b793c744bdea",
+      "claimed": "fc1c3bb3261883c09d46b231e26d592cbfcdb0463eb705518fc7b793c744bdea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\authoring\\chart_diagnostics.py",
+      "bytes": 2140,
+      "sha256": "23da1bf20e465cd2123ae4258e85d3dd943ae44a5448455f2324961d612236ac",
+      "claimed": "23da1bf20e465cd2123ae4258e85d3dd943ae44a5448455f2324961d612236ac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\authoring\\complete.py",
+      "bytes": 6895,
+      "sha256": "9a53543d962dc2a51c29890f3d7f8b59e69ac80efe159b2d7ff95f3de69a91c6",
+      "claimed": "9a53543d962dc2a51c29890f3d7f8b59e69ac80efe159b2d7ff95f3de69a91c6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\authoring\\geometry_checks.py",
+      "bytes": 7548,
+      "sha256": "0c6cade1ea60534831db0b73d7c67da363bf7ca097043f0d52bc9f2e15df8ca1",
+      "claimed": "0c6cade1ea60534831db0b73d7c67da363bf7ca097043f0d52bc9f2e15df8ca1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\authoring\\gross-reference.vibe",
+      "bytes": 1224086,
+      "sha256": "b2465f609952639eb33d1d1402f3e82ca060bb6aec04607a6975619277814ea0",
+      "claimed": "b2465f609952639eb33d1d1402f3e82ca060bb6aec04607a6975619277814ea0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\authoring\\left-bicipital-contents.vibe",
+      "bytes": 4747,
+      "sha256": "7b732e563861cb0953e3aaf25709f7cb62375da89f489fd5e327845229f0f800",
+      "claimed": "7b732e563861cb0953e3aaf25709f7cb62375da89f489fd5e327845229f0f800"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\authoring\\left-bicipital-interface.vibe",
+      "bytes": 10506,
+      "sha256": "fa3276228875eb0b5a654cdafbdcef8d9edaba13fe92d6beba041927a6fcc060",
+      "claimed": "fa3276228875eb0b5a654cdafbdcef8d9edaba13fe92d6beba041927a6fcc060"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\authoring\\left-bicipital-populated.vibe",
+      "bytes": 13850,
+      "sha256": "67172e0f0aa3c6753d4499943c9c446667cd279aa52a60950812be01f25132d4",
+      "claimed": "67172e0f0aa3c6753d4499943c9c446667cd279aa52a60950812be01f25132d4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\authoring\\left-carpal-contents.vibe",
+      "bytes": 14802,
+      "sha256": "650989ac793084a5dd4d08f41128c89a5d343ebd06ba016c8acadf639f2fbc05",
+      "claimed": "650989ac793084a5dd4d08f41128c89a5d343ebd06ba016c8acadf639f2fbc05"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\authoring\\left-carpal-interface.vibe",
+      "bytes": 12548,
+      "sha256": "bca6b9cee0b4d105d7eaa66f2cd721d1d527b7f4fbf7b0f206bd5aa4214fc8f5",
+      "claimed": "bca6b9cee0b4d105d7eaa66f2cd721d1d527b7f4fbf7b0f206bd5aa4214fc8f5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\authoring\\left-carpal-populated.vibe",
+      "bytes": 25945,
+      "sha256": "f2fb16edbe18c01f4311a615bbf6159ab1db1803bdf409f5b59259fd2813f098",
+      "claimed": "f2fb16edbe18c01f4311a615bbf6159ab1db1803bdf409f5b59259fd2813f098"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\authoring\\left-digital-contents.vibe",
+      "bytes": 5518,
+      "sha256": "cf63b7853eaf0bd0d6eb1a432658e6b44817e5484bd71028d2e7c55af9869149",
+      "claimed": "cf63b7853eaf0bd0d6eb1a432658e6b44817e5484bd71028d2e7c55af9869149"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\authoring\\left-digital-interface.vibe",
+      "bytes": 11021,
+      "sha256": "ce383908acad106415eb55f6868762c9fb053105f53db1c3f81421bb21ceb34c",
+      "claimed": "ce383908acad106415eb55f6868762c9fb053105f53db1c3f81421bb21ceb34c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\authoring\\left-digital-populated.vibe",
+      "bytes": 15131,
+      "sha256": "88eab0b649ebcb63441e2ba1006042edd9a62553080e9f4fc5f0d7f6ca053407",
+      "claimed": "88eab0b649ebcb63441e2ba1006042edd9a62553080e9f4fc5f0d7f6ca053407"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\authoring\\motion.py",
+      "bytes": 2144,
+      "sha256": "9141b5e81a530ab7bcd4bbcaa0fedb406cb3b9509c6347cbbe00b8e6e447f2e0",
+      "claimed": "9141b5e81a530ab7bcd4bbcaa0fedb406cb3b9509c6347cbbe00b8e6e447f2e0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\authoring\\native_cap_audit.py",
+      "bytes": 12329,
+      "sha256": "a4ea743719c57b42ddeb833a0cf4a70f9ba4799d60243457cb6e3995fd34af26",
+      "claimed": "a4ea743719c57b42ddeb833a0cf4a70f9ba4799d60243457cb6e3995fd34af26"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\authoring\\right-bicipital-contents.vibe",
+      "bytes": 5011,
+      "sha256": "778f71e587f55c4b55e6b4365a7802a421e794bce07f1db4d15fbc4064c42cbe",
+      "claimed": "778f71e587f55c4b55e6b4365a7802a421e794bce07f1db4d15fbc4064c42cbe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\authoring\\right-bicipital-interface.vibe",
+      "bytes": 10987,
+      "sha256": "5fc014b1ec8a190343f17f41b01b499a94842dfedb2b095ab2f92ba70698c441",
+      "claimed": "5fc014b1ec8a190343f17f41b01b499a94842dfedb2b095ab2f92ba70698c441"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\authoring\\right-bicipital-populated.vibe",
+      "bytes": 14592,
+      "sha256": "32e94bdd35927deab391cf2cc29f5ece8d4af4541e3bc8aa4ae74120faf9ff4a",
+      "claimed": "32e94bdd35927deab391cf2cc29f5ece8d4af4541e3bc8aa4ae74120faf9ff4a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\authoring\\right-carpal-contents.vibe",
+      "bytes": 15540,
+      "sha256": "eabb21a00a3e8f481d4ea7522d5ba175ed6a684bb17ba88d0d8dc472b705d86b",
+      "claimed": "eabb21a00a3e8f481d4ea7522d5ba175ed6a684bb17ba88d0d8dc472b705d86b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\authoring\\right-carpal-interface.vibe",
+      "bytes": 13072,
+      "sha256": "52650eaa27f51f57fd8d8447f9bbbfe8f172d7c77c4248b39b5d67cecb3a1cdc",
+      "claimed": "52650eaa27f51f57fd8d8447f9bbbfe8f172d7c77c4248b39b5d67cecb3a1cdc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\authoring\\right-carpal-populated.vibe",
+      "bytes": 27204,
+      "sha256": "4614563fc8fa65548018f337fef5433ac6d2b9442d202c841ee7dd6e355ec059",
+      "claimed": "4614563fc8fa65548018f337fef5433ac6d2b9442d202c841ee7dd6e355ec059"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\authoring\\right-digital-contents.vibe",
+      "bytes": 5643,
+      "sha256": "c3841ab2cbd5ddc9c00819d0ba4943c133c46059ddccedc59c849438b19ca623",
+      "claimed": "c3841ab2cbd5ddc9c00819d0ba4943c133c46059ddccedc59c849438b19ca623"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\authoring\\right-digital-interface.vibe",
+      "bytes": 11552,
+      "sha256": "fbe078ada2d6bbe3c9b55c0deb52db5c6598f706932060661053d94f3872ed2c",
+      "claimed": "fbe078ada2d6bbe3c9b55c0deb52db5c6598f706932060661053d94f3872ed2c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\authoring\\right-digital-populated.vibe",
+      "bytes": 15784,
+      "sha256": "2e9aaf465294fbd84dd6f97057f2eb4eebeb4af84ee6aeda1b99764922708ec8",
+      "claimed": "2e9aaf465294fbd84dd6f97057f2eb4eebeb4af84ee6aeda1b99764922708ec8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\authoring\\semantics.py",
+      "bytes": 10433,
+      "sha256": "7c48fa48010c03e5340b9c2524af0c29e19d6ae01b681ad4e4b95ece321da6cc",
+      "claimed": "7c48fa48010c03e5340b9c2524af0c29e19d6ae01b681ad4e4b95ece321da6cc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\authoring\\tendon-glide.vibe",
+      "bytes": 116347,
+      "sha256": "76ae46b1173b0de117d803bb7ced536a88e0a2d7dbd474fca8a16894949a2058",
+      "claimed": "76ae46b1173b0de117d803bb7ced536a88e0a2d7dbd474fca8a16894949a2058"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\authoring\\whole.vibe",
+      "bytes": 1251835,
+      "sha256": "5aaa19b43962f36cfd1d7a0b826aac8a460210981a5de52d286ece8a9b199af3",
+      "claimed": "5aaa19b43962f36cfd1d7a0b826aac8a460210981a5de52d286ece8a9b199af3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\regions\\left_forearm.10d",
+      "bytes": 92672,
+      "sha256": "a9637010fc013a8ff23f404847f2e4e983a4d2b0df100be0869d37e32064b136",
+      "claimed": "a9637010fc013a8ff23f404847f2e4e983a4d2b0df100be0869d37e32064b136"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\regions\\left_hand.10d",
+      "bytes": 155456,
+      "sha256": "5b251209817e38b33f7a8667c35a3b7536ab977524d905b940e2b76ff42ce530",
+      "claimed": "5b251209817e38b33f7a8667c35a3b7536ab977524d905b940e2b76ff42ce530"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\regions\\left_shoulder_arm.10d",
+      "bytes": 63744,
+      "sha256": "e128f34865dcee820405c6b29015a3b676dba1938aad9dfafe2b553efbf8211a",
+      "claimed": "e128f34865dcee820405c6b29015a3b676dba1938aad9dfafe2b553efbf8211a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\regions\\right_forearm.10d",
+      "bytes": 92416,
+      "sha256": "d21f67ce9c73cad0d8efcc22feb9389fa94dff3826988c31459f9a0564635f67",
+      "claimed": "d21f67ce9c73cad0d8efcc22feb9389fa94dff3826988c31459f9a0564635f67"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\regions\\right_hand.10d",
+      "bytes": 154880,
+      "sha256": "236021f794dee49c1088fe6b31f78a568048bbc5170015d67bf048727ed80a5a",
+      "claimed": "236021f794dee49c1088fe6b31f78a568048bbc5170015d67bf048727ed80a5a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\regions\\right_shoulder_arm.10d",
+      "bytes": 63680,
+      "sha256": "01dbd8ccc53edaf1072cf32168cbcda9408fd5b62e29f2f6430e3cf79a55318d",
+      "claimed": "01dbd8ccc53edaf1072cf32168cbcda9408fd5b62e29f2f6430e3cf79a55318d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\rights\\authorship.n3",
+      "bytes": 653,
+      "sha256": "5deea42f4466d71db6652bb8529769674d7714049ce847878e3d323150832f0f",
+      "claimed": "5deea42f4466d71db6652bb8529769674d7714049ce847878e3d323150832f0f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\sections\\axial-forearm-flexor-extensor-compartments.json",
+      "bytes": 1099,
+      "sha256": "020864c2a89cfa588471227255be723d8eec8eb83e9a75a413f87df60bc4a946",
+      "claimed": "020864c2a89cfa588471227255be723d8eec8eb83e9a75a413f87df60bc4a946"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\sections\\axial-metacarpal-thenar-hypothenar-interossei.json",
+      "bytes": 1097,
+      "sha256": "72b832d715fb3209f78c48c4b62e498a9ccbf29d5dd7fdac3c0991416d390fdb",
+      "claimed": "72b832d715fb3209f78c48c4b62e498a9ccbf29d5dd7fdac3c0991416d390fdb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\sections\\coronal-shoulder-to-intrinsic-hand.json",
+      "bytes": 1101,
+      "sha256": "b6a4922092ee8010468cecbc41faf7ad4e3d55ba90e550f0db7b97d6e271f355",
+      "claimed": "b6a4922092ee8010468cecbc41faf7ad4e3d55ba90e550f0db7b97d6e271f355"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\sections\\left-bicipital-contents.json",
+      "bytes": 1103,
+      "sha256": "6be61b7f80735d237a8a65a796346c4b0d24d0aca1212e6d18b3d713d61bf13f",
+      "claimed": "6be61b7f80735d237a8a65a796346c4b0d24d0aca1212e6d18b3d713d61bf13f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\sections\\left-bicipital-interface.json",
+      "bytes": 1499,
+      "sha256": "8ec24ae6763f335c27a1f1e7c1af8b9305d6982c8beaab9f613973bf2e10f9f9",
+      "claimed": "8ec24ae6763f335c27a1f1e7c1af8b9305d6982c8beaab9f613973bf2e10f9f9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\sections\\left-bicipital-populated.json",
+      "bytes": 1488,
+      "sha256": "ec07fe4f9ddd013635db61008c5a92bf1de266e4e50c299a59489be6d78b25f4",
+      "claimed": "ec07fe4f9ddd013635db61008c5a92bf1de266e4e50c299a59489be6d78b25f4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\sections\\left-carpal-contents.json",
+      "bytes": 1123,
+      "sha256": "06922e0a623f1b85f50342cd6fd713fb5b4ff17fe81a5e30fb3119888fff1c27",
+      "claimed": "06922e0a623f1b85f50342cd6fd713fb5b4ff17fe81a5e30fb3119888fff1c27"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\sections\\left-carpal-interface.json",
+      "bytes": 1504,
+      "sha256": "10cae9c048340d212e54442a7f0263880e7d54c036d3796b4d9caf6496eba64c",
+      "claimed": "10cae9c048340d212e54442a7f0263880e7d54c036d3796b4d9caf6496eba64c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\sections\\left-carpal-populated.json",
+      "bytes": 1488,
+      "sha256": "af3094c349fb9c9e7c76a5f01275a81b702fd7d9eabc1721ac1361a894d9ef2d",
+      "claimed": "af3094c349fb9c9e7c76a5f01275a81b702fd7d9eabc1721ac1361a894d9ef2d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\sections\\left-digital-contents.json",
+      "bytes": 1126,
+      "sha256": "22c95824270dc1a9267bfda5933e3d515f2cb6eb50a600cfead82e0b625b483f",
+      "claimed": "22c95824270dc1a9267bfda5933e3d515f2cb6eb50a600cfead82e0b625b483f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\sections\\left-digital-interface.json",
+      "bytes": 1498,
+      "sha256": "8ce5cd961dd978d1742ae283e0a5833f777b71c439e31849bfdd723a24c3782f",
+      "claimed": "8ce5cd961dd978d1742ae283e0a5833f777b71c439e31849bfdd723a24c3782f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\sections\\left-digital-populated.json",
+      "bytes": 1484,
+      "sha256": "d99eb4845de6963a62c2e07ed5e403d02467b7929c5cdda12159ef07e3301078",
+      "claimed": "d99eb4845de6963a62c2e07ed5e403d02467b7929c5cdda12159ef07e3301078"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\sections\\right-bicipital-contents.json",
+      "bytes": 1103,
+      "sha256": "73b4a20632592d17350888d47fb6b0dd7fe107b6a5aa89e82ad626e310b0cf18",
+      "claimed": "73b4a20632592d17350888d47fb6b0dd7fe107b6a5aa89e82ad626e310b0cf18"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\sections\\right-bicipital-interface.json",
+      "bytes": 1499,
+      "sha256": "21a0a667e8339301ac3eb87c03f563d86a2c83afd1393cd666de64fbaa940bb0",
+      "claimed": "21a0a667e8339301ac3eb87c03f563d86a2c83afd1393cd666de64fbaa940bb0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\sections\\right-bicipital-populated.json",
+      "bytes": 1486,
+      "sha256": "0ea8a69d5816141984b119dcfa42267618ea49d894b734ce52e960350678d988",
+      "claimed": "0ea8a69d5816141984b119dcfa42267618ea49d894b734ce52e960350678d988"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\sections\\right-carpal-contents.json",
+      "bytes": 1123,
+      "sha256": "85d7ad4351c046150bf272ebdbde8421362c30a6b4cd0582750eac4468fff8af",
+      "claimed": "85d7ad4351c046150bf272ebdbde8421362c30a6b4cd0582750eac4468fff8af"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\sections\\right-carpal-interface.json",
+      "bytes": 1504,
+      "sha256": "8daebfebe19254b5523303ada168d153cccaf9dedf2f11fef8062ea51c6d1c51",
+      "claimed": "8daebfebe19254b5523303ada168d153cccaf9dedf2f11fef8062ea51c6d1c51"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\sections\\right-carpal-populated.json",
+      "bytes": 1488,
+      "sha256": "9127c07f5bdb21e412c2aa776f75ef417cdd285fb5e7c778eb42fab8f488877f",
+      "claimed": "9127c07f5bdb21e412c2aa776f75ef417cdd285fb5e7c778eb42fab8f488877f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\sections\\right-digital-contents.json",
+      "bytes": 1126,
+      "sha256": "d588c24f52b8b10874399ae35ecee72dbc91ca5e12e03699b5291feed2d11d44",
+      "claimed": "d588c24f52b8b10874399ae35ecee72dbc91ca5e12e03699b5291feed2d11d44"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\sections\\right-digital-interface.json",
+      "bytes": 1498,
+      "sha256": "0c399eef1825179cc0b332aeeb66fcb58c25497842522e79f5c566d24abcb654",
+      "claimed": "0c399eef1825179cc0b332aeeb66fcb58c25497842522e79f5c566d24abcb654"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\export\\sections\\right-digital-populated.json",
+      "bytes": 1484,
+      "sha256": "799aacd9946c9b2c3578f1972b9bb23fe30bae24ea6681110141fd12f63b1634",
+      "claimed": "799aacd9946c9b2c3578f1972b9bb23fe30bae24ea6681110141fd12f63b1634"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\supplementary\\left_forearm.log",
+      "bytes": 142,
+      "sha256": "1f932a3914c825df4976d2695028fda2a55797e39be03fc1230d1fad34db5bb0",
+      "claimed": "1f932a3914c825df4976d2695028fda2a55797e39be03fc1230d1fad34db5bb0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\supplementary\\left_hand.log",
+      "bytes": 139,
+      "sha256": "778939c619e5023048f02931a51ccf33dcf19560ce523eb40082253823ffd5aa",
+      "claimed": "778939c619e5023048f02931a51ccf33dcf19560ce523eb40082253823ffd5aa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\supplementary\\right_forearm.log",
+      "bytes": 143,
+      "sha256": "1b1be79675c66bcfcf959209f35bd2ec3d7246e325a9f8d86c72269c5b29fd9d",
+      "claimed": "1b1be79675c66bcfcf959209f35bd2ec3d7246e325a9f8d86c72269c5b29fd9d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\supplementary\\right_hand.log",
+      "bytes": 140,
+      "sha256": "adaec14260347ba6bd1cadd32ec570d5027bf058177c33593ea2b4cd51513e01",
+      "claimed": "adaec14260347ba6bd1cadd32ec570d5027bf058177c33593ea2b4cd51513e01"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\supplementary\\left_forearm\\front-view-assumed.png",
+      "bytes": 292487,
+      "sha256": "0044b64d2c2a233b733240cef0a54b5d2246835ae3d98ac24cad17bb73decbb6",
+      "claimed": "0044b64d2c2a233b733240cef0a54b5d2246835ae3d98ac24cad17bb73decbb6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\supplementary\\left_forearm\\index.html",
+      "bytes": 1092525,
+      "sha256": "3ef6a4d756d672882e76c5dce35d5f78f331ba8175cb0005e8c978fd2b965753",
+      "claimed": "3ef6a4d756d672882e76c5dce35d5f78f331ba8175cb0005e8c978fd2b965753"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\supplementary\\left_forearm\\review-receipt.json",
+      "bytes": 3735,
+      "sha256": "351a72ffdb026b099d42507e8e79f44ebc874fcec64b5a2f1a55c4343ea4eb36",
+      "claimed": "351a72ffdb026b099d42507e8e79f44ebc874fcec64b5a2f1a55c4343ea4eb36"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\supplementary\\left_forearm\\side-view-assumed.png",
+      "bytes": 190344,
+      "sha256": "cef85c7438f593048860092352c8b608a66fff7bfc932527db4a335f62a27470",
+      "claimed": "cef85c7438f593048860092352c8b608a66fff7bfc932527db4a335f62a27470"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\supplementary\\left_forearm\\three-quarter-view-assumed.png",
+      "bytes": 319651,
+      "sha256": "075128aecccfa4b94dd7d06cd3c1b4639c244f5bbae597e9f237fd0ced6c56e3",
+      "claimed": "075128aecccfa4b94dd7d06cd3c1b4639c244f5bbae597e9f237fd0ced6c56e3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\supplementary\\left_hand\\front-view-assumed.png",
+      "bytes": 401458,
+      "sha256": "c03c18aeb411cbffbc0fb1c6449ec6d3b396336c4b353d7806ae5ed2407e1fe7",
+      "claimed": "c03c18aeb411cbffbc0fb1c6449ec6d3b396336c4b353d7806ae5ed2407e1fe7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\supplementary\\left_hand\\index.html",
+      "bytes": 1481553,
+      "sha256": "f7d01d3f9dafc5ab6cf6c68ea3d5fd155718beddff6ff0f4271fdda641a7f966",
+      "claimed": "f7d01d3f9dafc5ab6cf6c68ea3d5fd155718beddff6ff0f4271fdda641a7f966"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\supplementary\\left_hand\\review-receipt.json",
+      "bytes": 3731,
+      "sha256": "26dc8b45fdae011eadc1dec338467f41c1557e13c6126b8239a4afb34f2b3a75",
+      "claimed": "26dc8b45fdae011eadc1dec338467f41c1557e13c6126b8239a4afb34f2b3a75"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\supplementary\\left_hand\\side-view-assumed.png",
+      "bytes": 248128,
+      "sha256": "a2a132afcae9ac61f3248cea002f210c3cb6adf368c455a77c4af2572603e2a5",
+      "claimed": "a2a132afcae9ac61f3248cea002f210c3cb6adf368c455a77c4af2572603e2a5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\supplementary\\left_hand\\three-quarter-view-assumed.png",
+      "bytes": 444673,
+      "sha256": "21e550e0a6dfa9a653455966eacfdccdb9354c2329d701a9835e2f9fb8121973",
+      "claimed": "21e550e0a6dfa9a653455966eacfdccdb9354c2329d701a9835e2f9fb8121973"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\supplementary\\right_forearm\\front-view-assumed.png",
+      "bytes": 274582,
+      "sha256": "b3d9dca3e13e3b1fe443757589b24940e6ad3d8fea10cbcf861c6a728dc664c5",
+      "claimed": "b3d9dca3e13e3b1fe443757589b24940e6ad3d8fea10cbcf861c6a728dc664c5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\supplementary\\right_forearm\\index.html",
+      "bytes": 1001645,
+      "sha256": "cd3f30ec9f5fb47221ec3aed6ff1d181889ca9e043d78bae150964c174b0ada8",
+      "claimed": "cd3f30ec9f5fb47221ec3aed6ff1d181889ca9e043d78bae150964c174b0ada8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\supplementary\\right_forearm\\review-receipt.json",
+      "bytes": 3740,
+      "sha256": "897c42970a88814927383d08116a078691ea821b87bf4b436478c27dfd3d22bb",
+      "claimed": "897c42970a88814927383d08116a078691ea821b87bf4b436478c27dfd3d22bb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\supplementary\\right_forearm\\side-view-assumed.png",
+      "bytes": 169430,
+      "sha256": "e4de07d7f071aa547a01b281b2213150986b1c00cc88e9ae30111fa90990daa7",
+      "claimed": "e4de07d7f071aa547a01b281b2213150986b1c00cc88e9ae30111fa90990daa7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\supplementary\\right_forearm\\three-quarter-view-assumed.png",
+      "bytes": 290303,
+      "sha256": "a1711838138c3d1f5e458930737049b16cff2ce612ee11a2111ebbcf4c42c566",
+      "claimed": "a1711838138c3d1f5e458930737049b16cff2ce612ee11a2111ebbcf4c42c566"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\supplementary\\right_hand\\front-view-assumed.png",
+      "bytes": 352722,
+      "sha256": "989a679be5be010b0db6ea8b41409512605348dec7a8f12245271dc4989c6b04",
+      "claimed": "989a679be5be010b0db6ea8b41409512605348dec7a8f12245271dc4989c6b04"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\supplementary\\right_hand\\index.html",
+      "bytes": 1314235,
+      "sha256": "dbd647af220c7fc6a39d1c35379a5906d5db966482fe07a8c5f1508e1b199aba",
+      "claimed": "dbd647af220c7fc6a39d1c35379a5906d5db966482fe07a8c5f1508e1b199aba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\supplementary\\right_hand\\review-receipt.json",
+      "bytes": 3734,
+      "sha256": "a6fc936c062e89fcd1f3d46ed068971411f992d5fb6e7bba3e2689e251ed3f11",
+      "claimed": "a6fc936c062e89fcd1f3d46ed068971411f992d5fb6e7bba3e2689e251ed3f11"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\supplementary\\right_hand\\side-view-assumed.png",
+      "bytes": 234471,
+      "sha256": "24b874e735e194a5823280ee93712b555cb83d74ff605ec05b62d134262d963b",
+      "claimed": "24b874e735e194a5823280ee93712b555cb83d74ff605ec05b62d134262d963b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\supplementary\\right_hand\\three-quarter-view-assumed.png",
+      "bytes": 381578,
+      "sha256": "ff76d60cdaf853453f788fc0eca7d2ca650fe5f995d781b78c87d16ca032dff8",
+      "claimed": "ff76d60cdaf853453f788fc0eca7d2ca650fe5f995d781b78c87d16ca032dff8"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-i\\field-whole\\source-leaf.hmc",
+      "bytes": 2514057,
+      "sha256": "5a8742385769ba2a017d25d8039bbf154a8958b56b30d40c1ea980cca953c4e6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-i\\geometry\\source-leaf.hmc",
+      "bytes": 2490884,
+      "sha256": "d13a158841a99cf546d174d0b029eb0981d8c75487a028b42a8cddb6211212e6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-bicipital-contents\\source-leaf.hmc",
+      "bytes": 428129,
+      "sha256": "98300313ce62f6f576ce356ca077f012b7f1269a4f0737f12a8721e86ef07253"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-bicipital-interface\\source-leaf.hmc",
+      "bytes": 469094,
+      "sha256": "a24c61027cdf4dc48dde99ae0ce84a512644d0a96fdb2c828a916f4b166fc8bb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-bicipital-populated\\source-leaf.hmc",
+      "bytes": 477284,
+      "sha256": "df32cc74b8e0ce1b9b6f45f3a080fce996b497d9f975a69f344c8fcadc056f25"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-carpal-contents\\source-leaf.hmc",
+      "bytes": 542803,
+      "sha256": "aa0b4e1e4e5485862b60c626c13cce19502f68cc5984b6534ec9f51574d790c9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-carpal-interface\\source-leaf.hmc",
+      "bytes": 501851,
+      "sha256": "b8a1e04a5f4fe6b4bb1ee55d92c7fe63fa37819f052e335d4ab5241ea5d9eb12"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-carpal-populated\\source-leaf.hmc",
+      "bytes": 522332,
+      "sha256": "a29c1f6daf0688f593407211a1672bcb9c6435a6e3a428b55190dde5e3d7114f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-digital-contents\\source-leaf.hmc",
+      "bytes": 288856,
+      "sha256": "d42cfcac02ae39f63ef2553185f700003e9cd0aaf3cc3d4ddfcdecb0233b8409"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-digital-interface\\source-leaf.hmc",
+      "bytes": 378976,
+      "sha256": "22f0ad12a05bb67be204b58a286ae0377d8423e61ea9861c0fc2aa9678199f0e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-left-digital-populated\\source-leaf.hmc",
+      "bytes": 387162,
+      "sha256": "cbf3286d31cb861422e792540bd1997177c62063eaf66c29d640763bd0f6661e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-bicipital-contents\\source-leaf.hmc",
+      "bytes": 424034,
+      "sha256": "9f4971dc12b6e310931dddfcbe7e9188f61e36e021ae3a5e95beb17d5043b5e1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-bicipital-interface\\source-leaf.hmc",
+      "bytes": 469084,
+      "sha256": "6571d82db15525f393d7de2bc08dc00222a4496e8dd12e54b1a5642631bacbc8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-bicipital-populated\\source-leaf.hmc",
+      "bytes": 473185,
+      "sha256": "31f7a22d46b72cbd9475795528f33eed0c4f86c3a6697fd3ada5dbe1b7e28c89"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-carpal-contents\\source-leaf.hmc",
+      "bytes": 542808,
+      "sha256": "1a298d2d0858ae3101e10a99ba6b94334b8b18d3fe7fe02906e2efe9966d7485"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-carpal-interface\\source-leaf.hmc",
+      "bytes": 501857,
+      "sha256": "c5e6e45bac5cb949676ac899252a2d7c299c4d74e88f585d03f3fac67d3ba75d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-carpal-populated\\source-leaf.hmc",
+      "bytes": 522332,
+      "sha256": "55ac9a8a85493644106cbf77ef3ee3be60dc5c290ebded18da43cb7a0d0a9f67"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-digital-contents\\source-leaf.hmc",
+      "bytes": 284765,
+      "sha256": "18f09bb0b669f098a55c3a95a56429a0572bd448c9bcd7d5f9b1eaabfb0d5274"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-digital-interface\\source-leaf.hmc",
+      "bytes": 354399,
+      "sha256": "8b9c83a1232f866dd996743fd3f3d6e02ef9349736d089476f6400c14222a934"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-right-digital-populated\\source-leaf.hmc",
+      "bytes": 358493,
+      "sha256": "1d905e1b3399f443e17196812c126dfd705236eddf909dea312685e11b6f4f59"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-whole\\source-leaf.hmc",
+      "bytes": 2485388,
+      "sha256": "6b07e9d29cda83b06bb61b6f287a640af94c8380d4dcbd3665d6f09c9face850"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\geometry\\source-leaf.hmc",
+      "bytes": 2482697,
+      "sha256": "71770b04b4858bad6b61464669a8fdb6e76f2f563203061c67b6bb1f4845939c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\native-actuator\\source-leaf.hmc",
+      "bytes": 313297,
+      "sha256": "6531edaf54185f720aa8f6328088894ddac72bebca84984d9453a0afa0cd65dd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\field-left-bicipital-contents\\source-leaf.hmc",
+      "bytes": 428129,
+      "sha256": "98300313ce62f6f576ce356ca077f012b7f1269a4f0737f12a8721e86ef07253"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\field-left-bicipital-interface\\source-leaf.hmc",
+      "bytes": 469094,
+      "sha256": "a24c61027cdf4dc48dde99ae0ce84a512644d0a96fdb2c828a916f4b166fc8bb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\field-left-carpal-contents\\source-leaf.hmc",
+      "bytes": 542805,
+      "sha256": "ce553e09456b4b54228859fe5f09422f234108d718bc0ffcca1ef8143a4bd90a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\field-left-carpal-interface\\source-leaf.hmc",
+      "bytes": 501851,
+      "sha256": "b8a1e04a5f4fe6b4bb1ee55d92c7fe63fa37819f052e335d4ab5241ea5d9eb12"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\field-left-digital-contents\\source-leaf.hmc",
+      "bytes": 288856,
+      "sha256": "d42cfcac02ae39f63ef2553185f700003e9cd0aaf3cc3d4ddfcdecb0233b8409"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\field-left-digital-interface\\source-leaf.hmc",
+      "bytes": 378976,
+      "sha256": "22f0ad12a05bb67be204b58a286ae0377d8423e61ea9861c0fc2aa9678199f0e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\field-right-bicipital-contents\\source-leaf.hmc",
+      "bytes": 424034,
+      "sha256": "9f4971dc12b6e310931dddfcbe7e9188f61e36e021ae3a5e95beb17d5043b5e1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\field-right-bicipital-interface\\source-leaf.hmc",
+      "bytes": 469084,
+      "sha256": "6571d82db15525f393d7de2bc08dc00222a4496e8dd12e54b1a5642631bacbc8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\field-right-carpal-contents\\source-leaf.hmc",
+      "bytes": 542809,
+      "sha256": "541c3f45054a54b3b174fa65a0ffb628bc70a669308bd1bb9dc5573e2e3f1bd7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\field-right-carpal-interface\\source-leaf.hmc",
+      "bytes": 501857,
+      "sha256": "c5e6e45bac5cb949676ac899252a2d7c299c4d74e88f585d03f3fac67d3ba75d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\field-right-digital-contents\\source-leaf.hmc",
+      "bytes": 284765,
+      "sha256": "18f09bb0b669f098a55c3a95a56429a0572bd448c9bcd7d5f9b1eaabfb0d5274"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\field-right-digital-interface\\source-leaf.hmc",
+      "bytes": 354399,
+      "sha256": "8b9c83a1232f866dd996743fd3f3d6e02ef9349736d089476f6400c14222a934"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\field-whole\\source-leaf.hmc",
+      "bytes": 2473101,
+      "sha256": "27a008d8b03aefb847973d45ed85b2f44ba6e6fd342e65c11bc58b4396be30c6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\geometry\\source-leaf.hmc",
+      "bytes": 2474492,
+      "sha256": "39a6c17fdceadc15fa2341813f5d7cf7b82715490c6f770bd6ef53bd9d558ec3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\native-actuator\\source-leaf.hmc",
+      "bytes": 313297,
+      "sha256": "6531edaf54185f720aa8f6328088894ddac72bebca84984d9453a0afa0cd65dd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\field-left-bicipital-contents\\source-leaf.hmc",
+      "bytes": 428128,
+      "sha256": "6995643dc8c5c763242d71d3b130ea02718c9068b183dd4e50e6601024eb612b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\field-left-bicipital-interface\\source-leaf.hmc",
+      "bytes": 469090,
+      "sha256": "04a983191da1cf33ecd0564f0599f52e978480cb86878f41eee1726a11472774"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\field-left-carpal-contents\\source-leaf.hmc",
+      "bytes": 542805,
+      "sha256": "4ecbeafe321e668b0aa4a052ae8d595591a559e33afd67f2f62abbc16aab9da9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\field-left-carpal-interface\\source-leaf.hmc",
+      "bytes": 501854,
+      "sha256": "89d23c1142f694438413e89426de43310642bca2b9d8e171e99e88f34244f0a4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\field-left-digital-contents\\source-leaf.hmc",
+      "bytes": 288854,
+      "sha256": "9e10b5a8d16ed33bdd77ea853565a620a968de59d3ec54fb2f2490acc0b8c8a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\field-left-digital-interface\\source-leaf.hmc",
+      "bytes": 378978,
+      "sha256": "ac289c98f339a30e843bf0e04700271e732e4e88b48ea85ab6df35924069c40f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\field-right-bicipital-contents\\source-leaf.hmc",
+      "bytes": 424029,
+      "sha256": "d409c2468633c72c6048547eaa2dce8c5ac0808fb30e88ae7996c2c538ee4fe4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\field-right-bicipital-interface\\source-leaf.hmc",
+      "bytes": 469091,
+      "sha256": "6068cf7225d6ff05c67353f71e50010ab64cff864c24242721a44379dc83dd50"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\field-right-carpal-contents\\source-leaf.hmc",
+      "bytes": 542808,
+      "sha256": "6e4fd33855986e5c574292cd419d718c60cfea93b9285cb288302f50a8d1b79f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\field-right-carpal-interface\\source-leaf.hmc",
+      "bytes": 501857,
+      "sha256": "e7157fb32e69be9f57293384c790d23806ee0c43e6ac92fe27b3b9658db6ceb4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\field-right-digital-contents\\source-leaf.hmc",
+      "bytes": 284768,
+      "sha256": "17c1e65ade30e395174da8587d71cd107f74002e8ac35e3f025a37337bf3e38b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\field-right-digital-interface\\source-leaf.hmc",
+      "bytes": 354394,
+      "sha256": "eb2a17bca6d0392d726f642495e49825afe9d668ce32e148b0bfcdef49834c99"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\field-whole\\source-leaf.hmc",
+      "bytes": 2460813,
+      "sha256": "f8d8fe01b79d701f9f9ed1198a15cb051a5dcd3c173ec116872f129e498955ee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\geometry\\source-leaf.hmc",
+      "bytes": 2474497,
+      "sha256": "a7bbf9a1a60e6cdf2849215623c650260d10299d65bef711e0a9d484c4f280d8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\field-left-bicipital-contents\\source-leaf.hmc",
+      "bytes": 428128,
+      "sha256": "6995643dc8c5c763242d71d3b130ea02718c9068b183dd4e50e6601024eb612b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\field-left-bicipital-interface\\source-leaf.hmc",
+      "bytes": 469090,
+      "sha256": "04a983191da1cf33ecd0564f0599f52e978480cb86878f41eee1726a11472774"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\field-left-carpal-contents\\source-leaf.hmc",
+      "bytes": 542804,
+      "sha256": "12e490696275155e0c59679cfafeb324973229d78dbb37653dc5eaac7677a748"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\field-left-carpal-interface\\source-leaf.hmc",
+      "bytes": 501856,
+      "sha256": "efdc48e1aa98c169732fca79616476f29bf9aceadbf48986ddfba27a6345dfe0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\field-left-digital-contents\\source-leaf.hmc",
+      "bytes": 288854,
+      "sha256": "9e10b5a8d16ed33bdd77ea853565a620a968de59d3ec54fb2f2490acc0b8c8a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\field-left-digital-interface\\source-leaf.hmc",
+      "bytes": 378978,
+      "sha256": "ac289c98f339a30e843bf0e04700271e732e4e88b48ea85ab6df35924069c40f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\field-right-bicipital-contents\\source-leaf.hmc",
+      "bytes": 424029,
+      "sha256": "d409c2468633c72c6048547eaa2dce8c5ac0808fb30e88ae7996c2c538ee4fe4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\field-right-bicipital-interface\\source-leaf.hmc",
+      "bytes": 469091,
+      "sha256": "6068cf7225d6ff05c67353f71e50010ab64cff864c24242721a44379dc83dd50"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\field-right-carpal-contents\\source-leaf.hmc",
+      "bytes": 542806,
+      "sha256": "539f5c41596785531002f22c60863657978c1512a659560bf3d3b2533f6bda06"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\field-right-carpal-interface\\source-leaf.hmc",
+      "bytes": 501856,
+      "sha256": "2e2cfaf5f9d3578f74c1cc7b83757e5f27fe0b9a8beb868704909fac61232197"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\field-right-digital-contents\\source-leaf.hmc",
+      "bytes": 284768,
+      "sha256": "17c1e65ade30e395174da8587d71cd107f74002e8ac35e3f025a37337bf3e38b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\field-right-digital-interface\\source-leaf.hmc",
+      "bytes": 354394,
+      "sha256": "eb2a17bca6d0392d726f642495e49825afe9d668ce32e148b0bfcdef49834c99"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\field-whole\\source-leaf.hmc",
+      "bytes": 2440338,
+      "sha256": "848bc9bac051da0bb68bed9d7876cd6acc3f54f5bc6dcf332c7d4f4a97eb365b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\geometry\\source-leaf.hmc",
+      "bytes": 2478588,
+      "sha256": "cdcc7b1cbdb5279b1d91c5d53a6f652f8f926034bfb22062e1f8c68d84185ff2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-c\\geometry\\product.hmc",
+      "bytes": 11171819,
+      "sha256": "c2bac4a991e83b817695e501c3ef80abe812afd859c9c69e48242e2b0b7f6f3d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-b\\field-left-bicipital-contents\\source-leaf.hmc",
+      "bytes": 428128,
+      "sha256": "6995643dc8c5c763242d71d3b130ea02718c9068b183dd4e50e6601024eb612b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-b\\field-left-bicipital-interface\\source-leaf.hmc",
+      "bytes": 473185,
+      "sha256": "7ce4a4400e6b971ecd52c966bcbaf55043dcae703316732442ec150d6ac87154"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-b\\field-left-carpal-contents\\source-leaf.hmc",
+      "bytes": 542804,
+      "sha256": "12e490696275155e0c59679cfafeb324973229d78dbb37653dc5eaac7677a748"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-b\\field-left-carpal-interface\\source-leaf.hmc",
+      "bytes": 505952,
+      "sha256": "9deaf7c8361cfa9d2e9c0fd82418128331658f0ef0fc1c1244958ded6137cbc2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-b\\field-left-digital-contents\\source-leaf.hmc",
+      "bytes": 288854,
+      "sha256": "9e10b5a8d16ed33bdd77ea853565a620a968de59d3ec54fb2f2490acc0b8c8a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-b\\field-left-digital-interface\\source-leaf.hmc",
+      "bytes": 383068,
+      "sha256": "d9974d270765440722dcce92afcafea37e27160cd24a65df9cece10f8fb24aed"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-b\\field-right-bicipital-contents\\source-leaf.hmc",
+      "bytes": 424029,
+      "sha256": "d409c2468633c72c6048547eaa2dce8c5ac0808fb30e88ae7996c2c538ee4fe4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-b\\field-right-bicipital-interface\\source-leaf.hmc",
+      "bytes": 473188,
+      "sha256": "273749bc7d70bc45b894c6591c43524a248425a2bbb680b78df51cb90f5296ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-b\\field-right-carpal-contents\\source-leaf.hmc",
+      "bytes": 542806,
+      "sha256": "539f5c41596785531002f22c60863657978c1512a659560bf3d3b2533f6bda06"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-b\\field-right-carpal-interface\\source-leaf.hmc",
+      "bytes": 505954,
+      "sha256": "e46e1621be4fa22dd6a94920cead9a2f18c6d133b9ff243bac3d95a5372999ea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-b\\field-right-digital-contents\\source-leaf.hmc",
+      "bytes": 284768,
+      "sha256": "17c1e65ade30e395174da8587d71cd107f74002e8ac35e3f025a37337bf3e38b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-b\\field-right-digital-interface\\source-leaf.hmc",
+      "bytes": 358495,
+      "sha256": "a6fb1d0d2166b6147aeb2c0e2e9d993185bde13dc43a871abbfed4cc32fb5cc9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-i\\geometry\\export\\left_forearm.10d",
+      "bytes": 92672,
+      "sha256": "a9637010fc013a8ff23f404847f2e4e983a4d2b0df100be0869d37e32064b136"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-i\\geometry\\export\\left_hand.10d",
+      "bytes": 155456,
+      "sha256": "5b251209817e38b33f7a8667c35a3b7536ab977524d905b940e2b76ff42ce530"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-i\\geometry\\export\\left_shoulder_arm.10d",
+      "bytes": 63744,
+      "sha256": "e128f34865dcee820405c6b29015a3b676dba1938aad9dfafe2b553efbf8211a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-i\\geometry\\export\\right_forearm.10d",
+      "bytes": 92416,
+      "sha256": "d21f67ce9c73cad0d8efcc22feb9389fa94dff3826988c31459f9a0564635f67"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-i\\geometry\\export\\right_hand.10d",
+      "bytes": 154880,
+      "sha256": "236021f794dee49c1088fe6b31f78a568048bbc5170015d67bf048727ed80a5a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-i\\geometry\\export\\right_shoulder_arm.10d",
+      "bytes": 63680,
+      "sha256": "01dbd8ccc53edaf1072cf32168cbcda9408fd5b62e29f2f6430e3cf79a55318d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-i\\field-whole\\export\\female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2.10d",
+      "bytes": 928448,
+      "sha256": "285767a9f02159f0f39aa56c810d51055fd64611b5e38cd74bceb1da330c31bd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\native-actuator\\export\\actuator-witness\\left-common-flexor-glide.10d",
+      "bytes": 4736,
+      "sha256": "ad5f2c7cef33e2c814afd6fd2ca5f544572ed8189669bffc7ee90ca309ddf509"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\native-actuator\\export\\actuator-witness\\left-common-flexor-recovered.10d",
+      "bytes": 4800,
+      "sha256": "0656c0d14ad2b6881f12cd528a7854c863072fdce974437daae58c283190ca97"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\native-actuator\\export\\actuator-witness\\left-common-flexor-rest.10d",
+      "bytes": 4736,
+      "sha256": "d24a63c27b3f2d615277760e15fe6063474aa2dea502047fa693740cefb37c7a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\native-actuator\\export\\actuator-witness\\left-index-A2-glide.10d",
+      "bytes": 4352,
+      "sha256": "d23c674640f4e4b643d6ff8c7155bccabaec229bef7b3588db3a8c152dae14da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\native-actuator\\export\\actuator-witness\\left-index-A2-recovered.10d",
+      "bytes": 4352,
+      "sha256": "cec95bd6502b0fd16697903b1043bb34659b807c577d59d5d3e9d055bc581352"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\native-actuator\\export\\actuator-witness\\left-index-A2-rest.10d",
+      "bytes": 4352,
+      "sha256": "3471bf718d7f8bf2ede52bb8179df0101a563e256dd0f19523eab8b19ed62ad3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\native-actuator\\export\\actuator-witness\\left-proximal-glide.10d",
+      "bytes": 5056,
+      "sha256": "a4ecdfa84a00d5877dc083dfa9aa3a219651baad5703ec0e0a8498382931be1f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\native-actuator\\export\\actuator-witness\\left-proximal-recovered.10d",
+      "bytes": 5056,
+      "sha256": "bf00b37ecd737d8d8bcb8b73d56c33f82942c02bda07599a3628b3f735724702"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\native-actuator\\export\\actuator-witness\\left-proximal-rest.10d",
+      "bytes": 5056,
+      "sha256": "c3d34c6bd8f422c947544571c4435cdb4e09d66c34912d3ce9746c3330dd5266"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\native-actuator\\export\\actuator-witness\\right-common-flexor-glide.10d",
+      "bytes": 4736,
+      "sha256": "26dd9374b4bc758b02ab40ab276daeccc3d44ab402f0ea23286c347ca0f3ab6c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\native-actuator\\export\\actuator-witness\\right-common-flexor-recovered.10d",
+      "bytes": 4800,
+      "sha256": "185d778bdd2d8de264cfe9786ecffc084cfba4fd68a0bc4f00cd15173cf51e2f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\native-actuator\\export\\actuator-witness\\right-common-flexor-rest.10d",
+      "bytes": 4736,
+      "sha256": "aba29eaebab7378ff00ffa7caf8bdc672114a37bea007399bbf787a89c1c6ffd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\native-actuator\\export\\actuator-witness\\right-index-A2-glide.10d",
+      "bytes": 4352,
+      "sha256": "90cc716b3d0367d5f322cb4f7f06c3263ea10163fe52599e1814488c55eb45fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\native-actuator\\export\\actuator-witness\\right-index-A2-recovered.10d",
+      "bytes": 4352,
+      "sha256": "85a706cc062cadcbb248db4ebde316405e759f183b5eb43e0c6efc0f45d28c69"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\native-actuator\\export\\actuator-witness\\right-index-A2-rest.10d",
+      "bytes": 4352,
+      "sha256": "bb23c7b135a1495f04fa173564017b570cb35c62067d106991bb1b8b1eb5a7d7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\native-actuator\\export\\actuator-witness\\right-proximal-glide.10d",
+      "bytes": 5056,
+      "sha256": "afca559a0822b3b034fc750cba3a27ae2697a4953daf825889a3155a74626e6a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\native-actuator\\export\\actuator-witness\\right-proximal-recovered.10d",
+      "bytes": 5056,
+      "sha256": "afcc15f303da2b9df6fd3659bed8cc61be84c3b57c58f3d598c5c8404a8bd990"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\native-actuator\\export\\actuator-witness\\right-proximal-rest.10d",
+      "bytes": 5056,
+      "sha256": "a693e54917b300551e19fc4ca610e1c4c0507c858113149e5ff1816f274d3445"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\geometry\\export\\left_forearm.10d",
+      "bytes": 92672,
+      "sha256": "a9637010fc013a8ff23f404847f2e4e983a4d2b0df100be0869d37e32064b136"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\geometry\\export\\left_hand.10d",
+      "bytes": 153600,
+      "sha256": "9d94768152866f62bcd58101f8f23091a10e6e58eb3bf7662beb17999e99587e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\geometry\\export\\left_shoulder_arm.10d",
+      "bytes": 63744,
+      "sha256": "e128f34865dcee820405c6b29015a3b676dba1938aad9dfafe2b553efbf8211a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\geometry\\export\\right_forearm.10d",
+      "bytes": 92416,
+      "sha256": "d21f67ce9c73cad0d8efcc22feb9389fa94dff3826988c31459f9a0564635f67"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\geometry\\export\\right_hand.10d",
+      "bytes": 153024,
+      "sha256": "bfedefc3a12ab98033a1dd68480f0f58cfd3170277e3bcebc1fee39c534b04bb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\geometry\\export\\right_shoulder_arm.10d",
+      "bytes": 63680,
+      "sha256": "01dbd8ccc53edaf1072cf32168cbcda9408fd5b62e29f2f6430e3cf79a55318d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\geometry\\export\\whole.10d",
+      "bytes": 601088,
+      "sha256": "a07014654ad7fe38309d5814515ad4a17ee2e0ef592122c1f2f7f13e86c53ac9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-whole\\export\\female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2.10d",
+      "bytes": 916672,
+      "sha256": "4edf2bca6089d802dbfb5895df04eb3e676d35ad09342fed60e8ea68ed24f536"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\native-actuator\\export\\actuator-witness\\left-common-flexor-glide.10d",
+      "bytes": 4736,
+      "sha256": "ad5f2c7cef33e2c814afd6fd2ca5f544572ed8189669bffc7ee90ca309ddf509"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\native-actuator\\export\\actuator-witness\\left-common-flexor-recovered.10d",
+      "bytes": 4800,
+      "sha256": "0656c0d14ad2b6881f12cd528a7854c863072fdce974437daae58c283190ca97"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\native-actuator\\export\\actuator-witness\\left-common-flexor-rest.10d",
+      "bytes": 4736,
+      "sha256": "d24a63c27b3f2d615277760e15fe6063474aa2dea502047fa693740cefb37c7a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\native-actuator\\export\\actuator-witness\\left-index-A2-glide.10d",
+      "bytes": 4352,
+      "sha256": "d23c674640f4e4b643d6ff8c7155bccabaec229bef7b3588db3a8c152dae14da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\native-actuator\\export\\actuator-witness\\left-index-A2-recovered.10d",
+      "bytes": 4352,
+      "sha256": "cec95bd6502b0fd16697903b1043bb34659b807c577d59d5d3e9d055bc581352"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\native-actuator\\export\\actuator-witness\\left-index-A2-rest.10d",
+      "bytes": 4352,
+      "sha256": "3471bf718d7f8bf2ede52bb8179df0101a563e256dd0f19523eab8b19ed62ad3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\native-actuator\\export\\actuator-witness\\left-proximal-glide.10d",
+      "bytes": 5056,
+      "sha256": "a4ecdfa84a00d5877dc083dfa9aa3a219651baad5703ec0e0a8498382931be1f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\native-actuator\\export\\actuator-witness\\left-proximal-recovered.10d",
+      "bytes": 5056,
+      "sha256": "bf00b37ecd737d8d8bcb8b73d56c33f82942c02bda07599a3628b3f735724702"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\native-actuator\\export\\actuator-witness\\left-proximal-rest.10d",
+      "bytes": 5056,
+      "sha256": "c3d34c6bd8f422c947544571c4435cdb4e09d66c34912d3ce9746c3330dd5266"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\native-actuator\\export\\actuator-witness\\right-common-flexor-glide.10d",
+      "bytes": 4736,
+      "sha256": "26dd9374b4bc758b02ab40ab276daeccc3d44ab402f0ea23286c347ca0f3ab6c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\native-actuator\\export\\actuator-witness\\right-common-flexor-recovered.10d",
+      "bytes": 4800,
+      "sha256": "185d778bdd2d8de264cfe9786ecffc084cfba4fd68a0bc4f00cd15173cf51e2f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\native-actuator\\export\\actuator-witness\\right-common-flexor-rest.10d",
+      "bytes": 4736,
+      "sha256": "aba29eaebab7378ff00ffa7caf8bdc672114a37bea007399bbf787a89c1c6ffd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\native-actuator\\export\\actuator-witness\\right-index-A2-glide.10d",
+      "bytes": 4352,
+      "sha256": "90cc716b3d0367d5f322cb4f7f06c3263ea10163fe52599e1814488c55eb45fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\native-actuator\\export\\actuator-witness\\right-index-A2-recovered.10d",
+      "bytes": 4352,
+      "sha256": "85a706cc062cadcbb248db4ebde316405e759f183b5eb43e0c6efc0f45d28c69"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\native-actuator\\export\\actuator-witness\\right-index-A2-rest.10d",
+      "bytes": 4352,
+      "sha256": "bb23c7b135a1495f04fa173564017b570cb35c62067d106991bb1b8b1eb5a7d7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\native-actuator\\export\\actuator-witness\\right-proximal-glide.10d",
+      "bytes": 5056,
+      "sha256": "afca559a0822b3b034fc750cba3a27ae2697a4953daf825889a3155a74626e6a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\native-actuator\\export\\actuator-witness\\right-proximal-recovered.10d",
+      "bytes": 5056,
+      "sha256": "afcc15f303da2b9df6fd3659bed8cc61be84c3b57c58f3d598c5c8404a8bd990"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\native-actuator\\export\\actuator-witness\\right-proximal-rest.10d",
+      "bytes": 5056,
+      "sha256": "a693e54917b300551e19fc4ca610e1c4c0507c858113149e5ff1816f274d3445"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\geometry\\export\\left_forearm.10d",
+      "bytes": 90624,
+      "sha256": "b0c30a0939d1b78020a19983c84e24de5fb7dd3a794263008f793f0a480340f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\geometry\\export\\left_hand.10d",
+      "bytes": 153600,
+      "sha256": "9d94768152866f62bcd58101f8f23091a10e6e58eb3bf7662beb17999e99587e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\geometry\\export\\left_shoulder_arm.10d",
+      "bytes": 63744,
+      "sha256": "e128f34865dcee820405c6b29015a3b676dba1938aad9dfafe2b553efbf8211a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\geometry\\export\\right_forearm.10d",
+      "bytes": 90368,
+      "sha256": "a24465c2ebeec4d2c892953b245d18e5ef171b984f8dad24d9302d39ef3093df"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\geometry\\export\\right_hand.10d",
+      "bytes": 153024,
+      "sha256": "bfedefc3a12ab98033a1dd68480f0f58cfd3170277e3bcebc1fee39c534b04bb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\geometry\\export\\right_shoulder_arm.10d",
+      "bytes": 63680,
+      "sha256": "01dbd8ccc53edaf1072cf32168cbcda9408fd5b62e29f2f6430e3cf79a55318d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\geometry\\export\\whole.10d",
+      "bytes": 596992,
+      "sha256": "20a1ca4c965b1c08d539a21f53d1007946b79d22d66dd6cd129cb62200a322dc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\field-whole\\export\\female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2.10d",
+      "bytes": 912576,
+      "sha256": "d017c076fc868a07d2fc5b414dc10a8096569bc8cb92b37e11a6f96f319935e3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\field-right-digital-interface\\export\\right-digital-interface-registered.10d",
+      "bytes": 165504,
+      "sha256": "0030f4631afb382bf9b6bb97adb3a7908f9af755c14e0cc303530bd1bac1df2f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\field-right-digital-contents\\export\\right-digital-contents-registered.10d",
+      "bytes": 131712,
+      "sha256": "8afe67473bbef0dead7a195832517ebf6ed6053a83d70f3325c69b403a9e13d6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\field-right-carpal-interface\\export\\right-carpal-interface-registered.10d",
+      "bytes": 239616,
+      "sha256": "72a9a11db0b24e383db1d2f896ddc95ff35037d3a57379b82495466a4cdcbe4c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\field-right-carpal-contents\\export\\right-carpal-contents-registered.10d",
+      "bytes": 260224,
+      "sha256": "502e2eb3f2037b89c682b435606d69c554a452110cf7e0ffbf0ed06d77b3d0a9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\field-right-bicipital-interface\\export\\right-bicipital-interface-registered.10d",
+      "bytes": 223488,
+      "sha256": "2061b2a1744b4de4d71a0484b38c5f6f2d047632d6f5313b0a1e1e62b307211b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\field-right-bicipital-contents\\export\\right-bicipital-contents-registered.10d",
+      "bytes": 200832,
+      "sha256": "ae91136977425a5a16d364ea13dc6e819cf5b3799f1c4ce77342642416e82bdb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\field-left-digital-interface\\export\\left-digital-interface-registered.10d",
+      "bytes": 179328,
+      "sha256": "489101a9b286402d7855592e84e61b121f646fdeeaf6f44bfb131a3d50b2ea9c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\field-left-digital-contents\\export\\left-digital-contents-registered.10d",
+      "bytes": 135168,
+      "sha256": "ad33664b0b2985a80dd1e7a3910a4c5047518a264fe717053014d78dee870ec7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\field-left-carpal-interface\\export\\left-carpal-interface-registered.10d",
+      "bytes": 239616,
+      "sha256": "b21b2bd3a8292a7da1de336a678f79b8b4d0b27ccd8cf9d94ba930336f83016e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\field-left-carpal-contents\\export\\left-carpal-contents-registered.10d",
+      "bytes": 260224,
+      "sha256": "2d645af0530baa9bdb225a96f83784d7435e3ff631ac8e47c7d215a0e0ee28e6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\field-left-bicipital-interface\\export\\left-bicipital-interface-registered.10d",
+      "bytes": 224640,
+      "sha256": "990c05d41f4f33286f7d265699990b3544febabe8fa92d373964338484937dc2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\field-left-bicipital-contents\\export\\left-bicipital-contents-registered.10d",
+      "bytes": 203136,
+      "sha256": "e6099a3eae58cb0627a4c2f61a41f1b5037453fe3db40f3c916eca2cd07fe6bd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\geometry\\export\\left_forearm.10d",
+      "bytes": 90624,
+      "sha256": "b0c30a0939d1b78020a19983c84e24de5fb7dd3a794263008f793f0a480340f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\geometry\\export\\left_hand.10d",
+      "bytes": 153600,
+      "sha256": "9d94768152866f62bcd58101f8f23091a10e6e58eb3bf7662beb17999e99587e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\geometry\\export\\left_shoulder_arm.10d",
+      "bytes": 63744,
+      "sha256": "e128f34865dcee820405c6b29015a3b676dba1938aad9dfafe2b553efbf8211a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\geometry\\export\\right_forearm.10d",
+      "bytes": 90368,
+      "sha256": "a24465c2ebeec4d2c892953b245d18e5ef171b984f8dad24d9302d39ef3093df"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\geometry\\export\\right_hand.10d",
+      "bytes": 153024,
+      "sha256": "bfedefc3a12ab98033a1dd68480f0f58cfd3170277e3bcebc1fee39c534b04bb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\geometry\\export\\right_shoulder_arm.10d",
+      "bytes": 63680,
+      "sha256": "01dbd8ccc53edaf1072cf32168cbcda9408fd5b62e29f2f6430e3cf79a55318d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\geometry\\export\\whole.10d",
+      "bytes": 596992,
+      "sha256": "20a1ca4c965b1c08d539a21f53d1007946b79d22d66dd6cd129cb62200a322dc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\field-whole\\export\\female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2.10d",
+      "bytes": 901504,
+      "sha256": "6a122d0c4325a9c8271dc68dcaaaea6666a52a0e4c2e8dd53b8fdbb28da3769f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\field-right-digital-interface\\export\\right-digital-interface-registered.10d",
+      "bytes": 165504,
+      "sha256": "0030f4631afb382bf9b6bb97adb3a7908f9af755c14e0cc303530bd1bac1df2f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\field-right-digital-contents\\export\\right-digital-contents-registered.10d",
+      "bytes": 131712,
+      "sha256": "8afe67473bbef0dead7a195832517ebf6ed6053a83d70f3325c69b403a9e13d6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\field-right-carpal-interface\\export\\right-carpal-interface-registered.10d",
+      "bytes": 239616,
+      "sha256": "72a9a11db0b24e383db1d2f896ddc95ff35037d3a57379b82495466a4cdcbe4c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\field-right-carpal-contents\\export\\right-carpal-contents-registered.10d",
+      "bytes": 260224,
+      "sha256": "502e2eb3f2037b89c682b435606d69c554a452110cf7e0ffbf0ed06d77b3d0a9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\field-right-bicipital-interface\\export\\right-bicipital-interface-registered.10d",
+      "bytes": 223488,
+      "sha256": "2061b2a1744b4de4d71a0484b38c5f6f2d047632d6f5313b0a1e1e62b307211b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\field-right-bicipital-contents\\export\\right-bicipital-contents-registered.10d",
+      "bytes": 200832,
+      "sha256": "ae91136977425a5a16d364ea13dc6e819cf5b3799f1c4ce77342642416e82bdb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\field-left-digital-interface\\export\\left-digital-interface-registered.10d",
+      "bytes": 179328,
+      "sha256": "489101a9b286402d7855592e84e61b121f646fdeeaf6f44bfb131a3d50b2ea9c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\field-left-digital-contents\\export\\left-digital-contents-registered.10d",
+      "bytes": 135168,
+      "sha256": "ad33664b0b2985a80dd1e7a3910a4c5047518a264fe717053014d78dee870ec7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\field-left-carpal-interface\\export\\left-carpal-interface-registered.10d",
+      "bytes": 239616,
+      "sha256": "b21b2bd3a8292a7da1de336a678f79b8b4d0b27ccd8cf9d94ba930336f83016e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\field-left-carpal-contents\\export\\left-carpal-contents-registered.10d",
+      "bytes": 260224,
+      "sha256": "2d645af0530baa9bdb225a96f83784d7435e3ff631ac8e47c7d215a0e0ee28e6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\field-left-bicipital-interface\\export\\left-bicipital-interface-registered.10d",
+      "bytes": 224640,
+      "sha256": "990c05d41f4f33286f7d265699990b3544febabe8fa92d373964338484937dc2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\field-left-bicipital-contents\\export\\left-bicipital-contents-registered.10d",
+      "bytes": 203136,
+      "sha256": "e6099a3eae58cb0627a4c2f61a41f1b5037453fe3db40f3c916eca2cd07fe6bd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\geometry\\export\\left_forearm.10d",
+      "bytes": 90752,
+      "sha256": "62bdde47bcd766e1a63a83ac5822f0048b9511a37d78b28e509d08d285c47593"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\geometry\\export\\left_hand.10d",
+      "bytes": 154112,
+      "sha256": "e3f3f9c79176188bfb4dd35e14c47e2608ad074ec12ed82258b8b90538d27786"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\geometry\\export\\left_shoulder_arm.10d",
+      "bytes": 64000,
+      "sha256": "e707e62f9c8d583a3883f2745d70a9492618033a7a04c6f2b52649143b170792"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\geometry\\export\\right_forearm.10d",
+      "bytes": 90752,
+      "sha256": "5004bb61dfd9bcb330bdc480a03a37427a812589c7cc015e4c6319841bb19aea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\geometry\\export\\right_hand.10d",
+      "bytes": 154048,
+      "sha256": "a2e6d2a0adf2deb65b92761b66390616c62c9ad51542250cc1c86a311f58008d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\geometry\\export\\right_shoulder_arm.10d",
+      "bytes": 63744,
+      "sha256": "9405cf4a6de9eccfebde546017101413fab2af0180254f0482fd8d78e2e308bb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\geometry\\export\\whole.10d",
+      "bytes": 599232,
+      "sha256": "f4fbb2dd4f93bba945d8b070550af32ecb6f826a2856dbcf0a73734290209754"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\field-whole\\export\\female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2.10d",
+      "bytes": 892224,
+      "sha256": "e53bf60ce2cf0595078fecc3ca01e2f894e4caf89b5db75574f99e5262abcf75"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\field-right-digital-interface\\export\\right-digital-interface-registered.10d",
+      "bytes": 165504,
+      "sha256": "0030f4631afb382bf9b6bb97adb3a7908f9af755c14e0cc303530bd1bac1df2f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\field-right-digital-contents\\export\\right-digital-contents-registered.10d",
+      "bytes": 131712,
+      "sha256": "8afe67473bbef0dead7a195832517ebf6ed6053a83d70f3325c69b403a9e13d6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\field-right-carpal-interface\\export\\right-carpal-interface-registered.10d",
+      "bytes": 239616,
+      "sha256": "e0ad064ba2c59d7ba8d95e6d5cec8f394dcd599ca9d8513d9d69046a0c372f6a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\field-right-carpal-contents\\export\\right-carpal-contents-registered.10d",
+      "bytes": 260224,
+      "sha256": "4a990c55491f0d83714fa6e7adbf48829c6365c12e434b090e8540d816703cc2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\field-right-bicipital-interface\\export\\right-bicipital-interface-registered.10d",
+      "bytes": 223488,
+      "sha256": "2061b2a1744b4de4d71a0484b38c5f6f2d047632d6f5313b0a1e1e62b307211b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\field-right-bicipital-contents\\export\\right-bicipital-contents-registered.10d",
+      "bytes": 200832,
+      "sha256": "ae91136977425a5a16d364ea13dc6e819cf5b3799f1c4ce77342642416e82bdb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\field-left-digital-interface\\export\\left-digital-interface-registered.10d",
+      "bytes": 179328,
+      "sha256": "489101a9b286402d7855592e84e61b121f646fdeeaf6f44bfb131a3d50b2ea9c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\field-left-digital-contents\\export\\left-digital-contents-registered.10d",
+      "bytes": 135168,
+      "sha256": "ad33664b0b2985a80dd1e7a3910a4c5047518a264fe717053014d78dee870ec7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\field-left-carpal-interface\\export\\left-carpal-interface-registered.10d",
+      "bytes": 239616,
+      "sha256": "adb3b0c02af72b3c54d54068318cf4def8e162ad6bc0bbe018fa162bf2d279ed"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\field-left-carpal-contents\\export\\left-carpal-contents-registered.10d",
+      "bytes": 260224,
+      "sha256": "f53fd888a78177cfd0b9c1ec26cc117b052614cedcff5224a80e340c9c94362e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\field-left-bicipital-interface\\export\\left-bicipital-interface-registered.10d",
+      "bytes": 224640,
+      "sha256": "990c05d41f4f33286f7d265699990b3544febabe8fa92d373964338484937dc2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\field-left-bicipital-contents\\export\\left-bicipital-contents-registered.10d",
+      "bytes": 203136,
+      "sha256": "e6099a3eae58cb0627a4c2f61a41f1b5037453fe3db40f3c916eca2cd07fe6bd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-c\\geometry\\export\\whole.10d",
+      "bytes": 8596224,
+      "sha256": "bcbec9205c6f028d3fa65794d4bc757e8d3ec32b9e0bd77e81a821045a8081ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-b\\field-right-digital-interface\\export\\right-digital-interface-registered.10d",
+      "bytes": 165376,
+      "sha256": "a84c0e0257e61592f9904498f897ec2afd2c9c79197cf7b5605252ded3f96724"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-b\\field-right-digital-contents\\export\\right-digital-contents-registered.10d",
+      "bytes": 131712,
+      "sha256": "8afe67473bbef0dead7a195832517ebf6ed6053a83d70f3325c69b403a9e13d6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-b\\field-right-carpal-interface\\export\\right-carpal-interface-registered.10d",
+      "bytes": 239424,
+      "sha256": "6171910081a9febdef42ea6c408bd962d679a4fd73ae92142e27e57b7fdda0c6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-b\\field-right-carpal-contents\\export\\right-carpal-contents-registered.10d",
+      "bytes": 260224,
+      "sha256": "4a990c55491f0d83714fa6e7adbf48829c6365c12e434b090e8540d816703cc2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-b\\field-right-bicipital-interface\\export\\right-bicipital-interface-registered.10d",
+      "bytes": 223296,
+      "sha256": "41be5ee88e3c205d44f6e1033ce73e9f8bc866c9cce5026107c7b4a5a8138559"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-b\\field-right-bicipital-contents\\export\\right-bicipital-contents-registered.10d",
+      "bytes": 200832,
+      "sha256": "ae91136977425a5a16d364ea13dc6e819cf5b3799f1c4ce77342642416e82bdb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-b\\field-left-digital-interface\\export\\left-digital-interface-registered.10d",
+      "bytes": 179200,
+      "sha256": "4becd8d465cc1ba22194f19cf03cb71780f5490b82bf1b937c28f56ff1870951"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-b\\field-left-digital-contents\\export\\left-digital-contents-registered.10d",
+      "bytes": 135168,
+      "sha256": "ad33664b0b2985a80dd1e7a3910a4c5047518a264fe717053014d78dee870ec7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-b\\field-left-carpal-interface\\export\\left-carpal-interface-registered.10d",
+      "bytes": 239424,
+      "sha256": "1d07afe6d798bd7ede6ed74a6e28acfcaed5915719a8ef869e53a597ecd65320"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-b\\field-left-carpal-contents\\export\\left-carpal-contents-registered.10d",
+      "bytes": 260224,
+      "sha256": "f53fd888a78177cfd0b9c1ec26cc117b052614cedcff5224a80e340c9c94362e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-b\\field-left-bicipital-interface\\export\\left-bicipital-interface-registered.10d",
+      "bytes": 224448,
+      "sha256": "361d42c58450e52e965d50c0da4847c7245a2361a363322c0f757dccad8f0950"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-b\\field-left-bicipital-contents\\export\\left-bicipital-contents-registered.10d",
+      "bytes": 203136,
+      "sha256": "e6099a3eae58cb0627a4c2f61a41f1b5037453fe3db40f3c916eca2cd07fe6bd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2.10d",
+      "bytes": 928448,
+      "sha256": "285767a9f02159f0f39aa56c810d51055fd64611b5e38cd74bceb1da330c31bd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\left-bicipital-contents-registered.10d",
+      "bytes": 203136,
+      "sha256": "e6099a3eae58cb0627a4c2f61a41f1b5037453fe3db40f3c916eca2cd07fe6bd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\left-bicipital-interface-registered.10d",
+      "bytes": 224640,
+      "sha256": "990c05d41f4f33286f7d265699990b3544febabe8fa92d373964338484937dc2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\left-bicipital-populated-registered.10d",
+      "bytes": 226176,
+      "sha256": "d78db1e95fcc79b3e54636c1c717f3dc6478842674b641251e39a1da6a068cd6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\left-carpal-contents-registered.10d",
+      "bytes": 260224,
+      "sha256": "67ebc986d1ce54f7a444d066b230b53f626987138269fab3eab58027954b4339"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\left-carpal-interface-registered.10d",
+      "bytes": 239616,
+      "sha256": "b21b2bd3a8292a7da1de336a678f79b8b4d0b27ccd8cf9d94ba930336f83016e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\left-carpal-populated-registered.10d",
+      "bytes": 246400,
+      "sha256": "a0111bc6768f007a5244c5dd6b81a2073286f0803bf2cd12d61bcf0cfd83f2bd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\left-digital-contents-registered.10d",
+      "bytes": 135168,
+      "sha256": "ad33664b0b2985a80dd1e7a3910a4c5047518a264fe717053014d78dee870ec7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\left-digital-interface-registered.10d",
+      "bytes": 179328,
+      "sha256": "489101a9b286402d7855592e84e61b121f646fdeeaf6f44bfb131a3d50b2ea9c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\left-digital-populated-registered.10d",
+      "bytes": 180928,
+      "sha256": "d7a73f2871b75d9f7a8f0a7787a22700829d0dfd78d4063cc1b8a96bb4508eb8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\right-bicipital-contents-registered.10d",
+      "bytes": 200832,
+      "sha256": "ae91136977425a5a16d364ea13dc6e819cf5b3799f1c4ce77342642416e82bdb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\right-bicipital-interface-registered.10d",
+      "bytes": 223488,
+      "sha256": "2061b2a1744b4de4d71a0484b38c5f6f2d047632d6f5313b0a1e1e62b307211b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\right-bicipital-populated-registered.10d",
+      "bytes": 225024,
+      "sha256": "5577b8c27808407bca627ec579e7b1d1619d400a312210d27987beede47df6f1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\right-carpal-contents-registered.10d",
+      "bytes": 260224,
+      "sha256": "276b4681609957f443924befa3ae48fb44882258bfb242ed912d7920b2e262cc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\right-carpal-interface-registered.10d",
+      "bytes": 239616,
+      "sha256": "72a9a11db0b24e383db1d2f896ddc95ff35037d3a57379b82495466a4cdcbe4c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\right-carpal-populated-registered.10d",
+      "bytes": 246400,
+      "sha256": "53ab318a2e20603fb191442cdfcc787079ded9561eb649374e389492cb122d8a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\right-digital-contents-registered.10d",
+      "bytes": 131712,
+      "sha256": "8afe67473bbef0dead7a195832517ebf6ed6053a83d70f3325c69b403a9e13d6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\right-digital-interface-registered.10d",
+      "bytes": 165504,
+      "sha256": "0030f4631afb382bf9b6bb97adb3a7908f9af755c14e0cc303530bd1bac1df2f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\right-digital-populated-registered.10d",
+      "bytes": 167104,
+      "sha256": "9cc17a7dce434bd35040032bcd890710382b3488e02958793bcf8c29a817c072"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\actuator-witness\\left-common-flexor-glide.10d",
+      "bytes": 4736,
+      "sha256": "ad5f2c7cef33e2c814afd6fd2ca5f544572ed8189669bffc7ee90ca309ddf509"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\actuator-witness\\left-common-flexor-recovered.10d",
+      "bytes": 4800,
+      "sha256": "0656c0d14ad2b6881f12cd528a7854c863072fdce974437daae58c283190ca97"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\actuator-witness\\left-common-flexor-rest.10d",
+      "bytes": 4736,
+      "sha256": "d24a63c27b3f2d615277760e15fe6063474aa2dea502047fa693740cefb37c7a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\actuator-witness\\left-index-A2-glide.10d",
+      "bytes": 4352,
+      "sha256": "d23c674640f4e4b643d6ff8c7155bccabaec229bef7b3588db3a8c152dae14da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\actuator-witness\\left-index-A2-recovered.10d",
+      "bytes": 4352,
+      "sha256": "cec95bd6502b0fd16697903b1043bb34659b807c577d59d5d3e9d055bc581352"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\actuator-witness\\left-index-A2-rest.10d",
+      "bytes": 4352,
+      "sha256": "3471bf718d7f8bf2ede52bb8179df0101a563e256dd0f19523eab8b19ed62ad3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\actuator-witness\\left-proximal-glide.10d",
+      "bytes": 5056,
+      "sha256": "a4ecdfa84a00d5877dc083dfa9aa3a219651baad5703ec0e0a8498382931be1f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\actuator-witness\\left-proximal-recovered.10d",
+      "bytes": 5056,
+      "sha256": "bf00b37ecd737d8d8bcb8b73d56c33f82942c02bda07599a3628b3f735724702"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\actuator-witness\\left-proximal-rest.10d",
+      "bytes": 5056,
+      "sha256": "c3d34c6bd8f422c947544571c4435cdb4e09d66c34912d3ce9746c3330dd5266"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\actuator-witness\\right-common-flexor-glide.10d",
+      "bytes": 4736,
+      "sha256": "26dd9374b4bc758b02ab40ab276daeccc3d44ab402f0ea23286c347ca0f3ab6c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\actuator-witness\\right-common-flexor-recovered.10d",
+      "bytes": 4800,
+      "sha256": "185d778bdd2d8de264cfe9786ecffc084cfba4fd68a0bc4f00cd15173cf51e2f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\actuator-witness\\right-common-flexor-rest.10d",
+      "bytes": 4736,
+      "sha256": "aba29eaebab7378ff00ffa7caf8bdc672114a37bea007399bbf787a89c1c6ffd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\actuator-witness\\right-index-A2-glide.10d",
+      "bytes": 4352,
+      "sha256": "90cc716b3d0367d5f322cb4f7f06c3263ea10163fe52599e1814488c55eb45fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\actuator-witness\\right-index-A2-recovered.10d",
+      "bytes": 4352,
+      "sha256": "85a706cc062cadcbb248db4ebde316405e759f183b5eb43e0c6efc0f45d28c69"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\actuator-witness\\right-index-A2-rest.10d",
+      "bytes": 4352,
+      "sha256": "bb23c7b135a1495f04fa173564017b570cb35c62067d106991bb1b8b1eb5a7d7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\actuator-witness\\right-proximal-glide.10d",
+      "bytes": 5056,
+      "sha256": "afca559a0822b3b034fc750cba3a27ae2697a4953daf825889a3155a74626e6a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\actuator-witness\\right-proximal-recovered.10d",
+      "bytes": 5056,
+      "sha256": "afcc15f303da2b9df6fd3659bed8cc61be84c3b57c58f3d598c5c8404a8bd990"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\actuator-witness\\right-proximal-rest.10d",
+      "bytes": 5056,
+      "sha256": "a693e54917b300551e19fc4ca610e1c4c0507c858113149e5ff1816f274d3445"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\regions\\left_forearm.10d",
+      "bytes": 92672,
+      "sha256": "a9637010fc013a8ff23f404847f2e4e983a4d2b0df100be0869d37e32064b136"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\regions\\left_hand.10d",
+      "bytes": 155456,
+      "sha256": "5b251209817e38b33f7a8667c35a3b7536ab977524d905b940e2b76ff42ce530"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\regions\\left_shoulder_arm.10d",
+      "bytes": 63744,
+      "sha256": "e128f34865dcee820405c6b29015a3b676dba1938aad9dfafe2b553efbf8211a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\regions\\right_forearm.10d",
+      "bytes": 92416,
+      "sha256": "d21f67ce9c73cad0d8efcc22feb9389fa94dff3826988c31459f9a0564635f67"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\regions\\right_hand.10d",
+      "bytes": 154880,
+      "sha256": "236021f794dee49c1088fe6b31f78a568048bbc5170015d67bf048727ed80a5a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\regions\\right_shoulder_arm.10d",
+      "bytes": 63680,
+      "sha256": "01dbd8ccc53edaf1072cf32168cbcda9408fd5b62e29f2f6430e3cf79a55318d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\semantic-anchor-source\\element.q42",
+      "bytes": 46609,
+      "sha256": "f7566130d35d417d5795f4d9c2ca7dac43b1845f93d79508d74cbf95538fe541"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\semantic-anchor-source\\female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2.q42",
+      "bytes": 46609,
+      "sha256": "8a48bc7e9d19f10bb18101bda4379b21a2104730612d1612475625d13cbf9c69"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\semantic-carpal-source\\element.q42",
+      "bytes": 48020,
+      "sha256": "76b91ffe12e639c204b662d647249d99e45014fa5038d6abdd540cbe90b40347"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\semantic-carpal-source\\female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2.q42",
+      "bytes": 48020,
+      "sha256": "5a23a92eac5c97f4fa31e6346ac6602500532342113b82b774d25787dfdd3e8e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\semantic-initial-vaults\\element.q42",
+      "bytes": 40681,
+      "sha256": "6fd5f367c88058c4cd67d842a2181f28ca3e3980cc323b26da33b979d47b987a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\semantic-initial-vaults\\female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2.q42",
+      "bytes": 40681,
+      "sha256": "8efda95ae917f5f5c5c86d972ada7d7846b42c7e3b3f27862394b13fc63b4741"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\semantic-pre-vocabulary-source\\element.q42",
+      "bytes": 50824,
+      "sha256": "74cefc0162cb01258c223b9759b3b41dbe05110939c6c9d7ac388f42e3718341"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\semantic-pre-vocabulary-source\\female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2.q42",
+      "bytes": 50824,
+      "sha256": "6b6a3bba6d91d4140643abd58a9c6550799929b2981630edec3767efdc451c9a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\element.q42",
+      "bytes": 51518,
+      "sha256": "1b117b279c72d02b8f7ef4b186709a78aa2a3ea8f8799f371026be4c61765fc1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2.q42",
+      "bytes": 51518,
+      "sha256": "f224eb8c5c6b44d565e31d11069742e5bfdf42336042633e5c9457c98aa534ed"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-i\\field-whole\\export\\sections\\coronal-shoulder-to-intrinsic-hand.json",
+      "bytes": 1101,
+      "sha256": "b6a4922092ee8010468cecbc41faf7ad4e3d55ba90e550f0db7b97d6e271f355"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-h\\field-whole\\export\\sections\\coronal-shoulder-to-intrinsic-hand.json",
+      "bytes": 1101,
+      "sha256": "e03c3d2665ef0d22695b943120c0a09cd7177ea7807a0ec99007c44c47017e79"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-g\\field-whole\\export\\sections\\coronal-shoulder-to-intrinsic-hand.json",
+      "bytes": 1101,
+      "sha256": "624ee5714bc53963f5834d1121bc1521ce8bdc94cdfd085d908361b782ece02e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-e\\field-whole\\export\\sections\\coronal-shoulder-to-intrinsic-hand.json",
+      "bytes": 1101,
+      "sha256": "0c279b3d4b3d72d43e15880098716cbe7285272289fa8bc5c1cd9f2abe9f8aa7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\native-d\\field-whole\\export\\sections\\coronal-shoulder-to-intrinsic-hand.json",
+      "bytes": 1101,
+      "sha256": "73253f38f8df5a866b8abd20d1154fde216295ca7a905faf46f001d11b800547"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\strict\\export\\sections\\coronal-shoulder-to-intrinsic-hand.json",
+      "bytes": 1101,
+      "sha256": "b6a4922092ee8010468cecbc41faf7ad4e3d55ba90e550f0db7b97d6e271f355"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}

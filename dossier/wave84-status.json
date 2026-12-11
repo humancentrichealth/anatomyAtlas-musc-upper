@@ -1,0 +1,9 @@
+{
+  "job": "MUSC-UPPER",
+  "assetId": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Bilateral adult reference pectoral girdle, shoulder, arm, forearm, wrist and intrinsic hand, with independent left and right registered topology. The common bursa covers four deep and four superficial flexor tendon courses. The FPL radial sheath and median nerve are separately modeled.",
+  "openScope": "Illustrative body dimensions, tendon and pulley thickness and movement envelope. The dissection highlights tissue occupancy in the actual registered cut. The clearance around the tendon is geometric and fluid volume and clinical calibration remain open.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3"
+}

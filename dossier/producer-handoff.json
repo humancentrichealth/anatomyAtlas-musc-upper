@@ -1,0 +1,2459 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "schema": "qualia.anatomy.producer-handoff/v1",
+  "job": "MUSC-UPPER",
+  "assetId": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3",
+  "producer": "w77-p3-musc-upper-shoulder-to-intrinsic-hand",
+  "candidateRun": "canonical",
+  "geometryAttempt": "native-i",
+  "hmc": "C:\\github\\synth\\production\\anatomy-wave77\\musc-upper-complete-hand-r3\\canonical\\female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2.hmc",
+  "candidateMember": "outputs/female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2.10d",
+  "fieldMember": "outputs/female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2.sdfb",
+  "meshTriangleCount": 65608,
+  "reopenMatch": true,
+  "scope": "Bilateral adult reference pectoral girdle, shoulder, arm, forearm, wrist and intrinsic hand, with independent left and right registered topology. The common bursa covers four deep and four superficial flexor tendon courses. The FPL radial sheath and median nerve are separately modeled.",
+  "openScope": "Illustrative body dimensions, tendon and pulley thickness and movement envelope. The dissection highlights tissue occupancy in the actual registered cut. The clearance around the tendon is geometric and fluid volume and clinical calibration remain open.",
+  "targetReviews": {
+    "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#bicipital-intertubercular-synovial-sheath-lumen": {
+      "mode": "occupied-interface",
+      "member": "outputs/sections/left-bicipital-interface.json",
+      "sourceSha256": "990c05d41f4f33286f7d265699990b3544febabe8fa92d373964338484937dc2",
+      "intactPrimarySha256": "285767a9f02159f0f39aa56c810d51055fd64611b5e38cd74bceb1da330c31bd",
+      "intactTissueSection": "outputs/sections/left-bicipital-contents.json",
+      "intactTissueIri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#long-head-biceps-tendon-contents",
+      "intactTissueSourceSha256": "e6099a3eae58cb0627a4c2f61a41f1b5037453fe3db40f3c916eca2cd07fe6bd",
+      "intactRegistrationEvidence": {
+        "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/review/left-bicipital-registered-occupied-interface-measured.json",
+        "sha256": "fb581198ce0606e334ecac1aa3f13b5be438f49492bd234cc5ec15732bb9861c",
+        "bytes": 8673
+      },
+      "qualifiedIntactTissueTriangles": 1756,
+      "genuineLumenTriangles": 737,
+      "excludedBoundaryTriangles": 1867,
+      "excludedRasterBoundaryTriangles": 0,
+      "excludedResidualClearanceTriangles": 1867,
+      "offTargetComponents": 0,
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/review/left-bicipital-registered-occupied-interface-measured.json",
+        "sha256": "fb581198ce0606e334ecac1aa3f13b5be438f49492bd234cc5ec15732bb9861c",
+        "bytes": 8673
+      },
+      "radialDepth": [
+        0.0,
+        0.5969480365525927
+      ],
+      "sameCoordinateInterfaceProof": "One registered sleeve inner contour matches the intact primary contour. Qualified exposure requires native cap triangle centroids inside both that physical contour and a physically contained retained tendon section. Residual clearance and signed raster boundary samples are excluded.",
+      "cutawayReceipt": {
+        "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/review/left-bicipital-registered-occupied-interface-measured.json",
+        "sha256": "fb581198ce0606e334ecac1aa3f13b5be438f49492bd234cc5ec15732bb9861c",
+        "bytes": 8673
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-bicipital-interface/export/left-bicipital-interface-registered.10d",
+          "sha256": "990c05d41f4f33286f7d265699990b3544febabe8fa92d373964338484937dc2",
+          "bytes": 224640
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-bicipital-interface/export/left-bicipital-interface-registered.sdfb",
+          "sha256": "3cd8d308876012fa6ad088c2c70bd7806d0f533ce974a916d14d7873447b2562",
+          "bytes": 215488
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-bicipital-interface/export/sections/left-bicipital-interface.json",
+          "sha256": "8ec24ae6763f335c27a1f1e7c1af8b9305d6982c8beaab9f613973bf2e10f9f9",
+          "bytes": 1499
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-bicipital-contents/export/left-bicipital-contents-registered.10d",
+          "sha256": "e6099a3eae58cb0627a4c2f61a41f1b5037453fe3db40f3c916eca2cd07fe6bd",
+          "bytes": 203136
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-bicipital-contents/export/left-bicipital-contents-registered.sdfb",
+          "sha256": "fe70b49d6413de46272ba020387aa959213c18c148029fc3bfaaab89da374465",
+          "bytes": 197056
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-bicipital-contents/export/sections/left-bicipital-contents.json",
+          "sha256": "6be61b7f80735d237a8a65a796346c4b0d24d0aca1212e6d18b3d713d61bf13f",
+          "bytes": 1103
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-bicipital-populated/export/left-bicipital-populated-registered.10d",
+          "sha256": "d78db1e95fcc79b3e54636c1c717f3dc6478842674b641251e39a1da6a068cd6",
+          "bytes": 226176
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-bicipital-populated/export/left-bicipital-populated-registered.sdfb",
+          "sha256": "ffa7d1f559c3e847b23b1b9624780336c3b8d5f46cb9d22adb0d58d2248e43c1",
+          "bytes": 215488
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-bicipital-populated/export/sections/left-bicipital-populated.json",
+          "sha256": "ec07fe4f9ddd013635db61008c5a92bf1de266e4e50c299a59489be6d78b25f4",
+          "bytes": 1488
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/review/left-bicipital-registered-occupied-interface-measured.json",
+          "sha256": "fb581198ce0606e334ecac1aa3f13b5be438f49492bd234cc5ec15732bb9861c",
+          "bytes": 8673
+        }
+      ],
+      "counterparts": [
+        {
+          "mode": "occupied-interface",
+          "member": "outputs/sections/right-bicipital-interface.json",
+          "sourceSha256": "2061b2a1744b4de4d71a0484b38c5f6f2d047632d6f5313b0a1e1e62b307211b",
+          "intactPrimarySha256": "285767a9f02159f0f39aa56c810d51055fd64611b5e38cd74bceb1da330c31bd",
+          "intactTissueSection": "outputs/sections/right-bicipital-contents.json",
+          "intactTissueIri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#long-head-biceps-tendon-contents",
+          "intactTissueSourceSha256": "ae91136977425a5a16d364ea13dc6e819cf5b3799f1c4ce77342642416e82bdb",
+          "intactRegistrationEvidence": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/review/right-bicipital-registered-occupied-interface-measured.json",
+            "sha256": "53882e527d6f8f847ca4e12932f9166dd4872c37522289d277491600078a4f9e",
+            "bytes": 8731
+          },
+          "qualifiedIntactTissueTriangles": 1680,
+          "genuineLumenTriangles": 717,
+          "excludedBoundaryTriangles": 1811,
+          "excludedRasterBoundaryTriangles": 0,
+          "excludedResidualClearanceTriangles": 1811,
+          "offTargetComponents": 0,
+          "boundaryComparison": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/review/right-bicipital-registered-occupied-interface-measured.json",
+            "sha256": "53882e527d6f8f847ca4e12932f9166dd4872c37522289d277491600078a4f9e",
+            "bytes": 8731
+          },
+          "radialDepth": [
+            0.0,
+            0.5969244765444426
+          ],
+          "sameCoordinateInterfaceProof": "One registered sleeve inner contour matches the intact primary contour. Qualified exposure requires native cap triangle centroids inside both that physical contour and a physically contained retained tendon section. Residual clearance and signed raster boundary samples are excluded.",
+          "cutawayReceipt": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/review/right-bicipital-registered-occupied-interface-measured.json",
+            "sha256": "53882e527d6f8f847ca4e12932f9166dd4872c37522289d277491600078a4f9e",
+            "bytes": 8731
+          },
+          "artifacts": [
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-bicipital-interface/export/right-bicipital-interface-registered.10d",
+              "sha256": "2061b2a1744b4de4d71a0484b38c5f6f2d047632d6f5313b0a1e1e62b307211b",
+              "bytes": 223488
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-bicipital-interface/export/right-bicipital-interface-registered.sdfb",
+              "sha256": "cc13d758ad99c149ea8877724bd6eb3a7d1fedb1b30e1cd3441c620a8f66cf50",
+              "bytes": 214336
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-bicipital-interface/export/sections/right-bicipital-interface.json",
+              "sha256": "21a0a667e8339301ac3eb87c03f563d86a2c83afd1393cd666de64fbaa940bb0",
+              "bytes": 1499
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-bicipital-contents/export/right-bicipital-contents-registered.10d",
+              "sha256": "ae91136977425a5a16d364ea13dc6e819cf5b3799f1c4ce77342642416e82bdb",
+              "bytes": 200832
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-bicipital-contents/export/right-bicipital-contents-registered.sdfb",
+              "sha256": "386ccbc885cc06f432f0d873f6d421dcbbbcc3dff72359d2b40d1cf3729670e8",
+              "bytes": 194752
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-bicipital-contents/export/sections/right-bicipital-contents.json",
+              "sha256": "73b4a20632592d17350888d47fb6b0dd7fe107b6a5aa89e82ad626e310b0cf18",
+              "bytes": 1103
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-bicipital-populated/export/right-bicipital-populated-registered.10d",
+              "sha256": "5577b8c27808407bca627ec579e7b1d1619d400a312210d27987beede47df6f1",
+              "bytes": 225024
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-bicipital-populated/export/right-bicipital-populated-registered.sdfb",
+              "sha256": "dc7aee88fb84b34638bf3c265b7405bcdede91648cfc017ce1f2e7787eadc623",
+              "bytes": 214336
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-bicipital-populated/export/sections/right-bicipital-populated.json",
+              "sha256": "0ea8a69d5816141984b119dcfa42267618ea49d894b734ce52e960350678d988",
+              "bytes": 1486
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/review/right-bicipital-registered-occupied-interface-measured.json",
+              "sha256": "53882e527d6f8f847ca4e12932f9166dd4872c37522289d277491600078a4f9e",
+              "bytes": 8731
+            }
+          ]
+        }
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#carpal-tunnel-common-flexor-synovial-sheath-lumen": {
+      "mode": "occupied-interface",
+      "member": "outputs/sections/left-carpal-interface.json",
+      "sourceSha256": "b21b2bd3a8292a7da1de336a678f79b8b4d0b27ccd8cf9d94ba930336f83016e",
+      "intactPrimarySha256": "285767a9f02159f0f39aa56c810d51055fd64611b5e38cd74bceb1da330c31bd",
+      "intactTissueSection": "outputs/sections/left-carpal-contents.json",
+      "intactTissueIri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#carpal-tunnel-intact-common-flexor-tendons",
+      "intactTissueSourceSha256": "67ebc986d1ce54f7a444d066b230b53f626987138269fab3eab58027954b4339",
+      "intactRegistrationEvidence": {
+        "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/review/left-carpal-registered-occupied-interface-measured.json",
+        "sha256": "99ce5822f01796db3c64475c0293b5e3798117c1e5b9f9095bafa8135dc18852",
+        "bytes": 12585
+      },
+      "qualifiedIntactTissueTriangles": 1972,
+      "genuineLumenTriangles": 822,
+      "excludedBoundaryTriangles": 5192,
+      "excludedRasterBoundaryTriangles": 41,
+      "excludedResidualClearanceTriangles": 5151,
+      "offTargetComponents": 0,
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/review/left-carpal-registered-occupied-interface-measured.json",
+        "sha256": "99ce5822f01796db3c64475c0293b5e3798117c1e5b9f9095bafa8135dc18852",
+        "bytes": 12585
+      },
+      "radialDepth": [
+        0.4004081411241718,
+        0.9545830087901861
+      ],
+      "sameCoordinateInterfaceProof": "One registered sleeve inner contour matches the intact primary contour. Qualified exposure requires native cap triangle centroids inside both that physical contour and a physically contained retained tendon section. Residual clearance and signed raster boundary samples are excluded.",
+      "cutawayReceipt": {
+        "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/review/left-carpal-registered-occupied-interface-measured.json",
+        "sha256": "99ce5822f01796db3c64475c0293b5e3798117c1e5b9f9095bafa8135dc18852",
+        "bytes": 12585
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-carpal-interface/export/left-carpal-interface-registered.10d",
+          "sha256": "b21b2bd3a8292a7da1de336a678f79b8b4d0b27ccd8cf9d94ba930336f83016e",
+          "bytes": 239616
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-carpal-interface/export/left-carpal-interface-registered.sdfb",
+          "sha256": "ad5732c37a6058495e91fed5b2347f3e0a0fa99d392224848ec3a1c296e33294",
+          "bytes": 229312
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-carpal-interface/export/sections/left-carpal-interface.json",
+          "sha256": "10cae9c048340d212e54442a7f0263880e7d54c036d3796b4d9caf6496eba64c",
+          "bytes": 1504
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-carpal-contents/export/left-carpal-contents-registered.10d",
+          "sha256": "67ebc986d1ce54f7a444d066b230b53f626987138269fab3eab58027954b4339",
+          "bytes": 260224
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-carpal-contents/export/left-carpal-contents-registered.sdfb",
+          "sha256": "3db9e27470d1235efac1fe8d39d45e434a0c16991cc54b1dd7296f3b20d7e4b3",
+          "bytes": 248896
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-carpal-contents/export/sections/left-carpal-contents.json",
+          "sha256": "06922e0a623f1b85f50342cd6fd713fb5b4ff17fe81a5e30fb3119888fff1c27",
+          "bytes": 1123
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-carpal-populated/export/left-carpal-populated-registered.10d",
+          "sha256": "a0111bc6768f007a5244c5dd6b81a2073286f0803bf2cd12d61bcf0cfd83f2bd",
+          "bytes": 246400
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-carpal-populated/export/left-carpal-populated-registered.sdfb",
+          "sha256": "9199b502b68839c318802da9169578c9d020e66be07b97f0f773ca559db43e14",
+          "bytes": 229312
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-carpal-populated/export/sections/left-carpal-populated.json",
+          "sha256": "af3094c349fb9c9e7c76a5f01275a81b702fd7d9eabc1721ac1361a894d9ef2d",
+          "bytes": 1488
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/review/left-carpal-registered-occupied-interface-measured.json",
+          "sha256": "99ce5822f01796db3c64475c0293b5e3798117c1e5b9f9095bafa8135dc18852",
+          "bytes": 12585
+        }
+      ],
+      "counterparts": [
+        {
+          "mode": "occupied-interface",
+          "member": "outputs/sections/right-carpal-interface.json",
+          "sourceSha256": "72a9a11db0b24e383db1d2f896ddc95ff35037d3a57379b82495466a4cdcbe4c",
+          "intactPrimarySha256": "285767a9f02159f0f39aa56c810d51055fd64611b5e38cd74bceb1da330c31bd",
+          "intactTissueSection": "outputs/sections/right-carpal-contents.json",
+          "intactTissueIri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#carpal-tunnel-intact-common-flexor-tendons",
+          "intactTissueSourceSha256": "276b4681609957f443924befa3ae48fb44882258bfb242ed912d7920b2e262cc",
+          "intactRegistrationEvidence": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/review/right-carpal-registered-occupied-interface-measured.json",
+            "sha256": "e71edae2b30f9e478c119f1ea8b7c2963cd69f1b9f9e095a2ccb04312632ad53",
+            "bytes": 12635
+          },
+          "qualifiedIntactTissueTriangles": 1966,
+          "genuineLumenTriangles": 816,
+          "excludedBoundaryTriangles": 5052,
+          "excludedRasterBoundaryTriangles": 21,
+          "excludedResidualClearanceTriangles": 5031,
+          "offTargetComponents": 0,
+          "boundaryComparison": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/review/right-carpal-registered-occupied-interface-measured.json",
+            "sha256": "e71edae2b30f9e478c119f1ea8b7c2963cd69f1b9f9e095a2ccb04312632ad53",
+            "bytes": 12635
+          },
+          "radialDepth": [
+            0.40031558192449146,
+            0.9543958759383181
+          ],
+          "sameCoordinateInterfaceProof": "One registered sleeve inner contour matches the intact primary contour. Qualified exposure requires native cap triangle centroids inside both that physical contour and a physically contained retained tendon section. Residual clearance and signed raster boundary samples are excluded.",
+          "cutawayReceipt": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/review/right-carpal-registered-occupied-interface-measured.json",
+            "sha256": "e71edae2b30f9e478c119f1ea8b7c2963cd69f1b9f9e095a2ccb04312632ad53",
+            "bytes": 12635
+          },
+          "artifacts": [
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-carpal-interface/export/right-carpal-interface-registered.10d",
+              "sha256": "72a9a11db0b24e383db1d2f896ddc95ff35037d3a57379b82495466a4cdcbe4c",
+              "bytes": 239616
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-carpal-interface/export/right-carpal-interface-registered.sdfb",
+              "sha256": "ede53d1bea21fa83064d3decdf4e9b6685a8a18e1ce2dbded50c10af6a57b5f8",
+              "bytes": 229312
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-carpal-interface/export/sections/right-carpal-interface.json",
+              "sha256": "8daebfebe19254b5523303ada168d153cccaf9dedf2f11fef8062ea51c6d1c51",
+              "bytes": 1504
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-carpal-contents/export/right-carpal-contents-registered.10d",
+              "sha256": "276b4681609957f443924befa3ae48fb44882258bfb242ed912d7920b2e262cc",
+              "bytes": 260224
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-carpal-contents/export/right-carpal-contents-registered.sdfb",
+              "sha256": "b71ee23a3670aa17248fd067bd9d8ca50392150dc19802651b1017b68c7190eb",
+              "bytes": 248896
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-carpal-contents/export/sections/right-carpal-contents.json",
+              "sha256": "85d7ad4351c046150bf272ebdbde8421362c30a6b4cd0582750eac4468fff8af",
+              "bytes": 1123
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-carpal-populated/export/right-carpal-populated-registered.10d",
+              "sha256": "53ab318a2e20603fb191442cdfcc787079ded9561eb649374e389492cb122d8a",
+              "bytes": 246400
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-carpal-populated/export/right-carpal-populated-registered.sdfb",
+              "sha256": "dc292b88fbbe154728cb87248e1facd5788b8f524ef594533b8f2751a05d795e",
+              "bytes": 229312
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-carpal-populated/export/sections/right-carpal-populated.json",
+              "sha256": "9127c07f5bdb21e412c2aa776f75ef417cdd285fb5e7c778eb42fab8f488877f",
+              "bytes": 1488
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/review/right-carpal-registered-occupied-interface-measured.json",
+              "sha256": "e71edae2b30f9e478c119f1ea8b7c2963cd69f1b9f9e095a2ccb04312632ad53",
+              "bytes": 12635
+            }
+          ]
+        }
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#digital-fibro-osseous-A1-A5-pulley-tunnel-lumen": {
+      "mode": "occupied-interface",
+      "member": "outputs/sections/left-digital-interface.json",
+      "sourceSha256": "489101a9b286402d7855592e84e61b121f646fdeeaf6f44bfb131a3d50b2ea9c",
+      "intactPrimarySha256": "285767a9f02159f0f39aa56c810d51055fd64611b5e38cd74bceb1da330c31bd",
+      "intactTissueSection": "outputs/sections/left-digital-contents.json",
+      "intactTissueIri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#digital-tunnel-intact-flexor-tendon-contents",
+      "intactTissueSourceSha256": "ad33664b0b2985a80dd1e7a3910a4c5047518a264fe717053014d78dee870ec7",
+      "intactRegistrationEvidence": {
+        "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/review/left-digital-registered-occupied-interface-measured.json",
+        "sha256": "0567d67cacd771502b07c391ff5027934b34c2cdc8cfd17d12bda24c321f4773",
+        "bytes": 9278
+      },
+      "qualifiedIntactTissueTriangles": 1454,
+      "genuineLumenTriangles": 586,
+      "excludedBoundaryTriangles": 2560,
+      "excludedRasterBoundaryTriangles": 4,
+      "excludedResidualClearanceTriangles": 2556,
+      "offTargetComponents": 0,
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/review/left-digital-registered-occupied-interface-measured.json",
+        "sha256": "0567d67cacd771502b07c391ff5027934b34c2cdc8cfd17d12bda24c321f4773",
+        "bytes": 9278
+      },
+      "radialDepth": [
+        0.11359800011366776,
+        0.7650894607459973
+      ],
+      "sameCoordinateInterfaceProof": "One registered sleeve inner contour matches the intact primary contour. Qualified exposure requires native cap triangle centroids inside both that physical contour and a physically contained retained tendon section. Residual clearance and signed raster boundary samples are excluded.",
+      "cutawayReceipt": {
+        "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/review/left-digital-registered-occupied-interface-measured.json",
+        "sha256": "0567d67cacd771502b07c391ff5027934b34c2cdc8cfd17d12bda24c321f4773",
+        "bytes": 9278
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-digital-interface/export/left-digital-interface-registered.10d",
+          "sha256": "489101a9b286402d7855592e84e61b121f646fdeeaf6f44bfb131a3d50b2ea9c",
+          "bytes": 179328
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-digital-interface/export/left-digital-interface-registered.sdfb",
+          "sha256": "419a7532dc1c386cfbd217ad716b6cb92aa9121549b2209d436092f0a9fbe1f7",
+          "bytes": 170560
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-digital-interface/export/sections/left-digital-interface.json",
+          "sha256": "8ce5cd961dd978d1742ae283e0a5833f777b71c439e31849bfdd723a24c3782f",
+          "bytes": 1498
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-digital-contents/export/left-digital-contents-registered.10d",
+          "sha256": "ad33664b0b2985a80dd1e7a3910a4c5047518a264fe717053014d78dee870ec7",
+          "bytes": 135168
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-digital-contents/export/left-digital-contents-registered.sdfb",
+          "sha256": "40f1fe67a36d0b2539df7aeea5dda731007defd93cc6bd513d690ebe641a3d4e",
+          "bytes": 129088
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-digital-contents/export/sections/left-digital-contents.json",
+          "sha256": "22c95824270dc1a9267bfda5933e3d515f2cb6eb50a600cfead82e0b625b483f",
+          "bytes": 1126
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-digital-populated/export/left-digital-populated-registered.10d",
+          "sha256": "d7a73f2871b75d9f7a8f0a7787a22700829d0dfd78d4063cc1b8a96bb4508eb8",
+          "bytes": 180928
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-digital-populated/export/left-digital-populated-registered.sdfb",
+          "sha256": "794bff4fc8101422fd9f60d8ad1f2eaf8cbb2ecb8c2d6f02cc0b2c1ff31bdaa6",
+          "bytes": 170560
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-digital-populated/export/sections/left-digital-populated.json",
+          "sha256": "d99eb4845de6963a62c2e07ed5e403d02467b7929c5cdda12159ef07e3301078",
+          "bytes": 1484
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/review/left-digital-registered-occupied-interface-measured.json",
+          "sha256": "0567d67cacd771502b07c391ff5027934b34c2cdc8cfd17d12bda24c321f4773",
+          "bytes": 9278
+        }
+      ],
+      "counterparts": [
+        {
+          "mode": "occupied-interface",
+          "member": "outputs/sections/right-digital-interface.json",
+          "sourceSha256": "0030f4631afb382bf9b6bb97adb3a7908f9af755c14e0cc303530bd1bac1df2f",
+          "intactPrimarySha256": "285767a9f02159f0f39aa56c810d51055fd64611b5e38cd74bceb1da330c31bd",
+          "intactTissueSection": "outputs/sections/right-digital-contents.json",
+          "intactTissueIri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#digital-tunnel-intact-flexor-tendon-contents",
+          "intactTissueSourceSha256": "8afe67473bbef0dead7a195832517ebf6ed6053a83d70f3325c69b403a9e13d6",
+          "intactRegistrationEvidence": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/review/right-digital-registered-occupied-interface-measured.json",
+            "sha256": "3e65c3c0b14b74230f8acc6ae99ee31b4c8396b5a8af01cfd3428cd218e69d1f",
+            "bytes": 9330
+          },
+          "qualifiedIntactTissueTriangles": 1380,
+          "genuineLumenTriangles": 567,
+          "excludedBoundaryTriangles": 2513,
+          "excludedRasterBoundaryTriangles": 0,
+          "excludedResidualClearanceTriangles": 2513,
+          "offTargetComponents": 0,
+          "boundaryComparison": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/review/right-digital-registered-occupied-interface-measured.json",
+            "sha256": "3e65c3c0b14b74230f8acc6ae99ee31b4c8396b5a8af01cfd3428cd218e69d1f",
+            "bytes": 9330
+          },
+          "radialDepth": [
+            0.11359042804141788,
+            0.7650449727700878
+          ],
+          "sameCoordinateInterfaceProof": "One registered sleeve inner contour matches the intact primary contour. Qualified exposure requires native cap triangle centroids inside both that physical contour and a physically contained retained tendon section. Residual clearance and signed raster boundary samples are excluded.",
+          "cutawayReceipt": {
+            "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/review/right-digital-registered-occupied-interface-measured.json",
+            "sha256": "3e65c3c0b14b74230f8acc6ae99ee31b4c8396b5a8af01cfd3428cd218e69d1f",
+            "bytes": 9330
+          },
+          "artifacts": [
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-digital-interface/export/right-digital-interface-registered.10d",
+              "sha256": "0030f4631afb382bf9b6bb97adb3a7908f9af755c14e0cc303530bd1bac1df2f",
+              "bytes": 165504
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-digital-interface/export/right-digital-interface-registered.sdfb",
+              "sha256": "b34131a1b360e74478f666be29ff3b050ef9cce163ebb64b8e16d73312406442",
+              "bytes": 156736
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-digital-interface/export/sections/right-digital-interface.json",
+              "sha256": "0c399eef1825179cc0b332aeeb66fcb58c25497842522e79f5c566d24abcb654",
+              "bytes": 1498
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-digital-contents/export/right-digital-contents-registered.10d",
+              "sha256": "8afe67473bbef0dead7a195832517ebf6ed6053a83d70f3325c69b403a9e13d6",
+              "bytes": 131712
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-digital-contents/export/right-digital-contents-registered.sdfb",
+              "sha256": "07aa2a91a2bdd9926831f2aa94f2cea7732d042b68531542bbde3f2bba5b12ac",
+              "bytes": 125632
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-digital-contents/export/sections/right-digital-contents.json",
+              "sha256": "d588c24f52b8b10874399ae35ecee72dbc91ca5e12e03699b5291feed2d11d44",
+              "bytes": 1126
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-digital-populated/export/right-digital-populated-registered.10d",
+              "sha256": "9cc17a7dce434bd35040032bcd890710382b3488e02958793bcf8c29a817c072",
+              "bytes": 167104
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-digital-populated/export/right-digital-populated-registered.sdfb",
+              "sha256": "91d38eb2a4826289b60d777f408d987d5c43092422e5f4094526817822f72490",
+              "bytes": 156736
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-digital-populated/export/sections/right-digital-populated.json",
+              "sha256": "799aacd9946c9b2c3578f1972b9bb23fe30bae24ea6681110141fd12f63b1634",
+              "bytes": 1484
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/review/right-digital-registered-occupied-interface-measured.json",
+              "sha256": "3e65c3c0b14b74230f8acc6ae99ee31b4c8396b5a8af01cfd3428cd218e69d1f",
+              "bytes": 9330
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "planeReviews": {
+    "coronal-shoulder-to-intrinsic-hand": {
+      "member": "outputs/sections/coronal-shoulder-to-intrinsic-hand.json",
+      "reason": "Whole native coronal shoulder-to-hand morphology with neutral interior assignment."
+    },
+    "axial-metacarpal-thenar-hypothenar-interossei": {
+      "member": "outputs/sections/axial-metacarpal-thenar-hypothenar-interossei.json",
+      "reason": "Whole native axial view at the registered distal palm station and intrinsic muscle planes."
+    },
+    "axial-forearm-flexor-extensor-compartments": {
+      "member": "outputs/sections/axial-forearm-flexor-extensor-compartments.json",
+      "reason": "Whole native axial mid-forearm flexor and extensor compartments."
+    }
+  },
+  "sections": {
+    "coronal-shoulder-to-intrinsic-hand": {
+      "member": "outputs/sections/coronal-shoulder-to-intrinsic-hand.json",
+      "sourceMember": "outputs/female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2.10d",
+      "sourceSha256": "285767a9f02159f0f39aa56c810d51055fd64611b5e38cd74bceb1da330c31bd",
+      "plane": [
+        0.0,
+        0.0,
+        1.0,
+        -0.0084
+      ],
+      "wallTriangles": 1196,
+      "lumenTriangles": 0,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 93399,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#upper-limb-muscle-and-connective-wall",
+          "semantic_id_hex": "06992013e8cf92bf",
+          "surface_region": 0
+        },
+        {
+          "first_index": 93399,
+          "index_count": 3588,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#upper-limb-muscle-and-connective-wall",
+          "semantic_id_hex": "06992013e8cf92bf",
+          "surface_region": 1
+        }
+      ]
+    },
+    "axial-metacarpal-thenar-hypothenar-interossei": {
+      "member": "outputs/sections/axial-metacarpal-thenar-hypothenar-interossei.json",
+      "sourceMember": "outputs/female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2.10d",
+      "sourceSha256": "285767a9f02159f0f39aa56c810d51055fd64611b5e38cd74bceb1da330c31bd",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.1531
+      ],
+      "wallTriangles": 790,
+      "lumenTriangles": 0,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 20715,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#upper-limb-muscle-and-connective-wall",
+          "semantic_id_hex": "06992013e8cf92bf",
+          "surface_region": 0
+        },
+        {
+          "first_index": 20715,
+          "index_count": 2370,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#upper-limb-muscle-and-connective-wall",
+          "semantic_id_hex": "06992013e8cf92bf",
+          "surface_region": 1
+        }
+      ]
+    },
+    "axial-forearm-flexor-extensor-compartments": {
+      "member": "outputs/sections/axial-forearm-flexor-extensor-compartments.json",
+      "sourceMember": "outputs/female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2.10d",
+      "sourceSha256": "285767a9f02159f0f39aa56c810d51055fd64611b5e38cd74bceb1da330c31bd",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.0123
+      ],
+      "wallTriangles": 896,
+      "lumenTriangles": 0,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 66576,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#upper-limb-muscle-and-connective-wall",
+          "semantic_id_hex": "06992013e8cf92bf",
+          "surface_region": 0
+        },
+        {
+          "first_index": 66576,
+          "index_count": 2688,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#upper-limb-muscle-and-connective-wall",
+          "semantic_id_hex": "06992013e8cf92bf",
+          "surface_region": 1
+        }
+      ]
+    },
+    "left-bicipital-interface": {
+      "member": "outputs/sections/left-bicipital-interface.json",
+      "sourceMember": "outputs/left-bicipital-interface-registered.10d",
+      "sourceSha256": "990c05d41f4f33286f7d265699990b3544febabe8fa92d373964338484937dc2",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.21930000000000002
+      ],
+      "wallTriangles": 2242,
+      "lumenTriangles": 2604,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 80487,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#upper-limb-muscle-and-connective-wall",
+          "semantic_id_hex": "06992013e8cf92bf",
+          "surface_region": 0
+        },
+        {
+          "first_index": 80487,
+          "index_count": 6726,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#upper-limb-muscle-and-connective-wall",
+          "semantic_id_hex": "06992013e8cf92bf",
+          "surface_region": 1
+        },
+        {
+          "first_index": 87213,
+          "index_count": 7812,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#bicipital-intertubercular-synovial-sheath-lumen",
+          "semantic_id_hex": "01163ef495c63999",
+          "surface_region": 2
+        }
+      ]
+    },
+    "left-bicipital-contents": {
+      "member": "outputs/sections/left-bicipital-contents.json",
+      "sourceMember": "outputs/left-bicipital-contents-registered.10d",
+      "sourceSha256": "e6099a3eae58cb0627a4c2f61a41f1b5037453fe3db40f3c916eca2cd07fe6bd",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.21930000000000002
+      ],
+      "wallTriangles": 1756,
+      "lumenTriangles": 0,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 32217,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#long-head-biceps-tendon-contents",
+          "semantic_id_hex": "04cad80c79dda002",
+          "surface_region": 0
+        },
+        {
+          "first_index": 32217,
+          "index_count": 5268,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#long-head-biceps-tendon-contents",
+          "semantic_id_hex": "04cad80c79dda002",
+          "surface_region": 1
+        }
+      ]
+    },
+    "left-carpal-interface": {
+      "member": "outputs/sections/left-carpal-interface.json",
+      "sourceMember": "outputs/left-carpal-interface-registered.10d",
+      "sourceSha256": "b21b2bd3a8292a7da1de336a678f79b8b4d0b27ccd8cf9d94ba930336f83016e",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.11270000000000001
+      ],
+      "wallTriangles": 2040,
+      "lumenTriangles": 6014,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 118875,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#upper-limb-muscle-and-connective-wall",
+          "semantic_id_hex": "06992013e8cf92bf",
+          "surface_region": 0
+        },
+        {
+          "first_index": 118875,
+          "index_count": 6120,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#upper-limb-muscle-and-connective-wall",
+          "semantic_id_hex": "06992013e8cf92bf",
+          "surface_region": 1
+        },
+        {
+          "first_index": 124995,
+          "index_count": 18042,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#carpal-tunnel-common-flexor-synovial-sheath-lumen",
+          "semantic_id_hex": "0216fcd3d3cc7949",
+          "surface_region": 2
+        }
+      ]
+    },
+    "left-carpal-contents": {
+      "member": "outputs/sections/left-carpal-contents.json",
+      "sourceMember": "outputs/left-carpal-contents-registered.10d",
+      "sourceSha256": "67ebc986d1ce54f7a444d066b230b53f626987138269fab3eab58027954b4339",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.11270000000000001
+      ],
+      "wallTriangles": 1972,
+      "lumenTriangles": 0,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 86154,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#carpal-tunnel-intact-common-flexor-tendons",
+          "semantic_id_hex": "0e203ec8a55459e7",
+          "surface_region": 0
+        },
+        {
+          "first_index": 86154,
+          "index_count": 5916,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#carpal-tunnel-intact-common-flexor-tendons",
+          "semantic_id_hex": "0e203ec8a55459e7",
+          "surface_region": 1
+        }
+      ]
+    },
+    "left-digital-interface": {
+      "member": "outputs/sections/left-digital-interface.json",
+      "sourceMember": "outputs/left-digital-interface-registered.10d",
+      "sourceSha256": "489101a9b286402d7855592e84e61b121f646fdeeaf6f44bfb131a3d50b2ea9c",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.19786099999999998
+      ],
+      "wallTriangles": 1896,
+      "lumenTriangles": 3146,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 67497,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#upper-limb-muscle-and-connective-wall",
+          "semantic_id_hex": "06992013e8cf92bf",
+          "surface_region": 0
+        },
+        {
+          "first_index": 67497,
+          "index_count": 5688,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#upper-limb-muscle-and-connective-wall",
+          "semantic_id_hex": "06992013e8cf92bf",
+          "surface_region": 1
+        },
+        {
+          "first_index": 73185,
+          "index_count": 9438,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#digital-fibro-osseous-A1-A5-pulley-tunnel-lumen",
+          "semantic_id_hex": "06f0ce50383f8af8",
+          "surface_region": 2
+        }
+      ]
+    },
+    "left-digital-contents": {
+      "member": "outputs/sections/left-digital-contents.json",
+      "sourceMember": "outputs/left-digital-contents-registered.10d",
+      "sourceSha256": "ad33664b0b2985a80dd1e7a3910a4c5047518a264fe717053014d78dee870ec7",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.19786099999999998
+      ],
+      "wallTriangles": 1454,
+      "lumenTriangles": 0,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 30759,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#digital-tunnel-intact-flexor-tendon-contents",
+          "semantic_id_hex": "0d091d409c950180",
+          "surface_region": 0
+        },
+        {
+          "first_index": 30759,
+          "index_count": 4362,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#digital-tunnel-intact-flexor-tendon-contents",
+          "semantic_id_hex": "0d091d409c950180",
+          "surface_region": 1
+        }
+      ]
+    },
+    "right-bicipital-interface": {
+      "member": "outputs/sections/right-bicipital-interface.json",
+      "sourceMember": "outputs/right-bicipital-interface-registered.10d",
+      "sourceSha256": "2061b2a1744b4de4d71a0484b38c5f6f2d047632d6f5313b0a1e1e62b307211b",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.21930000000000002
+      ],
+      "wallTriangles": 2178,
+      "lumenTriangles": 2528,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 75354,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#upper-limb-muscle-and-connective-wall",
+          "semantic_id_hex": "06992013e8cf92bf",
+          "surface_region": 0
+        },
+        {
+          "first_index": 75354,
+          "index_count": 6534,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#upper-limb-muscle-and-connective-wall",
+          "semantic_id_hex": "06992013e8cf92bf",
+          "surface_region": 1
+        },
+        {
+          "first_index": 81888,
+          "index_count": 7584,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#bicipital-intertubercular-synovial-sheath-lumen",
+          "semantic_id_hex": "01163ef495c63999",
+          "surface_region": 2
+        }
+      ]
+    },
+    "right-bicipital-contents": {
+      "member": "outputs/sections/right-bicipital-contents.json",
+      "sourceMember": "outputs/right-bicipital-contents-registered.10d",
+      "sourceSha256": "ae91136977425a5a16d364ea13dc6e819cf5b3799f1c4ce77342642416e82bdb",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.21930000000000002
+      ],
+      "wallTriangles": 1680,
+      "lumenTriangles": 0,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 29574,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#long-head-biceps-tendon-contents",
+          "semantic_id_hex": "04cad80c79dda002",
+          "surface_region": 0
+        },
+        {
+          "first_index": 29574,
+          "index_count": 5040,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#long-head-biceps-tendon-contents",
+          "semantic_id_hex": "04cad80c79dda002",
+          "surface_region": 1
+        }
+      ]
+    },
+    "right-carpal-interface": {
+      "member": "outputs/sections/right-carpal-interface.json",
+      "sourceMember": "outputs/right-carpal-interface-registered.10d",
+      "sourceSha256": "72a9a11db0b24e383db1d2f896ddc95ff35037d3a57379b82495466a4cdcbe4c",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.11270000000000001
+      ],
+      "wallTriangles": 2024,
+      "lumenTriangles": 5868,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 113946,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#upper-limb-muscle-and-connective-wall",
+          "semantic_id_hex": "06992013e8cf92bf",
+          "surface_region": 0
+        },
+        {
+          "first_index": 113946,
+          "index_count": 6072,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#upper-limb-muscle-and-connective-wall",
+          "semantic_id_hex": "06992013e8cf92bf",
+          "surface_region": 1
+        },
+        {
+          "first_index": 120018,
+          "index_count": 17604,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#carpal-tunnel-common-flexor-synovial-sheath-lumen",
+          "semantic_id_hex": "0216fcd3d3cc7949",
+          "surface_region": 2
+        }
+      ]
+    },
+    "right-carpal-contents": {
+      "member": "outputs/sections/right-carpal-contents.json",
+      "sourceMember": "outputs/right-carpal-contents-registered.10d",
+      "sourceSha256": "276b4681609957f443924befa3ae48fb44882258bfb242ed912d7920b2e262cc",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.11270000000000001
+      ],
+      "wallTriangles": 1966,
+      "lumenTriangles": 0,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 80361,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#carpal-tunnel-intact-common-flexor-tendons",
+          "semantic_id_hex": "0e203ec8a55459e7",
+          "surface_region": 0
+        },
+        {
+          "first_index": 80361,
+          "index_count": 5898,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#carpal-tunnel-intact-common-flexor-tendons",
+          "semantic_id_hex": "0e203ec8a55459e7",
+          "surface_region": 1
+        }
+      ]
+    },
+    "right-digital-interface": {
+      "member": "outputs/sections/right-digital-interface.json",
+      "sourceMember": "outputs/right-digital-interface-registered.10d",
+      "sourceSha256": "0030f4631afb382bf9b6bb97adb3a7908f9af755c14e0cc303530bd1bac1df2f",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.19786099999999998
+      ],
+      "wallTriangles": 1816,
+      "lumenTriangles": 3080,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 63960,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#upper-limb-muscle-and-connective-wall",
+          "semantic_id_hex": "06992013e8cf92bf",
+          "surface_region": 0
+        },
+        {
+          "first_index": 63960,
+          "index_count": 5448,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#upper-limb-muscle-and-connective-wall",
+          "semantic_id_hex": "06992013e8cf92bf",
+          "surface_region": 1
+        },
+        {
+          "first_index": 69408,
+          "index_count": 9240,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#digital-fibro-osseous-A1-A5-pulley-tunnel-lumen",
+          "semantic_id_hex": "06f0ce50383f8af8",
+          "surface_region": 2
+        }
+      ]
+    },
+    "right-digital-contents": {
+      "member": "outputs/sections/right-digital-contents.json",
+      "sourceMember": "outputs/right-digital-contents-registered.10d",
+      "sourceSha256": "8afe67473bbef0dead7a195832517ebf6ed6053a83d70f3325c69b403a9e13d6",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.19786099999999998
+      ],
+      "wallTriangles": 1380,
+      "lumenTriangles": 0,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 27984,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#digital-tunnel-intact-flexor-tendon-contents",
+          "semantic_id_hex": "0d091d409c950180",
+          "surface_region": 0
+        },
+        {
+          "first_index": 27984,
+          "index_count": 4140,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#digital-tunnel-intact-flexor-tendon-contents",
+          "semantic_id_hex": "0d091d409c950180",
+          "surface_region": 1
+        }
+      ]
+    },
+    "left-bicipital-populated": {
+      "member": "outputs/sections/left-bicipital-populated.json",
+      "sourceMember": "outputs/left-bicipital-populated-registered.10d",
+      "sourceSha256": "d78db1e95fcc79b3e54636c1c717f3dc6478842674b641251e39a1da6a068cd6",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.21930000000000002
+      ],
+      "wallTriangles": 3100,
+      "lumenTriangles": 1990,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 100914,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#upper-limb-muscle-and-connective-wall",
+          "semantic_id_hex": "06992013e8cf92bf",
+          "surface_region": 0
+        },
+        {
+          "first_index": 100914,
+          "index_count": 9300,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#upper-limb-muscle-and-connective-wall",
+          "semantic_id_hex": "06992013e8cf92bf",
+          "surface_region": 1
+        },
+        {
+          "first_index": 110214,
+          "index_count": 5970,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#unassigned-exact-control-interior",
+          "semantic_id_hex": "06493986e881c278",
+          "surface_region": 2
+        }
+      ]
+    },
+    "left-carpal-populated": {
+      "member": "outputs/sections/left-carpal-populated.json",
+      "sourceMember": "outputs/left-carpal-populated-registered.10d",
+      "sourceSha256": "a0111bc6768f007a5244c5dd6b81a2073286f0803bf2cd12d61bcf0cfd83f2bd",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.11270000000000001
+      ],
+      "wallTriangles": 3202,
+      "lumenTriangles": 5552,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 178284,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#upper-limb-muscle-and-connective-wall",
+          "semantic_id_hex": "06992013e8cf92bf",
+          "surface_region": 0
+        },
+        {
+          "first_index": 178284,
+          "index_count": 9606,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#upper-limb-muscle-and-connective-wall",
+          "semantic_id_hex": "06992013e8cf92bf",
+          "surface_region": 1
+        },
+        {
+          "first_index": 187890,
+          "index_count": 16656,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#unassigned-exact-control-interior",
+          "semantic_id_hex": "06493986e881c278",
+          "surface_region": 2
+        }
+      ]
+    },
+    "left-digital-populated": {
+      "member": "outputs/sections/left-digital-populated.json",
+      "sourceMember": "outputs/left-digital-populated-registered.10d",
+      "sourceSha256": "d7a73f2871b75d9f7a8f0a7787a22700829d0dfd78d4063cc1b8a96bb4508eb8",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.19786099999999998
+      ],
+      "wallTriangles": 2614,
+      "lumenTriangles": 2720,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 87081,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#upper-limb-muscle-and-connective-wall",
+          "semantic_id_hex": "06992013e8cf92bf",
+          "surface_region": 0
+        },
+        {
+          "first_index": 87081,
+          "index_count": 7842,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#upper-limb-muscle-and-connective-wall",
+          "semantic_id_hex": "06992013e8cf92bf",
+          "surface_region": 1
+        },
+        {
+          "first_index": 94923,
+          "index_count": 8160,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#unassigned-exact-control-interior",
+          "semantic_id_hex": "06493986e881c278",
+          "surface_region": 2
+        }
+      ]
+    },
+    "right-bicipital-populated": {
+      "member": "outputs/sections/right-bicipital-populated.json",
+      "sourceMember": "outputs/right-bicipital-populated-registered.10d",
+      "sourceSha256": "5577b8c27808407bca627ec579e7b1d1619d400a312210d27987beede47df6f1",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.21930000000000002
+      ],
+      "wallTriangles": 2992,
+      "lumenTriangles": 1938,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 94476,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#upper-limb-muscle-and-connective-wall",
+          "semantic_id_hex": "06992013e8cf92bf",
+          "surface_region": 0
+        },
+        {
+          "first_index": 94476,
+          "index_count": 8976,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#upper-limb-muscle-and-connective-wall",
+          "semantic_id_hex": "06992013e8cf92bf",
+          "surface_region": 1
+        },
+        {
+          "first_index": 103452,
+          "index_count": 5814,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#unassigned-exact-control-interior",
+          "semantic_id_hex": "06493986e881c278",
+          "surface_region": 2
+        }
+      ]
+    },
+    "right-carpal-populated": {
+      "member": "outputs/sections/right-carpal-populated.json",
+      "sourceMember": "outputs/right-carpal-populated-registered.10d",
+      "sourceSha256": "53ab318a2e20603fb191442cdfcc787079ded9561eb649374e389492cb122d8a",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.11270000000000001
+      ],
+      "wallTriangles": 3182,
+      "lumenTriangles": 5426,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 171030,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#upper-limb-muscle-and-connective-wall",
+          "semantic_id_hex": "06992013e8cf92bf",
+          "surface_region": 0
+        },
+        {
+          "first_index": 171030,
+          "index_count": 9546,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#upper-limb-muscle-and-connective-wall",
+          "semantic_id_hex": "06992013e8cf92bf",
+          "surface_region": 1
+        },
+        {
+          "first_index": 180576,
+          "index_count": 16278,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#unassigned-exact-control-interior",
+          "semantic_id_hex": "06493986e881c278",
+          "surface_region": 2
+        }
+      ]
+    },
+    "right-digital-populated": {
+      "member": "outputs/sections/right-digital-populated.json",
+      "sourceMember": "outputs/right-digital-populated-registered.10d",
+      "sourceSha256": "9cc17a7dce434bd35040032bcd890710382b3488e02958793bcf8c29a817c072",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.19786099999999998
+      ],
+      "wallTriangles": 2512,
+      "lumenTriangles": 2672,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 82365,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#upper-limb-muscle-and-connective-wall",
+          "semantic_id_hex": "06992013e8cf92bf",
+          "surface_region": 0
+        },
+        {
+          "first_index": 82365,
+          "index_count": 7536,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#upper-limb-muscle-and-connective-wall",
+          "semantic_id_hex": "06992013e8cf92bf",
+          "surface_region": 1
+        },
+        {
+          "first_index": 89901,
+          "index_count": 8016,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2:r3#unassigned-exact-control-interior",
+          "semantic_id_hex": "06493986e881c278",
+          "surface_region": 2
+        }
+      ]
+    }
+  },
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2.10d",
+      "sha256": "285767a9f02159f0f39aa56c810d51055fd64611b5e38cd74bceb1da330c31bd",
+      "bytes": 928448
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2.sdfb",
+      "sha256": "acac65d5a00c02bdd9f5c0eb683902b8c6eb26b923f1e125b0636f3724d91335",
+      "bytes": 290368
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2.hmc",
+      "sha256": "4eb90fd13e3ae0b2de53b1284e43a02f511819be892f3fc03a2f09e670d37f04",
+      "bytes": 25840042
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2.q42",
+      "sha256": "f224eb8c5c6b44d565e31d11069742e5bfdf42336042633e5c9457c98aa534ed",
+      "bytes": 51518
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/element.q42",
+      "sha256": "1b117b279c72d02b8f7ef4b186709a78aa2a3ea8f8799f371026be4c61765fc1",
+      "bytes": 51518
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/preview/front-view-assumed.png",
+      "sha256": "23d8caec4a80cd4231ac915013b20da8a400eb66a56f8a9dd21333c6373f44b5",
+      "bytes": 386770
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/preview/side-view-assumed.png",
+      "sha256": "6cdffed8340957acbde910be82446962384e33b588a4aaedbd13c6c24c8775a2",
+      "bytes": 218268
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/preview/three-quarter-view-assumed.png",
+      "sha256": "383078a3fab40f21245ff37f878f4ff8f26313a8a861299ed7e05d3672c1daba",
+      "bytes": 395980
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/geometry-qualification.json",
+      "sha256": "e4ac27771e90e5174b28c739960984d2914c5ff12a401ddb51427f9eaa4232fc",
+      "bytes": 53174
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/target-and-plane-qualification.json",
+      "sha256": "b98b2d71ad39492da801e5b43c6b61569340ce6bb6fbc78288bd0b77c21859cf",
+      "bytes": 70802
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/model-validation.json",
+      "sha256": "caf55f94f5ac138b7efa237603d0cbdb8b5a880cca518f012799268e05ecb646",
+      "bytes": 7785
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/parameter-ledger.json",
+      "sha256": "8cd890a1a6594ce71537d40254c1c3b9af7032fe56ffa4289371d6ecd1537470",
+      "bytes": 4462
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/semantic-parity.json",
+      "sha256": "d6ef5e7f34111bd50cf4518533c4021383b5141f4490182fc03d13388480a20c",
+      "bytes": 11572
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/source-register.json",
+      "sha256": "157e0ac577b7772420ef262408aa88a3568fdc47af1fb178a28dba16c5b2b2c5",
+      "bytes": 3762
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/hmc-member-evidence.json",
+      "sha256": "f017a87ccfd04d20aba6a3f1f88aa53d5ab39382a4f75481d8f959dea4fe0b2d",
+      "bytes": 15084
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/verify-native.json",
+      "sha256": "fe39c717a5d3875062a4e8c9ecc55baf0661500a5ab4bf2650a6ea2b60faa4a7",
+      "bytes": 17961
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/preview/review-receipt.json",
+      "sha256": "eccea2042eb10c7acce7b175a718d621a890af0d2f7ef526ded59284abe8f625",
+      "bytes": 4105
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/review/left-bicipital-registered-occupied-interface-measured.json",
+      "sha256": "fb581198ce0606e334ecac1aa3f13b5be438f49492bd234cc5ec15732bb9861c",
+      "bytes": 8673
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/review/left-carpal-registered-occupied-interface-measured.json",
+      "sha256": "99ce5822f01796db3c64475c0293b5e3798117c1e5b9f9095bafa8135dc18852",
+      "bytes": 12585
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/review/left-digital-registered-occupied-interface-measured.json",
+      "sha256": "0567d67cacd771502b07c391ff5027934b34c2cdc8cfd17d12bda24c321f4773",
+      "bytes": 9278
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/review/right-bicipital-registered-occupied-interface-measured.json",
+      "sha256": "53882e527d6f8f847ca4e12932f9166dd4872c37522289d277491600078a4f9e",
+      "bytes": 8731
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/review/right-carpal-registered-occupied-interface-measured.json",
+      "sha256": "e71edae2b30f9e478c119f1ea8b7c2963cd69f1b9f9e095a2ccb04312632ad53",
+      "bytes": 12635
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/review/right-digital-registered-occupied-interface-measured.json",
+      "sha256": "3e65c3c0b14b74230f8acc6ae99ee31b4c8396b5a8af01cfd3428cd218e69d1f",
+      "bytes": 9330
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/supervisor/paired-upper-occupied-cap-replay-h.json",
+      "sha256": "75efda04844b97a137f52b896b33623a4536eb09a9d751759f73dfb33081bab2",
+      "bytes": 13467
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/strict/female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2.hmc",
+      "sha256": "4eb90fd13e3ae0b2de53b1284e43a02f511819be892f3fc03a2f09e670d37f04",
+      "bytes": 25840042
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/selection.json",
+      "sha256": "abaf61c3d6b43115a36ae9a8b1ea42a5b4eca10fa5d68cf64772f12a838c96f6",
+      "bytes": 8964
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-bicipital-interface/export/left-bicipital-interface-registered.10d",
+      "sha256": "990c05d41f4f33286f7d265699990b3544febabe8fa92d373964338484937dc2",
+      "bytes": 224640
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-bicipital-interface/export/left-bicipital-interface-registered.sdfb",
+      "sha256": "3cd8d308876012fa6ad088c2c70bd7806d0f533ce974a916d14d7873447b2562",
+      "bytes": 215488
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-bicipital-interface/export/sections/left-bicipital-interface.json",
+      "sha256": "8ec24ae6763f335c27a1f1e7c1af8b9305d6982c8beaab9f613973bf2e10f9f9",
+      "bytes": 1499
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-bicipital-contents/export/left-bicipital-contents-registered.10d",
+      "sha256": "e6099a3eae58cb0627a4c2f61a41f1b5037453fe3db40f3c916eca2cd07fe6bd",
+      "bytes": 203136
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-bicipital-contents/export/left-bicipital-contents-registered.sdfb",
+      "sha256": "fe70b49d6413de46272ba020387aa959213c18c148029fc3bfaaab89da374465",
+      "bytes": 197056
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-bicipital-contents/export/sections/left-bicipital-contents.json",
+      "sha256": "6be61b7f80735d237a8a65a796346c4b0d24d0aca1212e6d18b3d713d61bf13f",
+      "bytes": 1103
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-bicipital-populated/export/left-bicipital-populated-registered.10d",
+      "sha256": "d78db1e95fcc79b3e54636c1c717f3dc6478842674b641251e39a1da6a068cd6",
+      "bytes": 226176
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-bicipital-populated/export/left-bicipital-populated-registered.sdfb",
+      "sha256": "ffa7d1f559c3e847b23b1b9624780336c3b8d5f46cb9d22adb0d58d2248e43c1",
+      "bytes": 215488
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-bicipital-populated/export/sections/left-bicipital-populated.json",
+      "sha256": "ec07fe4f9ddd013635db61008c5a92bf1de266e4e50c299a59489be6d78b25f4",
+      "bytes": 1488
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-bicipital-interface/export/right-bicipital-interface-registered.10d",
+      "sha256": "2061b2a1744b4de4d71a0484b38c5f6f2d047632d6f5313b0a1e1e62b307211b",
+      "bytes": 223488
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-bicipital-interface/export/right-bicipital-interface-registered.sdfb",
+      "sha256": "cc13d758ad99c149ea8877724bd6eb3a7d1fedb1b30e1cd3441c620a8f66cf50",
+      "bytes": 214336
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-bicipital-interface/export/sections/right-bicipital-interface.json",
+      "sha256": "21a0a667e8339301ac3eb87c03f563d86a2c83afd1393cd666de64fbaa940bb0",
+      "bytes": 1499
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-bicipital-contents/export/right-bicipital-contents-registered.10d",
+      "sha256": "ae91136977425a5a16d364ea13dc6e819cf5b3799f1c4ce77342642416e82bdb",
+      "bytes": 200832
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-bicipital-contents/export/right-bicipital-contents-registered.sdfb",
+      "sha256": "386ccbc885cc06f432f0d873f6d421dcbbbcc3dff72359d2b40d1cf3729670e8",
+      "bytes": 194752
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-bicipital-contents/export/sections/right-bicipital-contents.json",
+      "sha256": "73b4a20632592d17350888d47fb6b0dd7fe107b6a5aa89e82ad626e310b0cf18",
+      "bytes": 1103
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-bicipital-populated/export/right-bicipital-populated-registered.10d",
+      "sha256": "5577b8c27808407bca627ec579e7b1d1619d400a312210d27987beede47df6f1",
+      "bytes": 225024
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-bicipital-populated/export/right-bicipital-populated-registered.sdfb",
+      "sha256": "dc7aee88fb84b34638bf3c265b7405bcdede91648cfc017ce1f2e7787eadc623",
+      "bytes": 214336
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-bicipital-populated/export/sections/right-bicipital-populated.json",
+      "sha256": "0ea8a69d5816141984b119dcfa42267618ea49d894b734ce52e960350678d988",
+      "bytes": 1486
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-carpal-interface/export/left-carpal-interface-registered.10d",
+      "sha256": "b21b2bd3a8292a7da1de336a678f79b8b4d0b27ccd8cf9d94ba930336f83016e",
+      "bytes": 239616
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-carpal-interface/export/left-carpal-interface-registered.sdfb",
+      "sha256": "ad5732c37a6058495e91fed5b2347f3e0a0fa99d392224848ec3a1c296e33294",
+      "bytes": 229312
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-carpal-interface/export/sections/left-carpal-interface.json",
+      "sha256": "10cae9c048340d212e54442a7f0263880e7d54c036d3796b4d9caf6496eba64c",
+      "bytes": 1504
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-carpal-contents/export/left-carpal-contents-registered.10d",
+      "sha256": "67ebc986d1ce54f7a444d066b230b53f626987138269fab3eab58027954b4339",
+      "bytes": 260224
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-carpal-contents/export/left-carpal-contents-registered.sdfb",
+      "sha256": "3db9e27470d1235efac1fe8d39d45e434a0c16991cc54b1dd7296f3b20d7e4b3",
+      "bytes": 248896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-carpal-contents/export/sections/left-carpal-contents.json",
+      "sha256": "06922e0a623f1b85f50342cd6fd713fb5b4ff17fe81a5e30fb3119888fff1c27",
+      "bytes": 1123
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-carpal-populated/export/left-carpal-populated-registered.10d",
+      "sha256": "a0111bc6768f007a5244c5dd6b81a2073286f0803bf2cd12d61bcf0cfd83f2bd",
+      "bytes": 246400
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-carpal-populated/export/left-carpal-populated-registered.sdfb",
+      "sha256": "9199b502b68839c318802da9169578c9d020e66be07b97f0f773ca559db43e14",
+      "bytes": 229312
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-carpal-populated/export/sections/left-carpal-populated.json",
+      "sha256": "af3094c349fb9c9e7c76a5f01275a81b702fd7d9eabc1721ac1361a894d9ef2d",
+      "bytes": 1488
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-carpal-interface/export/right-carpal-interface-registered.10d",
+      "sha256": "72a9a11db0b24e383db1d2f896ddc95ff35037d3a57379b82495466a4cdcbe4c",
+      "bytes": 239616
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-carpal-interface/export/right-carpal-interface-registered.sdfb",
+      "sha256": "ede53d1bea21fa83064d3decdf4e9b6685a8a18e1ce2dbded50c10af6a57b5f8",
+      "bytes": 229312
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-carpal-interface/export/sections/right-carpal-interface.json",
+      "sha256": "8daebfebe19254b5523303ada168d153cccaf9dedf2f11fef8062ea51c6d1c51",
+      "bytes": 1504
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-carpal-contents/export/right-carpal-contents-registered.10d",
+      "sha256": "276b4681609957f443924befa3ae48fb44882258bfb242ed912d7920b2e262cc",
+      "bytes": 260224
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-carpal-contents/export/right-carpal-contents-registered.sdfb",
+      "sha256": "b71ee23a3670aa17248fd067bd9d8ca50392150dc19802651b1017b68c7190eb",
+      "bytes": 248896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-carpal-contents/export/sections/right-carpal-contents.json",
+      "sha256": "85d7ad4351c046150bf272ebdbde8421362c30a6b4cd0582750eac4468fff8af",
+      "bytes": 1123
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-carpal-populated/export/right-carpal-populated-registered.10d",
+      "sha256": "53ab318a2e20603fb191442cdfcc787079ded9561eb649374e389492cb122d8a",
+      "bytes": 246400
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-carpal-populated/export/right-carpal-populated-registered.sdfb",
+      "sha256": "dc292b88fbbe154728cb87248e1facd5788b8f524ef594533b8f2751a05d795e",
+      "bytes": 229312
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-carpal-populated/export/sections/right-carpal-populated.json",
+      "sha256": "9127c07f5bdb21e412c2aa776f75ef417cdd285fb5e7c778eb42fab8f488877f",
+      "bytes": 1488
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-digital-interface/export/left-digital-interface-registered.10d",
+      "sha256": "489101a9b286402d7855592e84e61b121f646fdeeaf6f44bfb131a3d50b2ea9c",
+      "bytes": 179328
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-digital-interface/export/left-digital-interface-registered.sdfb",
+      "sha256": "419a7532dc1c386cfbd217ad716b6cb92aa9121549b2209d436092f0a9fbe1f7",
+      "bytes": 170560
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-digital-interface/export/sections/left-digital-interface.json",
+      "sha256": "8ce5cd961dd978d1742ae283e0a5833f777b71c439e31849bfdd723a24c3782f",
+      "bytes": 1498
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-digital-contents/export/left-digital-contents-registered.10d",
+      "sha256": "ad33664b0b2985a80dd1e7a3910a4c5047518a264fe717053014d78dee870ec7",
+      "bytes": 135168
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-digital-contents/export/left-digital-contents-registered.sdfb",
+      "sha256": "40f1fe67a36d0b2539df7aeea5dda731007defd93cc6bd513d690ebe641a3d4e",
+      "bytes": 129088
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-digital-contents/export/sections/left-digital-contents.json",
+      "sha256": "22c95824270dc1a9267bfda5933e3d515f2cb6eb50a600cfead82e0b625b483f",
+      "bytes": 1126
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-digital-populated/export/left-digital-populated-registered.10d",
+      "sha256": "d7a73f2871b75d9f7a8f0a7787a22700829d0dfd78d4063cc1b8a96bb4508eb8",
+      "bytes": 180928
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-digital-populated/export/left-digital-populated-registered.sdfb",
+      "sha256": "794bff4fc8101422fd9f60d8ad1f2eaf8cbb2ecb8c2d6f02cc0b2c1ff31bdaa6",
+      "bytes": 170560
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-left-digital-populated/export/sections/left-digital-populated.json",
+      "sha256": "d99eb4845de6963a62c2e07ed5e403d02467b7929c5cdda12159ef07e3301078",
+      "bytes": 1484
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-digital-interface/export/right-digital-interface-registered.10d",
+      "sha256": "0030f4631afb382bf9b6bb97adb3a7908f9af755c14e0cc303530bd1bac1df2f",
+      "bytes": 165504
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-digital-interface/export/right-digital-interface-registered.sdfb",
+      "sha256": "b34131a1b360e74478f666be29ff3b050ef9cce163ebb64b8e16d73312406442",
+      "bytes": 156736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-digital-interface/export/sections/right-digital-interface.json",
+      "sha256": "0c399eef1825179cc0b332aeeb66fcb58c25497842522e79f5c566d24abcb654",
+      "bytes": 1498
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-digital-contents/export/right-digital-contents-registered.10d",
+      "sha256": "8afe67473bbef0dead7a195832517ebf6ed6053a83d70f3325c69b403a9e13d6",
+      "bytes": 131712
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-digital-contents/export/right-digital-contents-registered.sdfb",
+      "sha256": "07aa2a91a2bdd9926831f2aa94f2cea7732d042b68531542bbde3f2bba5b12ac",
+      "bytes": 125632
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-digital-contents/export/sections/right-digital-contents.json",
+      "sha256": "d588c24f52b8b10874399ae35ecee72dbc91ca5e12e03699b5291feed2d11d44",
+      "bytes": 1126
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-digital-populated/export/right-digital-populated-registered.10d",
+      "sha256": "9cc17a7dce434bd35040032bcd890710382b3488e02958793bcf8c29a817c072",
+      "bytes": 167104
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-digital-populated/export/right-digital-populated-registered.sdfb",
+      "sha256": "91d38eb2a4826289b60d777f408d987d5c43092422e5f4094526817822f72490",
+      "bytes": 156736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-h/field-right-digital-populated/export/sections/right-digital-populated.json",
+      "sha256": "799aacd9946c9b2c3578f1972b9bb23fe30bae24ea6681110141fd12f63b1634",
+      "bytes": 1484
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/handoff.py",
+      "sha256": "5bd73b1b2e51457ecbbb430a1ee9f0275925e1069220c80491c72180384d8dfb",
+      "bytes": 13412
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/source.vibe",
+      "sha256": "5aaa19b43962f36cfd1d7a0b826aac8a460210981a5de52d286ece8a9b199af3",
+      "bytes": 1251835
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/repack.vibe",
+      "sha256": "97c4adfe79c7d9c31b16410d4fa4e25b3150887e20b92f24ecec80f24951ab4a",
+      "bytes": 9633
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-i/whole-geometric-screen.json",
+      "sha256": "78ce92996138e763a3ad7380e883e7e111faef47ed4ce9257255285e0588dcf4",
+      "bytes": 567
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/native-i/geometry/export/whole.10d",
+      "sha256": "b8d5a6268dbf7e893a9328e7ac0f87a9283586787fba15866960c635701273be",
+      "bytes": 604736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/element.n3",
+      "sha256": "c1729ea0fde67a41b394c3caf755f6411fa1c04086730fb66925a4b4a2687245",
+      "bytes": 194861
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/element.q42",
+      "sha256": "1b117b279c72d02b8f7ef4b186709a78aa2a3ea8f8799f371026be4c61765fc1",
+      "bytes": 51518
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/element.shacl.ttl",
+      "sha256": "353ce9d84749fa362e9714a386e8f7849ee3f3a7cc83938f268318705bff7851",
+      "bytes": 948
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/element.shex",
+      "sha256": "963cd3bad4cffadd0e08fc019823340be087ed270f0c3101cc3b84f40c17aec9",
+      "bytes": 258
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/female-bilateral-pectoral-deltoid-rotator-cuff-brachial-forearm-compartments-and-intrinsic-thenar-hypothenar-lumbrical-interosseous-hand-muscles-skl2.q42",
+      "sha256": "f224eb8c5c6b44d565e31d11069742e5bfdf42336042633e5c9457c98aa534ed",
+      "bytes": 51518
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/left-bicipital-contents-registered.10d",
+      "sha256": "e6099a3eae58cb0627a4c2f61a41f1b5037453fe3db40f3c916eca2cd07fe6bd",
+      "bytes": 203136
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/left-bicipital-contents-registered.sdfb",
+      "sha256": "fe70b49d6413de46272ba020387aa959213c18c148029fc3bfaaab89da374465",
+      "bytes": 197056
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/left-bicipital-interface-registered.10d",
+      "sha256": "990c05d41f4f33286f7d265699990b3544febabe8fa92d373964338484937dc2",
+      "bytes": 224640
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/left-bicipital-interface-registered.sdfb",
+      "sha256": "3cd8d308876012fa6ad088c2c70bd7806d0f533ce974a916d14d7873447b2562",
+      "bytes": 215488
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/left-bicipital-populated-registered.10d",
+      "sha256": "d78db1e95fcc79b3e54636c1c717f3dc6478842674b641251e39a1da6a068cd6",
+      "bytes": 226176
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/left-bicipital-populated-registered.sdfb",
+      "sha256": "ffa7d1f559c3e847b23b1b9624780336c3b8d5f46cb9d22adb0d58d2248e43c1",
+      "bytes": 215488
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/left-carpal-contents-registered.10d",
+      "sha256": "67ebc986d1ce54f7a444d066b230b53f626987138269fab3eab58027954b4339",
+      "bytes": 260224
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/left-carpal-contents-registered.sdfb",
+      "sha256": "3db9e27470d1235efac1fe8d39d45e434a0c16991cc54b1dd7296f3b20d7e4b3",
+      "bytes": 248896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/left-carpal-interface-registered.10d",
+      "sha256": "b21b2bd3a8292a7da1de336a678f79b8b4d0b27ccd8cf9d94ba930336f83016e",
+      "bytes": 239616
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/left-carpal-interface-registered.sdfb",
+      "sha256": "ad5732c37a6058495e91fed5b2347f3e0a0fa99d392224848ec3a1c296e33294",
+      "bytes": 229312
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/left-carpal-populated-registered.10d",
+      "sha256": "a0111bc6768f007a5244c5dd6b81a2073286f0803bf2cd12d61bcf0cfd83f2bd",
+      "bytes": 246400
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/left-carpal-populated-registered.sdfb",
+      "sha256": "9199b502b68839c318802da9169578c9d020e66be07b97f0f773ca559db43e14",
+      "bytes": 229312
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/left-digital-contents-registered.10d",
+      "sha256": "ad33664b0b2985a80dd1e7a3910a4c5047518a264fe717053014d78dee870ec7",
+      "bytes": 135168
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/left-digital-contents-registered.sdfb",
+      "sha256": "40f1fe67a36d0b2539df7aeea5dda731007defd93cc6bd513d690ebe641a3d4e",
+      "bytes": 129088
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/left-digital-interface-registered.10d",
+      "sha256": "489101a9b286402d7855592e84e61b121f646fdeeaf6f44bfb131a3d50b2ea9c",
+      "bytes": 179328
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/left-digital-interface-registered.sdfb",
+      "sha256": "419a7532dc1c386cfbd217ad716b6cb92aa9121549b2209d436092f0a9fbe1f7",
+      "bytes": 170560
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/left-digital-populated-registered.10d",
+      "sha256": "d7a73f2871b75d9f7a8f0a7787a22700829d0dfd78d4063cc1b8a96bb4508eb8",
+      "bytes": 180928
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/left-digital-populated-registered.sdfb",
+      "sha256": "794bff4fc8101422fd9f60d8ad1f2eaf8cbb2ecb8c2d6f02cc0b2c1ff31bdaa6",
+      "bytes": 170560
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/manifest.q42.yaml",
+      "sha256": "3e506da5c71a80a8131e60d9aa1fd37979ae35342505c21be96590dd035960b7",
+      "bytes": 1251
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/partonomy-rules.n3",
+      "sha256": "a78dd24b3e8abb833aab586e84b502eb0aeb59ef6636b9a015d222a236e2d80e",
+      "bytes": 387
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/right-bicipital-contents-registered.10d",
+      "sha256": "ae91136977425a5a16d364ea13dc6e819cf5b3799f1c4ce77342642416e82bdb",
+      "bytes": 200832
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/right-bicipital-contents-registered.sdfb",
+      "sha256": "386ccbc885cc06f432f0d873f6d421dcbbbcc3dff72359d2b40d1cf3729670e8",
+      "bytes": 194752
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/right-bicipital-interface-registered.10d",
+      "sha256": "2061b2a1744b4de4d71a0484b38c5f6f2d047632d6f5313b0a1e1e62b307211b",
+      "bytes": 223488
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/right-bicipital-interface-registered.sdfb",
+      "sha256": "cc13d758ad99c149ea8877724bd6eb3a7d1fedb1b30e1cd3441c620a8f66cf50",
+      "bytes": 214336
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/right-bicipital-populated-registered.10d",
+      "sha256": "5577b8c27808407bca627ec579e7b1d1619d400a312210d27987beede47df6f1",
+      "bytes": 225024
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/right-bicipital-populated-registered.sdfb",
+      "sha256": "dc7aee88fb84b34638bf3c265b7405bcdede91648cfc017ce1f2e7787eadc623",
+      "bytes": 214336
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/right-carpal-contents-registered.10d",
+      "sha256": "276b4681609957f443924befa3ae48fb44882258bfb242ed912d7920b2e262cc",
+      "bytes": 260224
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/right-carpal-contents-registered.sdfb",
+      "sha256": "b71ee23a3670aa17248fd067bd9d8ca50392150dc19802651b1017b68c7190eb",
+      "bytes": 248896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/right-carpal-interface-registered.10d",
+      "sha256": "72a9a11db0b24e383db1d2f896ddc95ff35037d3a57379b82495466a4cdcbe4c",
+      "bytes": 239616
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/right-carpal-interface-registered.sdfb",
+      "sha256": "ede53d1bea21fa83064d3decdf4e9b6685a8a18e1ce2dbded50c10af6a57b5f8",
+      "bytes": 229312
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/right-carpal-populated-registered.10d",
+      "sha256": "53ab318a2e20603fb191442cdfcc787079ded9561eb649374e389492cb122d8a",
+      "bytes": 246400
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/right-carpal-populated-registered.sdfb",
+      "sha256": "dc292b88fbbe154728cb87248e1facd5788b8f524ef594533b8f2751a05d795e",
+      "bytes": 229312
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/right-digital-contents-registered.10d",
+      "sha256": "8afe67473bbef0dead7a195832517ebf6ed6053a83d70f3325c69b403a9e13d6",
+      "bytes": 131712
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/right-digital-contents-registered.sdfb",
+      "sha256": "07aa2a91a2bdd9926831f2aa94f2cea7732d042b68531542bbde3f2bba5b12ac",
+      "bytes": 125632
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/right-digital-interface-registered.10d",
+      "sha256": "0030f4631afb382bf9b6bb97adb3a7908f9af755c14e0cc303530bd1bac1df2f",
+      "bytes": 165504
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/right-digital-interface-registered.sdfb",
+      "sha256": "b34131a1b360e74478f666be29ff3b050ef9cce163ebb64b8e16d73312406442",
+      "bytes": 156736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/right-digital-populated-registered.10d",
+      "sha256": "9cc17a7dce434bd35040032bcd890710382b3488e02958793bcf8c29a817c072",
+      "bytes": 167104
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/right-digital-populated-registered.sdfb",
+      "sha256": "91d38eb2a4826289b60d777f408d987d5c43092422e5f4094526817822f72490",
+      "bytes": 156736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/semantic-parity.json",
+      "sha256": "d6ef5e7f34111bd50cf4518533c4021383b5141f4490182fc03d13388480a20c",
+      "bytes": 11572
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/source-register.json",
+      "sha256": "157e0ac577b7772420ef262408aa88a3568fdc47af1fb178a28dba16c5b2b2c5",
+      "bytes": 3762
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/species.md",
+      "sha256": "2e90449b6ac56c0cc3fd132f9b1bc2473fdba26cbebac5591b34ecbef13b0087",
+      "bytes": 1078
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/actuator-witness/left-common-flexor-glide.10d",
+      "sha256": "ad5f2c7cef33e2c814afd6fd2ca5f544572ed8189669bffc7ee90ca309ddf509",
+      "bytes": 4736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/actuator-witness/left-common-flexor-recovered.10d",
+      "sha256": "0656c0d14ad2b6881f12cd528a7854c863072fdce974437daae58c283190ca97",
+      "bytes": 4800
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/actuator-witness/left-common-flexor-rest.10d",
+      "sha256": "d24a63c27b3f2d615277760e15fe6063474aa2dea502047fa693740cefb37c7a",
+      "bytes": 4736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/actuator-witness/left-index-A2-glide.10d",
+      "sha256": "d23c674640f4e4b643d6ff8c7155bccabaec229bef7b3588db3a8c152dae14da",
+      "bytes": 4352
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/actuator-witness/left-index-A2-recovered.10d",
+      "sha256": "cec95bd6502b0fd16697903b1043bb34659b807c577d59d5d3e9d055bc581352",
+      "bytes": 4352
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/actuator-witness/left-index-A2-rest.10d",
+      "sha256": "3471bf718d7f8bf2ede52bb8179df0101a563e256dd0f19523eab8b19ed62ad3",
+      "bytes": 4352
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/actuator-witness/left-proximal-glide.10d",
+      "sha256": "a4ecdfa84a00d5877dc083dfa9aa3a219651baad5703ec0e0a8498382931be1f",
+      "bytes": 5056
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/actuator-witness/left-proximal-recovered.10d",
+      "sha256": "bf00b37ecd737d8d8bcb8b73d56c33f82942c02bda07599a3628b3f735724702",
+      "bytes": 5056
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/actuator-witness/left-proximal-rest.10d",
+      "sha256": "c3d34c6bd8f422c947544571c4435cdb4e09d66c34912d3ce9746c3330dd5266",
+      "bytes": 5056
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/actuator-witness/right-common-flexor-glide.10d",
+      "sha256": "26dd9374b4bc758b02ab40ab276daeccc3d44ab402f0ea23286c347ca0f3ab6c",
+      "bytes": 4736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/actuator-witness/right-common-flexor-recovered.10d",
+      "sha256": "185d778bdd2d8de264cfe9786ecffc084cfba4fd68a0bc4f00cd15173cf51e2f",
+      "bytes": 4800
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/actuator-witness/right-common-flexor-rest.10d",
+      "sha256": "aba29eaebab7378ff00ffa7caf8bdc672114a37bea007399bbf787a89c1c6ffd",
+      "bytes": 4736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/actuator-witness/right-index-A2-glide.10d",
+      "sha256": "90cc716b3d0367d5f322cb4f7f06c3263ea10163fe52599e1814488c55eb45fe",
+      "bytes": 4352
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/actuator-witness/right-index-A2-recovered.10d",
+      "sha256": "85a706cc062cadcbb248db4ebde316405e759f183b5eb43e0c6efc0f45d28c69",
+      "bytes": 4352
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/actuator-witness/right-index-A2-rest.10d",
+      "sha256": "bb23c7b135a1495f04fa173564017b570cb35c62067d106991bb1b8b1eb5a7d7",
+      "bytes": 4352
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/actuator-witness/right-proximal-glide.10d",
+      "sha256": "afca559a0822b3b034fc750cba3a27ae2697a4953daf825889a3155a74626e6a",
+      "bytes": 5056
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/actuator-witness/right-proximal-recovered.10d",
+      "sha256": "afcc15f303da2b9df6fd3659bed8cc61be84c3b57c58f3d598c5c8404a8bd990",
+      "bytes": 5056
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/actuator-witness/right-proximal-rest.10d",
+      "sha256": "a693e54917b300551e19fc4ca610e1c4c0507c858113149e5ff1816f274d3445",
+      "bytes": 5056
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/authoring/author.py",
+      "sha256": "fc1c3bb3261883c09d46b231e26d592cbfcdb0463eb705518fc7b793c744bdea",
+      "bytes": 21511
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/authoring/chart_diagnostics.py",
+      "sha256": "23da1bf20e465cd2123ae4258e85d3dd943ae44a5448455f2324961d612236ac",
+      "bytes": 2140
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/authoring/complete.py",
+      "sha256": "9a53543d962dc2a51c29890f3d7f8b59e69ac80efe159b2d7ff95f3de69a91c6",
+      "bytes": 6895
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/authoring/geometry_checks.py",
+      "sha256": "0c6cade1ea60534831db0b73d7c67da363bf7ca097043f0d52bc9f2e15df8ca1",
+      "bytes": 7548
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/authoring/gross-reference.vibe",
+      "sha256": "b2465f609952639eb33d1d1402f3e82ca060bb6aec04607a6975619277814ea0",
+      "bytes": 1224086
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/authoring/left-bicipital-contents.vibe",
+      "sha256": "7b732e563861cb0953e3aaf25709f7cb62375da89f489fd5e327845229f0f800",
+      "bytes": 4747
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/authoring/left-bicipital-interface.vibe",
+      "sha256": "fa3276228875eb0b5a654cdafbdcef8d9edaba13fe92d6beba041927a6fcc060",
+      "bytes": 10506
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/authoring/left-bicipital-populated.vibe",
+      "sha256": "67172e0f0aa3c6753d4499943c9c446667cd279aa52a60950812be01f25132d4",
+      "bytes": 13850
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/authoring/left-carpal-contents.vibe",
+      "sha256": "650989ac793084a5dd4d08f41128c89a5d343ebd06ba016c8acadf639f2fbc05",
+      "bytes": 14802
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/authoring/left-carpal-interface.vibe",
+      "sha256": "bca6b9cee0b4d105d7eaa66f2cd721d1d527b7f4fbf7b0f206bd5aa4214fc8f5",
+      "bytes": 12548
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/authoring/left-carpal-populated.vibe",
+      "sha256": "f2fb16edbe18c01f4311a615bbf6159ab1db1803bdf409f5b59259fd2813f098",
+      "bytes": 25945
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/authoring/left-digital-contents.vibe",
+      "sha256": "cf63b7853eaf0bd0d6eb1a432658e6b44817e5484bd71028d2e7c55af9869149",
+      "bytes": 5518
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/authoring/left-digital-interface.vibe",
+      "sha256": "ce383908acad106415eb55f6868762c9fb053105f53db1c3f81421bb21ceb34c",
+      "bytes": 11021
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/authoring/left-digital-populated.vibe",
+      "sha256": "88eab0b649ebcb63441e2ba1006042edd9a62553080e9f4fc5f0d7f6ca053407",
+      "bytes": 15131
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/authoring/motion.py",
+      "sha256": "9141b5e81a530ab7bcd4bbcaa0fedb406cb3b9509c6347cbbe00b8e6e447f2e0",
+      "bytes": 2144
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/authoring/native_cap_audit.py",
+      "sha256": "a4ea743719c57b42ddeb833a0cf4a70f9ba4799d60243457cb6e3995fd34af26",
+      "bytes": 12329
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/authoring/right-bicipital-contents.vibe",
+      "sha256": "778f71e587f55c4b55e6b4365a7802a421e794bce07f1db4d15fbc4064c42cbe",
+      "bytes": 5011
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/authoring/right-bicipital-interface.vibe",
+      "sha256": "5fc014b1ec8a190343f17f41b01b499a94842dfedb2b095ab2f92ba70698c441",
+      "bytes": 10987
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/authoring/right-bicipital-populated.vibe",
+      "sha256": "32e94bdd35927deab391cf2cc29f5ece8d4af4541e3bc8aa4ae74120faf9ff4a",
+      "bytes": 14592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/authoring/right-carpal-contents.vibe",
+      "sha256": "eabb21a00a3e8f481d4ea7522d5ba175ed6a684bb17ba88d0d8dc472b705d86b",
+      "bytes": 15540
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/authoring/right-carpal-interface.vibe",
+      "sha256": "52650eaa27f51f57fd8d8447f9bbbfe8f172d7c77c4248b39b5d67cecb3a1cdc",
+      "bytes": 13072
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/authoring/right-carpal-populated.vibe",
+      "sha256": "4614563fc8fa65548018f337fef5433ac6d2b9442d202c841ee7dd6e355ec059",
+      "bytes": 27204
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/authoring/right-digital-contents.vibe",
+      "sha256": "c3841ab2cbd5ddc9c00819d0ba4943c133c46059ddccedc59c849438b19ca623",
+      "bytes": 5643
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/authoring/right-digital-interface.vibe",
+      "sha256": "fbe078ada2d6bbe3c9b55c0deb52db5c6598f706932060661053d94f3872ed2c",
+      "bytes": 11552
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/authoring/right-digital-populated.vibe",
+      "sha256": "2e9aaf465294fbd84dd6f97057f2eb4eebeb4af84ee6aeda1b99764922708ec8",
+      "bytes": 15784
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/authoring/semantics.py",
+      "sha256": "7c48fa48010c03e5340b9c2524af0c29e19d6ae01b681ad4e4b95ece321da6cc",
+      "bytes": 10433
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/authoring/tendon-glide.vibe",
+      "sha256": "76ae46b1173b0de117d803bb7ced536a88e0a2d7dbd474fca8a16894949a2058",
+      "bytes": 116347
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/authoring/whole.vibe",
+      "sha256": "5aaa19b43962f36cfd1d7a0b826aac8a460210981a5de52d286ece8a9b199af3",
+      "bytes": 1251835
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/regions/left_forearm.10d",
+      "sha256": "a9637010fc013a8ff23f404847f2e4e983a4d2b0df100be0869d37e32064b136",
+      "bytes": 92672
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/regions/left_hand.10d",
+      "sha256": "5b251209817e38b33f7a8667c35a3b7536ab977524d905b940e2b76ff42ce530",
+      "bytes": 155456
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/regions/left_shoulder_arm.10d",
+      "sha256": "e128f34865dcee820405c6b29015a3b676dba1938aad9dfafe2b553efbf8211a",
+      "bytes": 63744
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/regions/right_forearm.10d",
+      "sha256": "d21f67ce9c73cad0d8efcc22feb9389fa94dff3826988c31459f9a0564635f67",
+      "bytes": 92416
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/regions/right_hand.10d",
+      "sha256": "236021f794dee49c1088fe6b31f78a568048bbc5170015d67bf048727ed80a5a",
+      "bytes": 154880
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/regions/right_shoulder_arm.10d",
+      "sha256": "01dbd8ccc53edaf1072cf32168cbcda9408fd5b62e29f2f6430e3cf79a55318d",
+      "bytes": 63680
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/rights/authorship.n3",
+      "sha256": "5deea42f4466d71db6652bb8529769674d7714049ce847878e3d323150832f0f",
+      "bytes": 653
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/sections/axial-forearm-flexor-extensor-compartments.json",
+      "sha256": "020864c2a89cfa588471227255be723d8eec8eb83e9a75a413f87df60bc4a946",
+      "bytes": 1099
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/sections/axial-metacarpal-thenar-hypothenar-interossei.json",
+      "sha256": "72b832d715fb3209f78c48c4b62e498a9ccbf29d5dd7fdac3c0991416d390fdb",
+      "bytes": 1097
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/sections/coronal-shoulder-to-intrinsic-hand.json",
+      "sha256": "b6a4922092ee8010468cecbc41faf7ad4e3d55ba90e550f0db7b97d6e271f355",
+      "bytes": 1101
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/sections/left-bicipital-contents.json",
+      "sha256": "6be61b7f80735d237a8a65a796346c4b0d24d0aca1212e6d18b3d713d61bf13f",
+      "bytes": 1103
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/sections/left-bicipital-interface.json",
+      "sha256": "8ec24ae6763f335c27a1f1e7c1af8b9305d6982c8beaab9f613973bf2e10f9f9",
+      "bytes": 1499
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/sections/left-bicipital-populated.json",
+      "sha256": "ec07fe4f9ddd013635db61008c5a92bf1de266e4e50c299a59489be6d78b25f4",
+      "bytes": 1488
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/sections/left-carpal-contents.json",
+      "sha256": "06922e0a623f1b85f50342cd6fd713fb5b4ff17fe81a5e30fb3119888fff1c27",
+      "bytes": 1123
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/sections/left-carpal-interface.json",
+      "sha256": "10cae9c048340d212e54442a7f0263880e7d54c036d3796b4d9caf6496eba64c",
+      "bytes": 1504
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/sections/left-carpal-populated.json",
+      "sha256": "af3094c349fb9c9e7c76a5f01275a81b702fd7d9eabc1721ac1361a894d9ef2d",
+      "bytes": 1488
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/sections/left-digital-contents.json",
+      "sha256": "22c95824270dc1a9267bfda5933e3d515f2cb6eb50a600cfead82e0b625b483f",
+      "bytes": 1126
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/sections/left-digital-interface.json",
+      "sha256": "8ce5cd961dd978d1742ae283e0a5833f777b71c439e31849bfdd723a24c3782f",
+      "bytes": 1498
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/sections/left-digital-populated.json",
+      "sha256": "d99eb4845de6963a62c2e07ed5e403d02467b7929c5cdda12159ef07e3301078",
+      "bytes": 1484
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/sections/right-bicipital-contents.json",
+      "sha256": "73b4a20632592d17350888d47fb6b0dd7fe107b6a5aa89e82ad626e310b0cf18",
+      "bytes": 1103
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/sections/right-bicipital-interface.json",
+      "sha256": "21a0a667e8339301ac3eb87c03f563d86a2c83afd1393cd666de64fbaa940bb0",
+      "bytes": 1499
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/sections/right-bicipital-populated.json",
+      "sha256": "0ea8a69d5816141984b119dcfa42267618ea49d894b734ce52e960350678d988",
+      "bytes": 1486
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/sections/right-carpal-contents.json",
+      "sha256": "85d7ad4351c046150bf272ebdbde8421362c30a6b4cd0582750eac4468fff8af",
+      "bytes": 1123
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/sections/right-carpal-interface.json",
+      "sha256": "8daebfebe19254b5523303ada168d153cccaf9dedf2f11fef8062ea51c6d1c51",
+      "bytes": 1504
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/sections/right-carpal-populated.json",
+      "sha256": "9127c07f5bdb21e412c2aa776f75ef417cdd285fb5e7c778eb42fab8f488877f",
+      "bytes": 1488
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/sections/right-digital-contents.json",
+      "sha256": "d588c24f52b8b10874399ae35ecee72dbc91ca5e12e03699b5291feed2d11d44",
+      "bytes": 1126
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/sections/right-digital-interface.json",
+      "sha256": "0c399eef1825179cc0b332aeeb66fcb58c25497842522e79f5c566d24abcb654",
+      "bytes": 1498
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/export/sections/right-digital-populated.json",
+      "sha256": "799aacd9946c9b2c3578f1972b9bb23fe30bae24ea6681110141fd12f63b1634",
+      "bytes": 1484
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/supplementary/left_forearm.log",
+      "sha256": "1f932a3914c825df4976d2695028fda2a55797e39be03fc1230d1fad34db5bb0",
+      "bytes": 142
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/supplementary/left_hand.log",
+      "sha256": "778939c619e5023048f02931a51ccf33dcf19560ce523eb40082253823ffd5aa",
+      "bytes": 139
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/supplementary/right_forearm.log",
+      "sha256": "1b1be79675c66bcfcf959209f35bd2ec3d7246e325a9f8d86c72269c5b29fd9d",
+      "bytes": 143
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/supplementary/right_hand.log",
+      "sha256": "adaec14260347ba6bd1cadd32ec570d5027bf058177c33593ea2b4cd51513e01",
+      "bytes": 140
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/supplementary/left_forearm/front-view-assumed.png",
+      "sha256": "0044b64d2c2a233b733240cef0a54b5d2246835ae3d98ac24cad17bb73decbb6",
+      "bytes": 292487
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/supplementary/left_forearm/index.html",
+      "sha256": "3ef6a4d756d672882e76c5dce35d5f78f331ba8175cb0005e8c978fd2b965753",
+      "bytes": 1092525
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/supplementary/left_forearm/review-receipt.json",
+      "sha256": "351a72ffdb026b099d42507e8e79f44ebc874fcec64b5a2f1a55c4343ea4eb36",
+      "bytes": 3735
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/supplementary/left_forearm/side-view-assumed.png",
+      "sha256": "cef85c7438f593048860092352c8b608a66fff7bfc932527db4a335f62a27470",
+      "bytes": 190344
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/supplementary/left_forearm/three-quarter-view-assumed.png",
+      "sha256": "075128aecccfa4b94dd7d06cd3c1b4639c244f5bbae597e9f237fd0ced6c56e3",
+      "bytes": 319651
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/supplementary/left_hand/front-view-assumed.png",
+      "sha256": "c03c18aeb411cbffbc0fb1c6449ec6d3b396336c4b353d7806ae5ed2407e1fe7",
+      "bytes": 401458
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/supplementary/left_hand/index.html",
+      "sha256": "f7d01d3f9dafc5ab6cf6c68ea3d5fd155718beddff6ff0f4271fdda641a7f966",
+      "bytes": 1481553
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/supplementary/left_hand/review-receipt.json",
+      "sha256": "26dc8b45fdae011eadc1dec338467f41c1557e13c6126b8239a4afb34f2b3a75",
+      "bytes": 3731
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/supplementary/left_hand/side-view-assumed.png",
+      "sha256": "a2a132afcae9ac61f3248cea002f210c3cb6adf368c455a77c4af2572603e2a5",
+      "bytes": 248128
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/supplementary/left_hand/three-quarter-view-assumed.png",
+      "sha256": "21e550e0a6dfa9a653455966eacfdccdb9354c2329d701a9835e2f9fb8121973",
+      "bytes": 444673
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/supplementary/right_forearm/front-view-assumed.png",
+      "sha256": "b3d9dca3e13e3b1fe443757589b24940e6ad3d8fea10cbcf861c6a728dc664c5",
+      "bytes": 274582
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/supplementary/right_forearm/index.html",
+      "sha256": "cd3f30ec9f5fb47221ec3aed6ff1d181889ca9e043d78bae150964c174b0ada8",
+      "bytes": 1001645
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/supplementary/right_forearm/review-receipt.json",
+      "sha256": "897c42970a88814927383d08116a078691ea821b87bf4b436478c27dfd3d22bb",
+      "bytes": 3740
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/supplementary/right_forearm/side-view-assumed.png",
+      "sha256": "e4de07d7f071aa547a01b281b2213150986b1c00cc88e9ae30111fa90990daa7",
+      "bytes": 169430
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/supplementary/right_forearm/three-quarter-view-assumed.png",
+      "sha256": "a1711838138c3d1f5e458930737049b16cff2ce612ee11a2111ebbcf4c42c566",
+      "bytes": 290303
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/supplementary/right_hand/front-view-assumed.png",
+      "sha256": "989a679be5be010b0db6ea8b41409512605348dec7a8f12245271dc4989c6b04",
+      "bytes": 352722
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/supplementary/right_hand/index.html",
+      "sha256": "dbd647af220c7fc6a39d1c35379a5906d5db966482fe07a8c5f1508e1b199aba",
+      "bytes": 1314235
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/supplementary/right_hand/review-receipt.json",
+      "sha256": "a6fc936c062e89fcd1f3d46ed068971411f992d5fb6e7bba3e2689e251ed3f11",
+      "bytes": 3734
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/supplementary/right_hand/side-view-assumed.png",
+      "sha256": "24b874e735e194a5823280ee93712b555cb83d74ff605ec05b62d134262d963b",
+      "bytes": 234471
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave77/musc-upper-complete-hand-r3/canonical/supplementary/right_hand/three-quarter-view-assumed.png",
+      "sha256": "ff76d60cdaf853453f788fc0eca7d2ca650fe5f995d781b78c87d16ca032dff8",
+      "bytes": 381578
+    }
+  ]
+}
